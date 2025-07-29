@@ -7,6 +7,7 @@ import NominationFeed from '@/components/nomination-feed';
 import CategoryCard from '@/components/category-card';
 import { Crown, Heart, ChartBar, Trophy, Gem, Rocket, HandHeart, Ticket, MapPin, Clock, Users } from 'lucide-react';
 import { BUSINESS_CATEGORIES, SPECIAL_AWARDS, SPONSOR_TIERS } from '@/lib/constants';
+import denverHeroImage from '@/assets/denver-local-business-hero.svg';
 
 interface CampaignSettings {
   id: string;
@@ -50,9 +51,9 @@ export default function Home() {
       <section className="relative bg-legend-blue min-h-screen flex items-center">
         <div className="absolute inset-0 bg-gradient-hero">
           <img 
-            src="https://images.unsplash.com/photo-1519904981063-b0cf448d479e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&h=1080" 
-            alt="Denver local business street scene" 
-            className="w-full h-full object-cover opacity-30" 
+            src={denverHeroImage} 
+            alt="Denver local business scene with Rocky Mountains, coffee shops, restaurants, boutiques, bookstores and breweries" 
+            className="w-full h-full object-cover opacity-40" 
           />
         </div>
         
