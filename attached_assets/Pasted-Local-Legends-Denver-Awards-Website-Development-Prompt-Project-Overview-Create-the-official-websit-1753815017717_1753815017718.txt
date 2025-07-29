@@ -1,0 +1,474 @@
+Local Legends Denver Awards Website Development Prompt
+Project Overview
+Create the official website for the Local Legends Denver Awards™ - "The People's Choice Awards for the Most Loved Local Businesses in the Mile High City." This is a community-driven contest where Denver residents nominate and vote for their favorite lesser-known, highly rated local businesses. The website serves as the central hub for nominations, voting, business engagement, and sponsor visibility.
+Core Messaging
+Tagline: "The People's Choice Awards for the Most Loved Local Businesses in the Mile High City"
+Mission: Spotlight independently owned businesses that make Denver neighborhoods feel like home
+Value Prop: "This isn't just a contest; it's a movement to support our local economy and celebrate the unique character of Denver"
+Visual Identity & Branding
+Color Palette
+Primary Gold: #FFC947 or #F59E0B - achievement and spotlight
+Midnight Blue: #1E3A8A - trust and community foundation
+Emerald: #10B981 - growth and positive impact
+Neutrals: Grays and white for balance
+Accent: Warm coral for CTAs and energy
+Category Color System
+Each category has a unique color for visual distinction:
+Restaurant: Orange (#F97316)
+Bar/Brewery: Amber (#F59E0B)
+Coffee Shop: Brown (#92400E)
+Bakery: Pink (#EC4899)
+Retail: Purple (#9333EA)
+Wellness: Red (#EF4444)
+Beauty: Rose (#F43F5E)
+Home Services: Blue (#3B82F6)
+Pet Services: Green (#10B981)
+Family: Cyan (#06B6D4)
+Arts: Indigo (#6366F1)
+Cannabis: Emerald (#059669)
+Patio: Yellow (#EAB308)
+Professional: Gray (#6B7280)
+Special Awards: Gradient backgrounds
+Typography
+Headers: Modern serif (Playfair Display or similar) - editorial authority
+Body: Clean sans-serif (Inter or Open Sans) - accessibility
+Accent: Script font for "Local Legends" wordmark
+Category Names: Bold sans-serif for clarity
+Design Principles
+Warm, community-focused imagery
+Gold laurel/crown motifs for winners
+Authentic photos of real Denver businesses
+Semi-formal but approachable aesthetic
+Mobile-first responsive design
+Category icons prominently featured
+Sponsor integration that feels premium, not intrusive
+Website Structure & Pages
+1. Homepage (LocalLegendsAwards.com)
+Hero Section:
+Headline: "Who Are Denver's True Local Legends?"
+Subheadline: "Thousands of residents have already nominated their favorite spots. Will yours make the list?"
+Dual CTAs: "🗳️ Nominate Your Favorite" | "📊 See Current Leaders"
+Countdown timer to next phase deadline
+Background: Montage of Denver local businesses
+What Is a Local Legend Section:
+Emotional copy about businesses that feel like home
+"A Local Legend isn't just a business. It's the breakfast spot where memories are made..."
+How It Works - 3 Steps:
+Nominate (60-second process)
+Vote (support your favorites daily)
+Celebrate (winners featured citywide)
+Live Elements:
+Current nomination count ticker
+Category preview cards with leading nominees
+"Recently Nominated" feed
+Sponsor logo bar
+Footer Includes:
+Powered by Go Local Denver & 303 Pulse
+Quick links to all pages
+Social media links
+Newsletter signup
+2. Nomination Page (/nominate)
+Header: "Who's Your Favorite Local Spot in Denver?" 
+Subhead: "Nominate a business you love for the 2025 Local Legends Denver Awards™"
+What Qualifies As A Local Business?
+To participate in the Local Legends Denver Awards, a business must be Independent and Locally Owned.
+INDEPENDENT means the owner or owners have full decision-making authority over the Business, and that the majority of Business outlets are located in or around Denver. 
+LOCALLY OWNED means the Business is privately held and the owner or the majority of the owners are Colorado residents. The Business must be registered in the state of Colorado with no corporate headquarters outside of the state.
+Nomination Form Fields:
+Your First Name (optional)
+Your Email Address (required - with opt-in checkbox)
+Business Name to Nominate
+Business Category (dropdown): 
+
+Core Business Categories:
+
+
+Restaurant
+Bar/Brewery
+Coffee Shop
+Bakery/Sweet Spot
+Retail/Local Maker
+Wellness/Fitness Studio
+Beauty/Spa Experience
+Home Services Pro
+Pet Services
+Family Destination
+Arts/Entertainment Venue
+Cannabis Dispensary
+Patio/Outdoor Experience
+Professional Services 
+
+
+Special Recognition Categories:
+Hidden Gem Award
+Legacy Legend Award (15+ years)
+Rising Star Award (under 2 years)
+Community Champion Award
+
+
+Business Location/Neighborhood
+Why You Love Them (text area, 200 char limit)
+Business Contact Info (optional)
+Incentives Display:
+"Every nomination = entry to win $100 Local Gift Card Pack"
+Multiple prize drawings throughout campaign ($2,000 prize budget)
+Weekly winner announcements
+Grand prize for most engaged voter
+Progress bar showing nominations to date
+Social share buttons post-submission
+3. Voting Page (/vote)
+Category Selection Interface:
+Hero text: "Vote by Category" with subtitle "Choose a category below to see nominees and cast your daily vote"
+
+
+Filter bar with:
+Category type buttons: All Categories | Business | Special Awards
+Search box for finding specific categories
+Grid/List view toggle
+
+
+Category cards displaying:
+Category icon in a colored background
+Category name
+"Presented by [Sponsor]" if applicable
+Number of nominees
+"Vote Now" button
+Special awards with gradient backgrounds and ring highlights
+Stats bar showing: Total Nominees | Categories | Votes Cast Today | Days Left
+Dynamic Voting Interface (after category selection):
+Business cards in the selected category showing:
+Business name & logo
+Brief description from nomination
+Current vote count (bar graph)
+"Vote Now" button
+Social share icons
+Voting Mechanics:
+Email capture modal on first vote
+"Thanks for voting!" confirmation
+Daily vote reminder option
+Leaderboard updates in real-time
+"Top 3" badges on leading businesses
+Gamification Elements:
+Voter streak counter
+"Share for bonus entries" prompt
+Progress toward prizes
+Category completion badges
+4. Business Portal (/claim)
+For Nominated Businesses:
+"You've Been Nominated!" celebration banner
+Claim your GoLocalDenver.com profile with code LEGEND100
+Free listing benefits explanation
+Nominee toolkit download:
+Social media templates
+Email templates for customers
+"Nominated" badge graphics
+QR code for easy voting
+Upsell Opportunities:
+Visibility Boost Pack 
+Spotlight ad placement
+Founders Circle membership 
+5. Winners Gallery (/winners)
+Features:
+Year selector (for future annual events)
+Category filter
+Winner profiles with:
+Professional photos
+Winner story
+Contact/visit information
+"Local Legend" badge
+Download winners report PDF
+6. Sponsors Page (/partners)
+Hero Section:
+Headline: "Become a Champion of Denver's Local Legends"
+Subheadline: "Align your brand with a community-powered movement supporting local business"
+CTA: "Download Sponsor Deck" | "Contact Us"
+Why Sponsor Section:
+Community impact metrics
+Expected reach: 20,000+ engaged locals
+Transparent budget allocation:
+40% to premium gala experience
+25% to marketing and promotion
+20% to contest operations
+10% to sponsor benefits
+5% to contingency
+Brand alignment with local values
+ROI through genuine community engagement
+Sponsorship Tiers Display: Founding Partner ($25,000)
+"Local Legends Denver Awards presented by [Your Brand]"
+Logo on all materials
+Custom co-branded content
+Local Legends Report™ cover sponsor
+Stage presence at Awards Showcase
+First choice of category naming rights
+10 VIP event tickets
+Presenting Sponsor ($10,000)
+Logo on all campaign assets
+Category naming rights
+On-stage recognition
+2 dedicated emails to 303 Pulse list
+6 VIP event tickets
+Category Sponsor ($3,000-5,000)
+"[Category] presented by [Your Brand]"
+Logo on category voting page
+Presenter of category award
+Social media features
+4 VIP event tickets
+Neighborhood Builder ($5,000)
+Logo on website, report, and emails
+Mention in event promotions
+1 dedicated partner spotlight
+4 VIP event tickets
+Community Connector ($1,000-2,500)
+Logo on voting site & report
+Event recognition
+2 VIP event tickets
+Current Sponsors Grid:
+Display logos of confirmed sponsors
+Tier indicators
+"Join these community leaders" messaging
+Featured Partner Examples:
+Beverage Partners: Great Divide Brewing Co., Denver Beer Co. (in-kind beverage sponsorship)
+Media Partners: Denver Post, 5280 Magazine (advertising space and event coverage)
+Financial Partners: FirstBank, Elevations Credit Union (venue or cash sponsorship)
+Tech Partners: Ibotta, Guild Education (platform and analytics support)
+Category Sponsorship Opportunities:
+Visual grid of available categories
+Icon representation
+Price points ($3,000-$5,000)
+"Claim This Category" buttons
+In-kind sponsorship options available
+Sponsor Benefits Details:
+Logo placements on all materials ($2,000 value)
+Speaking opportunities at gala ($1,000 value)
+Exhibition booth space ($2,000 value)
+VIP experiences and networking ($2,000 value)
+Dedicated social media promotion ($1,000 value)
+Email newsletter features ($2,000 value)
+Contact Section:
+Sponsor inquiry form
+Direct contact information
+"Schedule a Call" calendar integration
+7. About/FAQ Page (/about)
+Local Legends mission
+Eligibility criteria
+Timeline & key dates
+Judging process
+FAQ accordion
+Contact information
+8. Awards Showcase Event Page (/showcase)
+Event Details Section:
+Date, time, venue information
+Semi-formal evening celebration theme
+Featured Venue Options:
+The Denver Art Museum (artistic setting celebrating local excellence)
+The Curtis Hotel (vibrant, eclectic atmosphere)
+The Oxford Hotel (historic elegance and sophistication)
+The Denver Botanic Gardens (beautiful outdoor setting for summer)
+Capacity: 150 guests
+Professional entertainment including live music and keynote speaker
+Program Overview:
+6:00 PM - Doors open & networking
+6:30 PM - Welcome remarks
+Award presentations throughout evening
+Live music/entertainment ($5,000 production value)
+Premium catering and beverages ($100 per guest)
+Professional audio-visual production
+Ticket Information:
+Free for all nominees + 1 guest
+Winners receive 2 additional tickets
+Sponsor ticket allocations based on tier
+General admission tickets: $50-100 (limited availability)
+Target additional revenue: $5,000-10,000 from ticket sales
+RSVP management system with dietary preferences
+Silent Auction Section: 
+Featuring donated items from local businesses
+Gift baskets, services, experiences
+Expected revenue: $3,000-5,000
+Online bidding platform integration
+Event Sponsors:
+Venue partner recognition
+Brewery/beverage sponsors
+Media partners
+Photo booth sponsor opportunities
+Media Gallery:
+Previous year photos (future)
+Sponsor activation examples
+Venue atmosphere shots
+Technical Implementation
+Frontend Stack
+Framework: Next.js with TypeScript
+Styling: Tailwind CSS with custom design system
+Animations: Framer Motion for smooth transitions
+Forms: React Hook Form with Zod validation
+State Management: Zustand for voting state
+Analytics: Google Analytics 4 + custom events
+Backend Requirements
+Database: PostgreSQL for nominations/votes
+Authentication: Email-based for voting
+Email Service: SendGrid for automated emails
+File Storage: AWS S3 for business images
+Caching: Redis for leaderboard data
+Analytics Platform: Google Analytics + custom tracking
+Staffing & Support 
+Event coordinator/manager
+Contest platform administrator
+Customer support during voting
+Gala event staff
+Technical support team
+Integrations
+Contest Platform: ShortStack or SecondStreet API 
+CRM: Go High Level (GHL) webhook integration
+Payment: Stripe for sponsor/upgrade payments and ticket sales
+Social: Meta & Twitter APIs for sharing
+Auction Platform: Silent auction integration for gala
+Ticketing: Eventbrite or similar for gala RSVP management
+Marketing Technology Stack
+Social Media Advertising: Facebook/Instagram Ads Manager
+Influencer Platform: AspireIQ or similar 
+Email Marketing: Integrated with GHL 
+Google Ads: Search campaigns 
+PR Distribution: PR Newswire or local service
+Key Features to Implement
+Smart Nomination System:
+
+
+Duplicate detection by business name & address
+Business verification against eligibility criteria
+Auto-email to nominees with claim instructions
+Moderation queue for manual review
+Category limit enforcement (max 2 per business)
+
+
+Category-Based Voting Engine:
+
+
+One vote per email per category per day
+Category-specific leaderboards
+"Vote in all categories" progress tracker
+Quick vote buttons for returning voters
+Category completion achievements
+IP tracking for fraud prevention
+Real-time vote count updates
+Vote history dashboard for users
+
+
+Business Dashboard:
+
+
+Claim process with LEGEND100 code
+Category-specific vote tracking
+Competitor view within category
+Promotional toolkit by category
+Upgrade options with category targeting
+
+
+Admin Panel:
+
+
+Category management (add/remove/edit)
+Sponsor assignment to categories
+Minimum nominee thresholds (5 per category)
+Category-specific reporting
+Vote monitoring by category
+Email campaign management
+Sponsor content management
+
+
+Email Automation:
+
+
+Welcome series for nominators
+Category-specific vote reminders
+"New leader in [Category]" alerts
+Business notification sequences
+Category winner announcements
+Sponsor co-branded emails
+Campaign Timeline Integration
+Display current phase prominently:
+Week 1-2: Nominations Open
+Week 3: Nominations Close
+Week 4-6: Voting Period
+Week 7: Winners Announced at Awards Gala
+Expected Campaign Metrics (Year 1)
+For sponsor ROI messaging:
+500+ businesses nominated
+5,000+ public votes cast
+3,500+ email subscribers
+20,000+ social media impressions
+100+ new business leads
+150 gala attendees
+Performance & SEO Requirements
+Core Web Vitals optimized
+Schema markup for local businesses
+Social media meta tags
+XML sitemap
+Image optimization with next/image
+Lazy loading for vote results
+Accessibility Standards
+WCAG 2.1 AA compliance
+Keyboard navigation
+Screen reader optimization
+High contrast mode
+Focus indicators
+Alt text for all images
+Mobile Experience
+Touch-optimized voting interface
+Swipe between categories
+Easy social sharing
+Simplified nomination form
+Offline vote queueing
+Content Needs
+Legal Pages:
+
+
+Contest rules & eligibility
+Privacy policy
+Terms of participation
+Legal compliance documentation 
+Contest regulations adherence
+Sweepstakes law compliance
+
+
+Marketing Copy:
+
+
+Category descriptions (50-75 words each)
+Sponsor pitch angles for each category
+Email templates 
+Social media snippets
+Influencer outreach scripts 
+PR materials 
+Visual Assets:
+
+
+Local Legends logo variations
+Badge designs (Nominee, Winner, Category Winner)
+Category icons (18 unique icons)
+Sponsor tier badges
+Social media templates
+Email headers
+"Presented by" lockups for each sponsored category
+Promotional materials 
+Flyers and posters
+Window clings
+Table tents
+Banner designs
+
+
+Category-Specific Content:
+
+
+Unique value propositions for sponsors
+Example businesses for each category
+Voting encouragement messages
+Winner announcement templates
+Sponsor Integration Throughout Site
+Homepage: Founding Partner logo in header, sponsor bar
+Category pages: "Presented by [Sponsor]" prominent placement
+Voting interface: Sponsor logos on category cards
+Email campaigns: Sponsor recognition in footers
+Social media: Co-branded graphics for sponsored categories
+Winners report: Full-page sponsor ads between sections
+Mobile app: Sponsor splash screens (if developed)
+Build this as a high-energy, community-driven platform that makes Denver residents excited to participate and helps local businesses gain the recognition they deserve. The site should feel like a celebration of Denver's local character while driving real business results for participants.
+
