@@ -1,7 +1,7 @@
 import { Link } from 'wouter';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
-import { Facebook, Instagram, Twitter, Linkedin } from 'lucide-react';
+import { Facebook, Instagram, Twitter, Linkedin, Crown } from 'lucide-react';
 
 export default function Footer() {
   return (
@@ -10,8 +10,13 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           {/* Brand */}
           <div className="md:col-span-2">
-            <h3 className="font-script text-3xl font-bold text-legend-gold mb-2">Local Legends</h3>
-            <p className="text-sm text-legend-gold font-semibold mb-4">DENVER AWARDS</p>
+            <div className="flex items-center mb-2">
+              <Crown className="w-8 h-8 text-legend-gold mr-3" />
+              <div>
+                <h3 className="font-script text-3xl font-bold text-legend-gold">Local Legends</h3>
+                <p className="text-sm text-legend-gold font-semibold">DENVER AWARDS</p>
+              </div>
+            </div>
             <p className="text-gray-300 mb-6 max-w-md">
               The People's Choice Awards for the Most Loved Local Businesses in the Mile High City. 
               Celebrating Denver's independently owned gems since 2025.

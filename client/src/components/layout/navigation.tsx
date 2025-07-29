@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { Link, useLocation } from 'wouter';
 import { Button } from '@/components/ui/button';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
-import { Menu, Vote, Heart } from 'lucide-react';
+import { Menu, Vote, Heart, Crown } from 'lucide-react';
 
 export default function Navigation() {
   const [location] = useLocation();
@@ -29,9 +29,12 @@ export default function Navigation() {
         <div className="flex justify-between items-center h-16">
           {/* Logo */}
           <Link href="/" className="flex items-center">
-            <div className="flex-shrink-0">
-              <h1 className="font-script text-2xl font-bold text-legend-gold">Local Legends</h1>
-              <p className="text-xs text-legend-blue font-semibold">DENVER AWARDS</p>
+            <div className="flex-shrink-0 flex items-center">
+              <Crown className="w-6 h-6 text-legend-gold mr-2" />
+              <div>
+                <h1 className="font-script text-2xl font-bold text-legend-gold">Local Legends</h1>
+                <p className="text-xs text-legend-blue font-semibold">DENVER AWARDS</p>
+              </div>
             </div>
           </Link>
 
