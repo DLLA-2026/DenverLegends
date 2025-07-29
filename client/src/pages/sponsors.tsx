@@ -1,0 +1,578 @@
+import { useQuery } from '@tanstack/react-query';
+import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
+import { Button } from '@/components/ui/button';
+import { Badge } from '@/components/ui/badge';
+import { Separator } from '@/components/ui/separator';
+import { Progress } from '@/components/ui/progress';
+import { BUSINESS_CATEGORIES, SPONSOR_TIERS } from '@/lib/constants';
+import { HandHeart, Crown, Star, Users, BarChart3, Mail, Calendar, Gift, Trophy, Megaphone, Camera, Building, MapPin } from 'lucide-react';
+
+interface Sponsor {
+  id: string;
+  name: string;
+  tier: string;
+  logoUrl: string | null;
+  websiteUrl: string | null;
+  categorySponsorship: string | null;
+  active: boolean;
+}
+
+export default function Sponsors() {
+  const { data: sponsors } = useQuery<Sponsor[]>({
+    queryKey: ['/api/sponsors'],
+  });
+
+  const sponsorsByTier = sponsors?.reduce((acc, sponsor) => {
+    if (!acc[sponsor.tier]) acc[sponsor.tier] = [];
+    acc[sponsor.tier].push(sponsor);
+    return acc;
+  }, {} as Record<string, Sponsor[]>) || {};
+
+  const availableCategories = BUSINESS_CATEGORIES.filter(category => 
+    !sponsors?.some(sponsor => sponsor.categorySponsorship === category.id)
+  );
+
+  return (
+    <div className="min-h-screen bg-gray-50 py-12">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        {/* Hero Section */}
+        <section className="text-center mb-16">
+          <HandHeart className="w-12 h-12 text-legend-gold mx-auto mb-4" />
+          <h1 className="font-serif text-4xl md:text-5xl font-bold text-legend-blue mb-6">
+            Become a Champion of Denver's Local Legends
+          </h1>
+          <p className="text-xl text-gray-600 max-w-4xl mx-auto mb-8">
+            Align your brand with a community-powered movement supporting local business
+          </p>
+          <div className="flex flex-col sm:flex-row gap-4 justify-center">
+            <Button size="lg" className="bg-legend-gold text-legend-blue hover:bg-yellow-400">
+              Download Sponsor Deck
+            </Button>
+            <Button size="lg" variant="outline" className="border-legend-blue text-legend-blue hover:bg-legend-blue hover:text-white">
+              Contact Us
+            </Button>
+          </div>
+        </section>
+
+        {/* Why Sponsor Section */}
+        <section className="mb-16">
+          <Card className="border-legend-emerald">
+            <CardHeader>
+              <CardTitle className="text-legend-blue text-center">
+                Why Sponsor the Local Legends Denver Awards?
+              </CardTitle>
+            </CardHeader>
+            <CardContent>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+                {/* Impact Metrics */}
+                <div>
+                  <h3 className="font-semibold text-legend-blue mb-4">Community Impact & Reach</h3>
+                  <div className="space-y-4">
+                    <div className="flex justify-between items-center">
+                      <span>Expected Engaged Locals</span>
+                      <span className="font-bold text-legend-emerald">20,000+</span>
+                    </div>
+                    <Progress value={85} className="h-2" />
+                    
+                    <div className="flex justify-between items-center">
+                      <span>Social Media Impressions</span>
+                      <span className="font-bold text-legend-emerald">50,000+</span>
+                    </div>
+                    <Progress value={75} className="h-2" />
+                    
+                    <div className="flex justify-between items-center">
+                      <span>Email Subscribers</span>
+                      <span className="font-bold text-legend-emerald">5,000+</span>
+                    </div>
+                    <Progress value={95} className="h-2" />
+                    
+                    <div className="flex justify-between items-center">
+                      <span>Gala Attendees</span>
+                      <span className="font-bold text-legend-emerald">150</span>
+                    </div>
+                    <Progress value={60} className="h-2" />
+                  </div>
+                </div>
+
+                {/* Budget Transparency */}
+                <div>
+                  <h3 className="font-semibold text-legend-blue mb-4">Transparent Budget Allocation</h3>
+                  <div className="space-y-3">
+                    <div className="flex justify-between items-center p-3 bg-legend-gold/10 rounded-lg">
+                      <span className="flex items-center">
+                        <Trophy className="w-4 h-4 mr-2" />
+                        Premium Gala Experience
+                      </span>
+                      <span className="font-bold">40%</span>
+                    </div>
+                    <div className="flex justify-between items-center p-3 bg-legend-emerald/10 rounded-lg">
+                      <span className="flex items-center">
+                        <Megaphone className="w-4 h-4 mr-2" />
+                        Marketing & Promotion
+                      </span>
+                      <span className="font-bold">25%</span>
+                    </div>
+                    <div className="flex justify-between items-center p-3 bg-legend-blue/10 rounded-lg">
+                      <span className="flex items-center">
+                        <BarChart3 className="w-4 h-4 mr-2" />
+                        Contest Operations
+                      </span>
+                      <span className="font-bold">20%</span>
+                    </div>
+                    <div className="flex justify-between items-center p-3 bg-warm-coral/10 rounded-lg">
+                      <span className="flex items-center">
+                        <Gift className="w-4 h-4 mr-2" />
+                        Sponsor Benefits
+                      </span>
+                      <span className="font-bold">10%</span>
+                    </div>
+                    <div className="flex justify-between items-center p-3 bg-gray-100 rounded-lg">
+                      <span>Contingency</span>
+                      <span className="font-bold">5%</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div className="mt-8 p-6 bg-legend-blue rounded-xl text-white text-center">
+                <h3 className="font-semibold mb-2">Genuine Community Engagement</h3>
+                <p className="text-gray-200">
+                  ROI through authentic brand alignment with local values and community impact
+                </p>
+              </div>
+            </CardContent>
+          </Card>
+        </section>
+
+        {/* Sponsorship Tiers */}
+        <section className="mb-16">
+          <h2 className="font-serif text-3xl font-bold text-legend-blue text-center mb-12">
+            Sponsorship Opportunities
+          </h2>
+
+          <div className="space-y-8">
+            {/* Founding Partner */}
+            <Card className="border-legend-gold shadow-xl">
+              <CardHeader className="bg-gradient-legend text-white">
+                <CardTitle className="flex items-center justify-between">
+                  <span className="flex items-center">
+                    <Crown className="w-6 h-6 mr-2" />
+                    Founding Partner
+                  </span>
+                  <span className="text-2xl font-bold">$25,000</span>
+                </CardTitle>
+              </CardHeader>
+              <CardContent className="p-6">
+                <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                  <div>
+                    <h4 className="font-semibold text-legend-blue mb-3">Premium Benefits Include:</h4>
+                    <ul className="space-y-2 text-sm">
+                      <li className="flex items-center space-x-2">
+                        <div className="w-2 h-2 bg-legend-emerald rounded-full"></div>
+                        <span>"Local Legends Denver Awards presented by [Your Brand]"</span>
+                      </li>
+                      <li className="flex items-center space-x-2">
+                        <div className="w-2 h-2 bg-legend-emerald rounded-full"></div>
+                        <span>Logo on all marketing materials and campaigns</span>
+                      </li>
+                      <li className="flex items-center space-x-2">
+                        <div className="w-2 h-2 bg-legend-emerald rounded-full"></div>
+                        <span>Custom co-branded content opportunities</span>
+                      </li>
+                      <li className="flex items-center space-x-2">
+                        <div className="w-2 h-2 bg-legend-emerald rounded-full"></div>
+                        <span>Local Legends Report™ cover sponsor</span>
+                      </li>
+                      <li className="flex items-center space-x-2">
+                        <div className="w-2 h-2 bg-legend-emerald rounded-full"></div>
+                        <span>Stage presence at Awards Showcase</span>
+                      </li>
+                    </ul>
+                  </div>
+                  <div>
+                    <h4 className="font-semibold text-legend-blue mb-3">Additional Perks:</h4>
+                    <ul className="space-y-2 text-sm">
+                      <li className="flex items-center space-x-2">
+                        <div className="w-2 h-2 bg-legend-gold rounded-full"></div>
+                        <span>First choice of category naming rights</span>
+                      </li>
+                      <li className="flex items-center space-x-2">
+                        <div className="w-2 h-2 bg-legend-gold rounded-full"></div>
+                        <span>10 VIP event tickets</span>
+                      </li>
+                      <li className="flex items-center space-x-2">
+                        <div className="w-2 h-2 bg-legend-gold rounded-full"></div>
+                        <span>Dedicated email campaigns to 5,000+ subscribers</span>
+                      </li>
+                      <li className="flex items-center space-x-2">
+                        <div className="w-2 h-2 bg-legend-gold rounded-full"></div>
+                        <span>Social media co-branding throughout campaign</span>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+                <div className="mt-6 flex justify-center">
+                  <Button className="bg-legend-gold text-legend-blue hover:bg-yellow-400">
+                    Become a Founding Partner
+                  </Button>
+                </div>
+              </CardContent>
+            </Card>
+
+            {/* Presenting Sponsor */}
+            <Card className="border-legend-blue">
+              <CardHeader className="bg-legend-blue text-white">
+                <CardTitle className="flex items-center justify-between">
+                  <span className="flex items-center">
+                    <Star className="w-6 h-6 mr-2" />
+                    Presenting Sponsor
+                  </span>
+                  <span className="text-2xl font-bold">$10,000</span>
+                </CardTitle>
+              </CardHeader>
+              <CardContent className="p-6">
+                <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                  <div>
+                    <ul className="space-y-2 text-sm">
+                      <li className="flex items-center space-x-2">
+                        <div className="w-2 h-2 bg-legend-emerald rounded-full"></div>
+                        <span>Logo on all campaign assets</span>
+                      </li>
+                      <li className="flex items-center space-x-2">
+                        <div className="w-2 h-2 bg-legend-emerald rounded-full"></div>
+                        <span>Category naming rights available</span>
+                      </li>
+                      <li className="flex items-center space-x-2">
+                        <div className="w-2 h-2 bg-legend-emerald rounded-full"></div>
+                        <span>On-stage recognition at gala</span>
+                      </li>
+                    </ul>
+                  </div>
+                  <div>
+                    <ul className="space-y-2 text-sm">
+                      <li className="flex items-center space-x-2">
+                        <div className="w-2 h-2 bg-legend-blue rounded-full"></div>
+                        <span>2 dedicated emails to 303 Pulse list</span>
+                      </li>
+                      <li className="flex items-center space-x-2">
+                        <div className="w-2 h-2 bg-legend-blue rounded-full"></div>
+                        <span>6 VIP event tickets</span>
+                      </li>
+                      <li className="flex items-center space-x-2">
+                        <div className="w-2 h-2 bg-legend-blue rounded-full"></div>
+                        <span>Social media features</span>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </CardContent>
+            </Card>
+
+            {/* Category Sponsor */}
+            <Card className="border-legend-emerald">
+              <CardHeader className="bg-legend-emerald text-white">
+                <CardTitle className="flex items-center justify-between">
+                  <span className="flex items-center">
+                    <Trophy className="w-6 h-6 mr-2" />
+                    Category Sponsor
+                  </span>
+                  <span className="text-2xl font-bold">$3,000 - $5,000</span>
+                </CardTitle>
+              </CardHeader>
+              <CardContent className="p-6">
+                <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                  <div>
+                    <ul className="space-y-2 text-sm">
+                      <li className="flex items-center space-x-2">
+                        <div className="w-2 h-2 bg-legend-emerald rounded-full"></div>
+                        <span>"[Category] presented by [Your Brand]"</span>
+                      </li>
+                      <li className="flex items-center space-x-2">
+                        <div className="w-2 h-2 bg-legend-emerald rounded-full"></div>
+                        <span>Logo on category voting page</span>
+                      </li>
+                      <li className="flex items-center space-x-2">
+                        <div className="w-2 h-2 bg-legend-emerald rounded-full"></div>
+                        <span>Presenter of category award</span>
+                      </li>
+                    </ul>
+                  </div>
+                  <div>
+                    <ul className="space-y-2 text-sm">
+                      <li className="flex items-center space-x-2">
+                        <div className="w-2 h-2 bg-legend-emerald rounded-full"></div>
+                        <span>Social media features</span>
+                      </li>
+                      <li className="flex items-center space-x-2">
+                        <div className="w-2 h-2 bg-legend-emerald rounded-full"></div>
+                        <span>4 VIP event tickets</span>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </CardContent>
+            </Card>
+
+            {/* Additional Tiers */}
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+              <Card className="border-warm-coral">
+                <CardHeader className="bg-warm-coral text-white">
+                  <CardTitle className="flex items-center justify-between">
+                    <span className="flex items-center">
+                      <Building className="w-5 h-5 mr-2" />
+                      Neighborhood Builder
+                    </span>
+                    <span className="text-xl font-bold">$5,000</span>
+                  </CardTitle>
+                </CardHeader>
+                <CardContent className="p-4">
+                  <ul className="space-y-2 text-sm">
+                    <li className="flex items-center space-x-2">
+                      <div className="w-2 h-2 bg-warm-coral rounded-full"></div>
+                      <span>Logo on website, report, and emails</span>
+                    </li>
+                    <li className="flex items-center space-x-2">
+                      <div className="w-2 h-2 bg-warm-coral rounded-full"></div>
+                      <span>Mention in event promotions</span>
+                    </li>
+                    <li className="flex items-center space-x-2">
+                      <div className="w-2 h-2 bg-warm-coral rounded-full"></div>
+                      <span>1 dedicated partner spotlight</span>
+                    </li>
+                    <li className="flex items-center space-x-2">
+                      <div className="w-2 h-2 bg-warm-coral rounded-full"></div>
+                      <span>4 VIP event tickets</span>
+                    </li>
+                  </ul>
+                </CardContent>
+              </Card>
+
+              <Card className="border-gray-400">
+                <CardHeader className="bg-gray-600 text-white">
+                  <CardTitle className="flex items-center justify-between">
+                    <span className="flex items-center">
+                      <Users className="w-5 h-5 mr-2" />
+                      Community Connector
+                    </span>
+                    <span className="text-xl font-bold">$1,000 - $2,500</span>
+                  </CardTitle>
+                </CardHeader>
+                <CardContent className="p-4">
+                  <ul className="space-y-2 text-sm">
+                    <li className="flex items-center space-x-2">
+                      <div className="w-2 h-2 bg-gray-600 rounded-full"></div>
+                      <span>Logo on voting site & report</span>
+                    </li>
+                    <li className="flex items-center space-x-2">
+                      <div className="w-2 h-2 bg-gray-600 rounded-full"></div>
+                      <span>Event recognition</span>
+                    </li>
+                    <li className="flex items-center space-x-2">
+                      <div className="w-2 h-2 bg-gray-600 rounded-full"></div>
+                      <span>2 VIP event tickets</span>
+                    </li>
+                  </ul>
+                </CardContent>
+              </Card>
+            </div>
+          </div>
+        </section>
+
+        {/* Current Sponsors */}
+        {sponsors && sponsors.length > 0 && (
+          <section className="mb-16">
+            <h2 className="font-serif text-3xl font-bold text-legend-blue text-center mb-8">
+              Current Champions
+            </h2>
+            <Card>
+              <CardContent className="p-8">
+                <div className="text-center mb-8">
+                  <p className="text-legend-blue font-semibold">Join these community leaders in supporting local business</p>
+                </div>
+                
+                {Object.entries(sponsorsByTier).map(([tier, tierSponsors]) => {
+                  const tierInfo = SPONSOR_TIERS.find(t => t.id === tier);
+                  return (
+                    <div key={tier} className="mb-8">
+                      <h3 className="text-legend-gold font-semibold text-center mb-4 uppercase">
+                        {tierInfo?.name || tier}
+                      </h3>
+                      <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
+                        {tierSponsors.map((sponsor) => (
+                          <div key={sponsor.id} className="bg-white rounded-xl p-4 shadow-sm border flex items-center justify-center h-20">
+                            {sponsor.logoUrl ? (
+                              <img src={sponsor.logoUrl} alt={sponsor.name} className="max-h-12 max-w-full object-contain" />
+                            ) : (
+                              <span className="text-legend-blue font-semibold text-sm text-center">{sponsor.name}</span>
+                            )}
+                          </div>
+                        ))}
+                      </div>
+                    </div>
+                  );
+                })}
+              </CardContent>
+            </Card>
+          </section>
+        )}
+
+        {/* Category Sponsorship Opportunities */}
+        <section className="mb-16">
+          <h2 className="font-serif text-3xl font-bold text-legend-blue text-center mb-8">
+            Available Category Sponsorships
+          </h2>
+          <Card>
+            <CardContent className="p-8">
+              <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-7 gap-4">
+                {availableCategories.slice(0, 14).map((category) => {
+                  const Icon = category.icon;
+                  return (
+                    <div key={category.id} className={`${category.color} rounded-xl p-4 text-white text-center cursor-pointer hover:transform hover:scale-105 transition-all`}>
+                      <Icon className="w-6 h-6 mx-auto mb-2" />
+                      <h4 className="font-semibold text-xs mb-1">{category.name}</h4>
+                      <p className="text-xs opacity-90">$3,000-$5,000</p>
+                      <Button size="sm" variant="secondary" className="mt-2 bg-white/20 hover:bg-white/30 text-white border-0 text-xs">
+                        Claim
+                      </Button>
+                    </div>
+                  );
+                })}
+              </div>
+            </CardContent>
+          </Card>
+        </section>
+
+        {/* Sponsor Benefits Details */}
+        <section className="mb-16">
+          <h2 className="font-serif text-3xl font-bold text-legend-blue text-center mb-8">
+            Sponsor Benefits Breakdown
+          </h2>
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <Card>
+              <CardHeader>
+                <CardTitle className="text-legend-blue flex items-center">
+                  <Megaphone className="w-5 h-5 mr-2" />
+                  Marketing Value
+                </CardTitle>
+              </CardHeader>
+              <CardContent>
+                <ul className="space-y-3 text-sm">
+                  <li className="flex justify-between">
+                    <span>Logo placements on all materials</span>
+                    <span className="font-semibold text-legend-emerald">$2,000</span>
+                  </li>
+                  <li className="flex justify-between">
+                    <span>Email newsletter features</span>
+                    <span className="font-semibold text-legend-emerald">$2,000</span>
+                  </li>
+                  <li className="flex justify-between">
+                    <span>Dedicated social media promotion</span>
+                    <span className="font-semibold text-legend-emerald">$1,000</span>
+                  </li>
+                </ul>
+              </CardContent>
+            </Card>
+
+            <Card>
+              <CardHeader>
+                <CardTitle className="text-legend-blue flex items-center">
+                  <Trophy className="w-5 h-5 mr-2" />
+                  Event Value
+                </CardTitle>
+              </CardHeader>
+              <CardContent>
+                <ul className="space-y-3 text-sm">
+                  <li className="flex justify-between">
+                    <span>Speaking opportunities at gala</span>
+                    <span className="font-semibold text-legend-emerald">$1,000</span>
+                  </li>
+                  <li className="flex justify-between">
+                    <span>Exhibition booth space</span>
+                    <span className="font-semibold text-legend-emerald">$2,000</span>
+                  </li>
+                  <li className="flex justify-between">
+                    <span>VIP experiences and networking</span>
+                    <span className="font-semibold text-legend-emerald">$2,000</span>
+                  </li>
+                </ul>
+              </CardContent>
+            </Card>
+
+            <Card>
+              <CardHeader>
+                <CardTitle className="text-legend-blue flex items-center">
+                  <Camera className="w-5 h-5 mr-2" />
+                  Content Value
+                </CardTitle>
+              </CardHeader>
+              <CardContent>
+                <ul className="space-y-3 text-sm">
+                  <li className="flex justify-between">
+                    <span>Professional photography</span>
+                    <span className="font-semibold text-legend-emerald">$500</span>
+                  </li>
+                  <li className="flex justify-between">
+                    <span>Custom content creation</span>
+                    <span className="font-semibold text-legend-emerald">$1,500</span>
+                  </li>
+                  <li className="flex justify-between">
+                    <span>Post-event media assets</span>
+                    <span className="font-semibold text-legend-emerald">$500</span>
+                  </li>
+                </ul>
+              </CardContent>
+            </Card>
+          </div>
+        </section>
+
+        {/* Contact Section */}
+        <section>
+          <Card className="border-legend-gold bg-gradient-legend text-white">
+            <CardContent className="p-8 text-center">
+              <h2 className="font-serif text-3xl font-bold mb-4">Ready to Champion Local Business?</h2>
+              <p className="text-xl mb-8 text-gray-100">
+                Let's discuss how your organization can make a meaningful impact on Denver's local economy
+              </p>
+              
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8">
+                <div>
+                  <h3 className="font-semibold mb-4">Contact Information</h3>
+                  <div className="space-y-2 text-sm">
+                    <div className="flex items-center justify-center space-x-2">
+                      <Mail className="w-4 h-4" />
+                      <span>sponsors@locallegendsdenver.com</span>
+                    </div>
+                    <div className="flex items-center justify-center space-x-2">
+                      <Calendar className="w-4 h-4" />
+                      <span>Schedule a call anytime</span>
+                    </div>
+                  </div>
+                </div>
+                
+                <div>
+                  <h3 className="font-semibold mb-4">Partnership Opportunities</h3>
+                  <ul className="space-y-1 text-sm">
+                    <li>• Custom sponsorship packages available</li>
+                    <li>• In-kind sponsorship options</li>
+                    <li>• Year-round partnership opportunities</li>
+                  </ul>
+                </div>
+              </div>
+
+              <div className="flex flex-col sm:flex-row gap-4 justify-center">
+                <Button size="lg" className="bg-white text-legend-blue hover:bg-gray-100">
+                  <Mail className="w-5 h-5 mr-2" />
+                  Contact Our Team
+                </Button>
+                <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-legend-blue">
+                  <Calendar className="w-5 h-5 mr-2" />
+                  Schedule a Call
+                </Button>
+              </div>
+            </CardContent>
+          </Card>
+        </section>
+      </div>
+    </div>
+  );
+}

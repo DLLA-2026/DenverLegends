@@ -1,0 +1,288 @@
+import { 
+  users, businesses, nominations, votes, specialNominations, specialVotes, 
+  sponsors, campaignSettings,
+  type User, type InsertUser, type Business, type InsertBusiness,
+  type Nomination, type InsertNomination, type Vote, type InsertVote,
+  type SpecialNomination, type InsertSpecialNomination,
+  type SpecialVote, type InsertSpecialVote, type Sponsor, type InsertSponsor,
+  type CampaignSettings
+} from "@shared/schema";
+import { db } from "./db";
+import { eq, desc, and, sql, count } from "drizzle-orm";
+
+export interface IStorage {
+  // Users
+  getUser(id: string): Promise<User | undefined>;
+  getUserByEmail(email: string): Promise<User | undefined>;
+  createUser(user: InsertUser): Promise<User>;
+
+  // Businesses
+  getBusiness(id: string): Promise<Business | undefined>;
+  getBusinessByNameAndCategory(name: string, category: string): Promise<Business | undefined>;
+  createBusiness(business: InsertBusiness): Promise<Business>;
+  getBusinessesByCategory(category: string): Promise<Business[]>;
+  getAllBusinesses(): Promise<Business[]>;
+  claimBusiness(id: string, claimCode: string): Promise<Business | undefined>;
+
+  // Nominations
+  createNomination(nomination: InsertNomination): Promise<Nomination>;
+  getNominationsByBusiness(businessId: string): Promise<Nomination[]>;
+  getRecentNominations(limit: number): Promise<(Nomination & { business: Business; user: User | null })[]>;
+  approveNomination(id: string): Promise<void>;
+
+  // Votes
+  createVote(vote: InsertVote): Promise<Vote>;
+  hasUserVotedInCategory(userId: string, category: string, date: Date): Promise<boolean>;
+  getVoteCountByBusiness(businessId: string): Promise<number>;
+  getLeaderboardByCategory(category: string): Promise<(Business & { voteCount: number })[]>;
+
+  // Special nominations and votes
+  createSpecialNomination(nomination: InsertSpecialNomination): Promise<SpecialNomination>;
+  createSpecialVote(vote: InsertSpecialVote): Promise<SpecialVote>;
+  hasUserVotedInSpecialAward(userId: string, awardType: string, date: Date): Promise<boolean>;
+  getSpecialAwardLeaderboard(awardType: string): Promise<(Business & { voteCount: number })[]>;
+
+  // Sponsors
+  getSponsors(): Promise<Sponsor[]>;
+  getSponsorsByTier(tier: string): Promise<Sponsor[]>;
+  getCategorySponsor(category: string): Promise<Sponsor | undefined>;
+
+  // Campaign settings
+  getCampaignSettings(): Promise<CampaignSettings | undefined>;
+  updateCampaignStats(): Promise<void>;
+}
+
+export class DatabaseStorage implements IStorage {
+  async getUser(id: string): Promise<User | undefined> {
+    const [user] = await db.select().from(users).where(eq(users.id, id));
+    return user || undefined;
+  }
+
+  async getUserByEmail(email: string): Promise<User | undefined> {
+    const [user] = await db.select().from(users).where(eq(users.email, email));
+    return user || undefined;
+  }
+
+  async createUser(insertUser: InsertUser): Promise<User> {
+    const [user] = await db.insert(users).values(insertUser).returning();
+    return user;
+  }
+
+  async getBusiness(id: string): Promise<Business | undefined> {
+    const [business] = await db.select().from(businesses).where(eq(businesses.id, id));
+    return business || undefined;
+  }
+
+  async getBusinessByNameAndCategory(name: string, category: string): Promise<Business | undefined> {
+    const [business] = await db.select().from(businesses)
+      .where(and(eq(businesses.name, name), eq(businesses.category, category)));
+    return business || undefined;
+  }
+
+  async createBusiness(insertBusiness: InsertBusiness): Promise<Business> {
+    const [business] = await db.insert(businesses).values({
+      ...insertBusiness,
+      claimCode: `LEGEND${Math.random().toString(36).substring(2, 8).toUpperCase()}`
+    }).returning();
+    return business;
+  }
+
+  async getBusinessesByCategory(category: string): Promise<Business[]> {
+    return await db.select().from(businesses)
+      .where(and(eq(businesses.category, category), eq(businesses.verified, true)))
+      .orderBy(desc(businesses.createdAt));
+  }
+
+  async getAllBusinesses(): Promise<Business[]> {
+    return await db.select().from(businesses)
+      .where(eq(businesses.verified, true))
+      .orderBy(desc(businesses.createdAt));
+  }
+
+  async claimBusiness(id: string, claimCode: string): Promise<Business | undefined> {
+    const [business] = await db.update(businesses)
+      .set({ claimed: true })
+      .where(and(eq(businesses.id, id), eq(businesses.claimCode, claimCode)))
+      .returning();
+    return business || undefined;
+  }
+
+  async createNomination(insertNomination: InsertNomination): Promise<Nomination> {
+    const [nomination] = await db.insert(nominations).values(insertNomination).returning();
+    return nomination;
+  }
+
+  async getNominationsByBusiness(businessId: string): Promise<Nomination[]> {
+    return await db.select().from(nominations)
+      .where(eq(nominations.businessId, businessId))
+      .orderBy(desc(nominations.createdAt));
+  }
+
+  async getRecentNominations(limit: number): Promise<(Nomination & { business: Business; user: User | null })[]> {
+    const result = await db.select({
+      id: nominations.id,
+      businessId: nominations.businessId,
+      userId: nominations.userId,
+      reason: nominations.reason,
+      approved: nominations.approved,
+      createdAt: nominations.createdAt,
+      business: businesses,
+      user: users
+    })
+    .from(nominations)
+    .leftJoin(businesses, eq(nominations.businessId, businesses.id))
+    .leftJoin(users, eq(nominations.userId, users.id))
+    .where(eq(nominations.approved, true))
+    .orderBy(desc(nominations.createdAt))
+    .limit(limit);
+
+    return result.map(row => ({
+      ...row,
+      business: row.business!,
+      user: row.user
+    }));
+  }
+
+  async approveNomination(id: string): Promise<void> {
+    await db.update(nominations)
+      .set({ approved: true })
+      .where(eq(nominations.id, id));
+  }
+
+  async createVote(insertVote: InsertVote): Promise<Vote> {
+    const [vote] = await db.insert(votes).values(insertVote).returning();
+    return vote;
+  }
+
+  async hasUserVotedInCategory(userId: string, category: string, date: Date): Promise<boolean> {
+    const startOfDay = new Date(date);
+    startOfDay.setHours(0, 0, 0, 0);
+    const endOfDay = new Date(date);
+    endOfDay.setHours(23, 59, 59, 999);
+
+    const [result] = await db.select({ count: count() })
+      .from(votes)
+      .where(and(
+        eq(votes.userId, userId),
+        eq(votes.category, category),
+        sql`${votes.createdAt} >= ${startOfDay}`,
+        sql`${votes.createdAt} <= ${endOfDay}`
+      ));
+
+    return result.count > 0;
+  }
+
+  async getVoteCountByBusiness(businessId: string): Promise<number> {
+    const [result] = await db.select({ count: count() })
+      .from(votes)
+      .where(eq(votes.businessId, businessId));
+    return result.count;
+  }
+
+  async getLeaderboardByCategory(category: string): Promise<(Business & { voteCount: number })[]> {
+    const result = await db.select({
+      business: businesses,
+      voteCount: count(votes.id)
+    })
+    .from(businesses)
+    .leftJoin(votes, eq(businesses.id, votes.businessId))
+    .where(and(eq(businesses.category, category), eq(businesses.verified, true)))
+    .groupBy(businesses.id)
+    .orderBy(desc(count(votes.id)));
+
+    return result.map(row => ({
+      ...row.business,
+      voteCount: row.voteCount
+    }));
+  }
+
+  async createSpecialNomination(insertSpecialNomination: InsertSpecialNomination): Promise<SpecialNomination> {
+    const [nomination] = await db.insert(specialNominations).values(insertSpecialNomination).returning();
+    return nomination;
+  }
+
+  async createSpecialVote(insertSpecialVote: InsertSpecialVote): Promise<SpecialVote> {
+    const [vote] = await db.insert(specialVotes).values(insertSpecialVote).returning();
+    return vote;
+  }
+
+  async hasUserVotedInSpecialAward(userId: string, awardType: string, date: Date): Promise<boolean> {
+    const startOfDay = new Date(date);
+    startOfDay.setHours(0, 0, 0, 0);
+    const endOfDay = new Date(date);
+    endOfDay.setHours(23, 59, 59, 999);
+
+    const [result] = await db.select({ count: count() })
+      .from(specialVotes)
+      .where(and(
+        eq(specialVotes.userId, userId),
+        eq(specialVotes.awardType, awardType),
+        sql`${specialVotes.createdAt} >= ${startOfDay}`,
+        sql`${specialVotes.createdAt} <= ${endOfDay}`
+      ));
+
+    return result.count > 0;
+  }
+
+  async getSpecialAwardLeaderboard(awardType: string): Promise<(Business & { voteCount: number })[]> {
+    const result = await db.select({
+      business: businesses,
+      voteCount: count(specialVotes.id)
+    })
+    .from(businesses)
+    .leftJoin(specialVotes, eq(businesses.id, specialVotes.businessId))
+    .leftJoin(specialNominations, and(
+      eq(businesses.id, specialNominations.businessId),
+      eq(specialNominations.awardType, awardType),
+      eq(specialNominations.approved, true)
+    ))
+    .where(eq(businesses.verified, true))
+    .groupBy(businesses.id)
+    .orderBy(desc(count(specialVotes.id)));
+
+    return result.map(row => ({
+      ...row.business,
+      voteCount: row.voteCount
+    }));
+  }
+
+  async getSponsors(): Promise<Sponsor[]> {
+    return await db.select().from(sponsors)
+      .where(eq(sponsors.active, true))
+      .orderBy(sponsors.tier);
+  }
+
+  async getSponsorsByTier(tier: string): Promise<Sponsor[]> {
+    return await db.select().from(sponsors)
+      .where(and(eq(sponsors.tier, tier), eq(sponsors.active, true)));
+  }
+
+  async getCategorySponsor(category: string): Promise<Sponsor | undefined> {
+    const [sponsor] = await db.select().from(sponsors)
+      .where(and(eq(sponsors.categorySponsorship, category), eq(sponsors.active, true)));
+    return sponsor || undefined;
+  }
+
+  async getCampaignSettings(): Promise<CampaignSettings | undefined> {
+    const [settings] = await db.select().from(campaignSettings)
+      .orderBy(desc(campaignSettings.updatedAt))
+      .limit(1);
+    return settings || undefined;
+  }
+
+  async updateCampaignStats(): Promise<void> {
+    const [nomCount] = await db.select({ count: count() }).from(nominations);
+    const [voteCount] = await db.select({ count: count() }).from(votes);
+    const [businessCount] = await db.select({ count: count() }).from(businesses);
+
+    await db.update(campaignSettings)
+      .set({
+        totalNominations: nomCount.count,
+        totalVotes: voteCount.count,
+        totalBusinesses: businessCount.count,
+        updatedAt: new Date()
+      });
+  }
+}
+
+export const storage = new DatabaseStorage();

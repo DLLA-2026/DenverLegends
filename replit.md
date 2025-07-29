@@ -1,0 +1,100 @@
+# Local Legends Denver Awards Website
+
+## Overview
+
+This is a full-stack web application for the Local Legends Denver Awards™ - "The People's Choice Awards for the Most Loved Local Businesses in the Mile High City." The application is built as a community-driven contest platform where Denver residents can nominate and vote for their favorite local, independently-owned businesses across multiple categories.
+
+## User Preferences
+
+Preferred communication style: Simple, everyday language.
+
+## System Architecture
+
+The application follows a monorepo structure with a clear separation between client, server, and shared components:
+
+- **Frontend**: React-based SPA using Vite as the build tool
+- **Backend**: Express.js REST API server
+- **Database**: PostgreSQL with Drizzle ORM
+- **Styling**: Tailwind CSS with shadcn/ui components
+- **Type Safety**: Full TypeScript implementation across the stack
+
+### Architecture Decision Rationale
+
+The chosen architecture provides:
+- **Monorepo Benefits**: Shared types and schemas between client/server reduce duplication and improve type safety
+- **Modern React Stack**: Vite provides fast development and optimized production builds
+- **Component System**: shadcn/ui offers consistent, accessible components with customizable styling
+- **Database Performance**: PostgreSQL with Drizzle provides type-safe database operations and good performance
+
+## Key Components
+
+### Frontend Architecture
+- **React Router**: Uses Wouter for lightweight client-side routing
+- **State Management**: React Query for server state, React hooks for local state
+- **UI Components**: shadcn/ui component library with Radix UI primitives
+- **Styling**: Tailwind CSS with custom brand colors and category-specific theming
+- **Forms**: React Hook Form with Zod validation
+
+### Backend Architecture
+- **Express Server**: REST API with middleware for logging and error handling
+- **Database Layer**: Drizzle ORM with connection pooling via Neon serverless
+- **Storage Interface**: Abstracted storage layer for database operations
+- **Route Organization**: Centralized route registration with clear API structure
+
+### Database Schema
+- **Users**: Email-based user system with newsletter opt-in
+- **Businesses**: Categories, neighborhoods, claim codes, verification status
+- **Nominations**: User nominations with approval workflow
+- **Votes**: Daily voting limits per category with vote counting
+- **Special Awards**: Separate voting system for special recognition categories
+- **Sponsors**: Tiered sponsorship system with category associations
+- **Campaign Settings**: Global application state and configuration
+
+## Data Flow
+
+1. **User Registration**: Email capture creates user accounts
+2. **Business Nomination**: Users nominate businesses which require approval
+3. **Voting Process**: Approved businesses can receive daily votes per category
+4. **Leaderboards**: Real-time vote counting and ranking displays
+5. **Business Claims**: Business owners can claim their listings with claim codes
+6. **Admin Workflow**: Nomination approval and campaign phase management
+
+## External Dependencies
+
+### Core Dependencies
+- **@neondatabase/serverless**: PostgreSQL database connection
+- **drizzle-orm**: Type-safe database operations
+- **@tanstack/react-query**: Server state management
+- **@radix-ui/***: Accessible UI primitives
+- **react-hook-form**: Form handling and validation
+- **zod**: Runtime type validation
+- **tailwindcss**: Utility-first CSS framework
+
+### Development Tools
+- **Vite**: Build tool and development server
+- **TypeScript**: Type checking and IntelliSense
+- **ESBuild**: Server-side bundling for production
+
+### External Services
+- **Neon Database**: Serverless PostgreSQL hosting
+- **SendGrid**: Email delivery (configured but not implemented)
+- **Stripe**: Payment processing (configured but not implemented)
+
+## Deployment Strategy
+
+### Development
+- Vite dev server with HMR for frontend
+- Node.js with tsx for backend development
+- Database migrations via Drizzle Kit
+
+### Production Build
+- Frontend: Vite builds static assets to `dist/public`
+- Backend: ESBuild bundles Node.js server to `dist/index.js`
+- Database: Drizzle push for schema deployment
+
+### Environment Configuration
+- `DATABASE_URL`: Required PostgreSQL connection string
+- Development/production environment detection
+- Replit-specific tooling and error overlays in development
+
+The application is designed to be deployed on platforms like Replit, with the backend serving both API routes and static frontend assets in production.
