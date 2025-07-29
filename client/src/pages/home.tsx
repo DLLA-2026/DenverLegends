@@ -116,6 +116,41 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Stats Section */}
+      <section className="py-16 bg-white">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="bg-gradient-to-r from-blue-900 via-blue-800 to-teal-600 rounded-3xl p-12 text-center text-white shadow-2xl">
+            <h2 className="text-3xl md:text-4xl font-bold mb-4">
+              This isn't just a contest
+            </h2>
+            <p className="text-lg md:text-xl text-blue-100 mb-12 max-w-3xl mx-auto">
+              It's a movement to support our local economy and celebrate the unique character that makes Denver home.
+            </p>
+            
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+              <div className="text-center">
+                <div className="text-4xl md:text-5xl font-bold text-yellow-400 mb-2">
+                  {campaignSettings?.totalNominations || 500}+
+                </div>
+                <div className="text-lg text-blue-100">Businesses Nominated</div>
+              </div>
+              <div className="text-center">
+                <div className="text-4xl md:text-5xl font-bold text-yellow-400 mb-2">
+                  {campaignSettings?.totalVotes ? `${Math.floor(campaignSettings.totalVotes / 1000)},000` : '5,000'}+
+                </div>
+                <div className="text-lg text-blue-100">Votes Cast</div>
+              </div>
+              <div className="text-center">
+                <div className="text-4xl md:text-5xl font-bold text-yellow-400 mb-2">
+                  18
+                </div>
+                <div className="text-lg text-blue-100">Categories</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* What Is a Local Legend Section */}
       <section className="py-20 bg-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
