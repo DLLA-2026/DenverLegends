@@ -30,7 +30,9 @@ export default function Navigation() {
           {/* Logo */}
           <Link href="/" className="flex items-center">
             <div className="flex-shrink-0 flex items-center">
-              <Crown className="w-6 h-6 text-legend-gold mr-2" />
+              <div className="w-8 h-8 bg-legend-gold rounded-full flex items-center justify-center mr-2">
+                <Crown className="w-5 h-5 text-legend-blue" />
+              </div>
               <div>
                 <h1 className="font-script text-2xl font-bold text-legend-gold">Local Legends</h1>
                 <p className="text-xs text-legend-blue font-semibold">DENVER AWARDS</p>

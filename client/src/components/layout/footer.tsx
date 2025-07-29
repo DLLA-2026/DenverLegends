@@ -11,7 +11,9 @@ export default function Footer() {
           {/* Brand */}
           <div className="md:col-span-2">
             <div className="flex items-center mb-2">
-              <Crown className="w-8 h-8 text-legend-gold mr-3" />
+              <div className="w-10 h-10 bg-legend-gold rounded-full flex items-center justify-center mr-3">
+                <Crown className="w-6 h-6 text-legend-blue" />
+              </div>
               <div>
                 <h3 className="font-script text-3xl font-bold text-legend-gold">Local Legends</h3>
                 <p className="text-sm text-legend-gold font-semibold">DENVER AWARDS</p>
