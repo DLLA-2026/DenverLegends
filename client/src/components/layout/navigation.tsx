@@ -30,7 +30,7 @@ export default function Navigation() {
           {/* Logo */}
           <Link href="/" className="flex items-center">
             <div className="flex-shrink-0 flex items-center">
-              <div className="w-8 h-8 bg-legend-gold rounded-full flex items-center justify-center mr-2">
+              <div className="w-8 h-8 bg-gradient-to-br from-legend-gold to-yellow-400 rounded-full flex items-center justify-center mr-2">
                 <Crown className="w-5 h-5 text-legend-blue" />
               </div>
               <div>
