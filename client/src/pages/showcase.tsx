@@ -95,17 +95,10 @@ export default function Showcase() {
       available: true
     },
     {
-      id: 'nominee-free',
-      name: 'Nominee (Free)',
-      price: 0,
-      description: 'Free admission for nominees + 1 guest',
-      available: true
-    },
-    {
       id: 'winner-premium',
       name: 'Winner Premium',
       price: 0,
-      description: 'Winners receive 2 additional free tickets',
+      description: 'Winners receive 2 complimentary tickets',
       available: true
     }
   ];
