@@ -277,7 +277,7 @@ export default function Claim() {
           <div className="lg:col-span-2">
             <Card>
               <CardHeader>
-                <CardTitle className="text-legend-blue">Claim Your Business</CardTitle>
+                <CardTitle className="text-legend-blue">Claim Your Promotional Toolkit</CardTitle>
                 <CardDescription>
                   Enter your business ID and claim code to access your nominee benefits
                 </CardDescription>
