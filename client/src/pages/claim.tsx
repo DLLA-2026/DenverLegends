@@ -367,7 +367,7 @@ export default function Claim() {
                   </li>
                   <li className="flex items-start space-x-2">
                     <CheckCircle className="w-4 h-4 text-legend-emerald mt-0.5" />
-                    <span>Real-time vote tracking dashboard</span>
+                    <span>Real-time vote tracking</span>
                   </li>
                 </ul>
               </CardContent>
