@@ -299,7 +299,7 @@ export default function Home() {
           </div>
 
           {/* Special Awards Section */}
-          <div className="bg-gradient-legend rounded-3xl p-8 text-white">
+          <div className="bg-legend-blue rounded-3xl p-8 text-white">
             <h3 className="font-serif text-3xl font-bold text-center mb-8">Special Recognition Awards</h3>
             <div className="grid grid-cols-1 md:grid-cols-4 gap-6">
               {SPECIAL_AWARDS.map((award) => {

@@ -248,7 +248,7 @@ export default function VotePage() {
             {/* Special Awards */}
             <div>
               <h2 className="font-serif text-2xl font-bold text-legend-blue mb-6">Special Recognition Awards</h2>
-              <div className="bg-gradient-legend rounded-3xl p-8 text-white">
+              <div className="bg-legend-blue rounded-3xl p-8 text-white">
                 <div className="grid grid-cols-1 md:grid-cols-4 gap-6">
                   {filteredSpecialAwards.map((award) => {
                     const Icon = award.icon;
