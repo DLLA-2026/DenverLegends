@@ -14,7 +14,6 @@ export default function Navigation() {
     { href: '/vote', label: 'Vote' },
     { href: '/winners', label: 'Winners' },
     { href: '/sponsors', label: 'Sponsors' },
-    { href: '/sponsor-analytics', label: 'Analytics' },
     { href: '/about', label: 'About' },
     { href: '/showcase', label: 'Event' }
   ];

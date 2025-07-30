@@ -6,6 +6,7 @@ import { Separator } from '@/components/ui/separator';
 import { Progress } from '@/components/ui/progress';
 import { BUSINESS_CATEGORIES, SPONSOR_TIERS } from '@/lib/constants';
 import { HandHeart, Crown, Star, Users, BarChart3, Mail, Calendar, Gift, Trophy, Megaphone, Camera, Building, MapPin } from 'lucide-react';
+import { Link } from 'wouter';
 
 interface Sponsor {
   id: string;
@@ -571,6 +572,26 @@ export default function Sponsors() {
               </div>
             </CardContent>
           </Card>
+        </section>
+
+        {/* Analytics Access */}
+        <section className="mt-16 mb-8">
+          <div className="text-center">
+            <Card className="border-legend-blue/20 bg-gray-50">
+              <CardContent className="p-6">
+                <h3 className="font-semibold text-legend-blue mb-2">Sponsor Analytics Dashboard</h3>
+                <p className="text-gray-600 mb-4 text-sm">
+                  Access detailed performance metrics and engagement analytics for your sponsorship investment
+                </p>
+                <Link href="/sponsor-analytics">
+                  <Button className="bg-legend-blue text-white hover:bg-blue-700">
+                    <BarChart3 className="w-4 h-4 mr-2" />
+                    View Analytics Dashboard
+                  </Button>
+                </Link>
+              </CardContent>
+            </Card>
+          </div>
         </section>
       </div>
     </div>
