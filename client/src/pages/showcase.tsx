@@ -95,10 +95,10 @@ export default function Showcase() {
       available: true
     },
     {
-      id: 'winner-premium',
-      name: 'Winner Premium',
-      price: 0,
-      description: 'Winners receive 2 complimentary tickets',
+      id: 'vip-admission',
+      name: 'VIP Admission',
+      price: 125,
+      description: 'Premium experience with exclusive benefits',
       available: true
     }
   ];
