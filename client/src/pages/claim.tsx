@@ -268,7 +268,7 @@ export default function Claim() {
             You've Been Nominated!
           </h1>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-            Claim your business profile to access your nominee dashboard, promotional toolkit, and exclusive benefits
+            Claim your business profile to access your promotional toolkit and exclusive benefits
           </p>
         </div>
 
@@ -386,11 +386,11 @@ export default function Claim() {
                   </div>
                   <div className="flex items-start space-x-3">
                     <div className="w-6 h-6 bg-legend-gold rounded-full flex items-center justify-center text-xs font-bold text-legend-blue">2</div>
-                    <span>Access your nominee dashboard and promotional tools</span>
+                    <span>Access your promotional tools and resources</span>
                   </div>
                   <div className="flex items-start space-x-3">
                     <div className="w-6 h-6 bg-legend-gold rounded-full flex items-center justify-center text-xs font-bold text-legend-blue">3</div>
-                    <span>Share with customers and track your votes in real-time</span>
+                    <span>Share with customers and watch the leaderboards</span>
                   </div>
                 </div>
               </CardContent>
