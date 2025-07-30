@@ -322,7 +322,7 @@ export default function Showcase() {
               <CardContent className="space-y-4">
                 <div className="flex items-center space-x-3">
                   <Calendar className="w-5 h-5 text-legend-gold" />
-                  <span className="text-gray-700">Saturday, March 15th, 2025</span>
+                  <span className="text-gray-700">Saturday, September 27th, 2025</span>
                 </div>
                 <div className="flex items-center space-x-3">
                   <Clock className="w-5 h-5 text-legend-gold" />

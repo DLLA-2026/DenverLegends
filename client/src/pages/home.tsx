@@ -423,7 +423,7 @@ export default function Home() {
               <div className="space-y-4 mb-8">
                 <div className="flex items-center space-x-3">
                   <Clock className="w-5 h-5 text-legend-gold" />
-                  <span className="text-gray-700">Saturday, March 15th, 2025 • 6:00 PM - 10:00 PM</span>
+                  <span className="text-gray-700">Saturday, September 27th, 2025 • 6:00 PM - 10:00 PM</span>
                 </div>
                 <div className="flex items-center space-x-3">
                   <MapPin className="w-5 h-5 text-legend-gold" />

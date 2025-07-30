@@ -7,10 +7,10 @@ import { Info, Calendar, Users, Award, Mail, Phone, MapPin, Clock, CheckCircle, 
 
 export default function About() {
   const timeline = [
-    { phase: 'Nominations Open', date: 'January 15 - February 15', status: 'active' },
-    { phase: 'Nominations Close', date: 'February 15', status: 'upcoming' },
-    { phase: 'Voting Period', date: 'February 16 - March 10', status: 'upcoming' },
-    { phase: 'Winners Announced', date: 'March 15 at Awards Gala', status: 'upcoming' },
+    { phase: 'Nominations Open', date: 'August 15 - August 31', status: 'active' },
+    { phase: 'Finalists Selection', date: 'September 1 - September 5', status: 'upcoming' },
+    { phase: 'Voting Period', date: 'September 8 - September 22', status: 'upcoming' },
+    { phase: 'Winners Announced', date: 'September 27th at Awards Gala', status: 'upcoming' },
   ];
 
   const eligibilityCriteria = [
@@ -250,7 +250,7 @@ export default function About() {
             <div className="space-y-4 text-sm text-gray-700">
               <div>
                 <h3 className="font-semibold text-legend-blue mb-2">Contest Period</h3>
-                <p>The 2025 Denver Local Legends Awards contest begins January 15, 2025 and ends March 15, 2025 at 11:59 PM MST.</p>
+                <p>The 2025 Denver Local Legends Awards contest begins August 15, 2025 and ends September 27, 2025 at 11:59 PM MST.</p>
               </div>
               
               <div>
