@@ -1,320 +1,559 @@
 <svg viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <!-- Gradients for sky and neighborhood -->
+    <!-- Realistic gradients and shadows -->
     <linearGradient id="skyGradient" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" style="stop-color:#87CEEB;stop-opacity:1" />
-      <stop offset="100%" style="stop-color:#E0F6FF;stop-opacity:1" />
+      <stop offset="0%" style="stop-color:#4A90E2;stop-opacity:1" />
+      <stop offset="30%" style="stop-color:#7BB3F0;stop-opacity:1" />
+      <stop offset="70%" style="stop-color:#B8D4F0;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#E8F4FD;stop-opacity:1" />
     </linearGradient>
     
-    <linearGradient id="sunGradient" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" style="stop-color:#fbbf24;stop-opacity:1" />
-      <stop offset="100%" style="stop-color:#f59e0b;stop-opacity:0.9" />
+    <linearGradient id="sunGradient" cx="30%" cy="30%" r="70%">
+      <stop offset="0%" style="stop-color:#FFF8DC;stop-opacity:1" />
+      <stop offset="40%" style="stop-color:#FFE135;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FFA500;stop-opacity:0.8" />
     </linearGradient>
     
     <linearGradient id="goldGradient" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" style="stop-color:#fbbf24;stop-opacity:1" />
-      <stop offset="100%" style="stop-color:#f59e0b;stop-opacity:1" />
+      <stop offset="0%" style="stop-color:#FFD700;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#FFA500;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#FF8C00;stop-opacity:1" />
     </linearGradient>
     
-    <linearGradient id="buildingGradient" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" style="stop-color:#E2E8F0;stop-opacity:1" />
-      <stop offset="100%" style="stop-color:#CBD5E0;stop-opacity:1" />
+    <!-- Building gradients for depth -->
+    <linearGradient id="brickGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#8B4513;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#A0522D;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#654321;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="victorianGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#E6E6FA;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#D8BFD8;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#C8A2C8;stop-opacity:1" />
+    </linearGradient>
+    
+    <linearGradient id="shadowGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#000000;stop-opacity:0.3" />
+      <stop offset="100%" style="stop-color:#000000;stop-opacity:0" />
+    </linearGradient>
+    
+    <!-- Tree foliage gradient -->
+    <radialGradient id="foliageGradient" cx="40%" cy="30%" r="70%">
+      <stop offset="0%" style="stop-color:#90EE90;stop-opacity:1" />
+      <stop offset="60%" style="stop-color:#228B22;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#006400;stop-opacity:1" />
+    </radialGradient>
+    
+    <!-- Window reflections -->
+    <linearGradient id="windowGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#87CEEB;stop-opacity:0.9" />
+      <stop offset="50%" style="stop-color:#4169E1;stop-opacity:0.7" />
+      <stop offset="100%" style="stop-color:#191970;stop-opacity:0.8" />
+    </linearGradient>
+    
+    <!-- Street gradient -->
+    <linearGradient id="streetGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#696969;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2F4F4F;stop-opacity:1" />
     </linearGradient>
   </defs>
   
-  <!-- Sky background -->
+  <!-- Realistic sky with atmospheric perspective -->
   <rect width="1920" height="1080" fill="url(#skyGradient)"/>
   
-  <!-- Colorado sun -->
-  <circle cx="1600" cy="180" r="60" fill="url(#sunGradient)"/>
-  <g stroke="#fbbf24" stroke-width="6" opacity="0.8">
-    <line x1="1600" y1="80" x2="1600" y2="100"/>
-    <line x1="1600" y1="260" x2="1600" y2="280"/>
-    <line x1="1500" y1="180" x2="1520" y2="180"/>
-    <line x1="1680" y1="180" x2="1700" y2="180"/>
-    <line x1="1542" y1="122" x2="1558" y2="138"/>
-    <line x1="1642" y1="222" x2="1658" y2="238"/>
-    <line x1="1542" y1="238" x2="1558" y2="222"/>
-    <line x1="1642" y1="138" x2="1658" y2="122"/>
-  </g>
+  <!-- Distant Colorado foothills -->
+  <path d="M 0 450 C 400 420, 800 440, 1200 410 C 1400 400, 1600 420, 1920 400 L 1920 1080 L 0 1080 Z" fill="#B0C4DE" opacity="0.6"/>
   
-  <!-- Distant hills/foothills -->
-  <path d="M 0 400 L 1920 300 L 1920 1080 L 0 1080 Z" fill="#a8b3c1" opacity="0.6"/>
+  <!-- Mid-distance hills -->
+  <path d="M 0 500 C 300 480, 600 490, 900 470 C 1200 450, 1500 460, 1920 450 L 1920 1080 L 0 1080 Z" fill="#9FB4D3" opacity="0.7"/>
   
-  <!-- Walkable Highlands neighborhood - Victorian houses and local businesses -->
+  <!-- Colorado sun with realistic lighting -->
+  <circle cx="1650" cy="200" r="45" fill="url(#sunGradient)"/>
+  <circle cx="1650" cy="200" r="55" fill="#FFF8DC" opacity="0.3"/>
+  <circle cx="1650" cy="200" r="70" fill="#FFF8DC" opacity="0.15"/>
   
-  <!-- Victorian House 1 -->
-  <g transform="translate(50,500)">
-    <rect x="0" y="50" width="160" height="180" fill="#8B7D6B"/>
-    <rect x="10" y="60" width="140" height="120" fill="#F5E6D3"/>
-    <!-- Bay windows -->
-    <rect x="20" y="70" width="30" height="60" fill="#4A90E2"/>
-    <rect x="60" y="70" width="30" height="60" fill="#4A90E2"/>
-    <rect x="110" y="70" width="30" height="60" fill="#4A90E2"/>
-    <!-- Victorian details -->
-    <polygon points="0,50 80,20 160,50" fill="#8B4513"/>
-    <rect x="70" y="140" width="20" height="40" fill="#654321"/>
-    <!-- Front porch -->
-    <rect x="30" y="180" width="100" height="50" fill="#8B7D6B"/>
-    <rect x="30" y="180" width="100" height="8" fill="#654321"/>
-    <!-- Decorative trim -->
-    <rect x="5" y="40" width="150" height="8" fill="#654321"/>
-  </g>
+  <!-- Highlands neighborhood street scene -->
   
-  <!-- Local Coffee Shop (brick building) -->
-  <g transform="translate(240,520)">
-    <rect x="0" y="0" width="150" height="210" fill="#8B4513"/>
-    <rect x="10" y="10" width="130" height="150" fill="#D2B48C"/>
-    <rect x="20" y="20" width="50" height="100" fill="#4A90E2"/>
-    <rect x="80" y="20" width="50" height="100" fill="#4A90E2"/>
-    <!-- Flat roof -->
-    <rect x="0" y="0" width="150" height="15" fill="#654321"/>
-    <!-- Coffee sign -->
-    <rect x="15" y="130" width="120" height="25" fill="#1A365D"/>
-    <text x="75" y="250" text-anchor="middle" fill="#2D3748" font-family="serif" font-size="16" font-weight="bold">COFFEE</text>
-    <!-- Entrance -->
-    <rect x="60" y="170" width="30" height="40" fill="#654321"/>
-  </g>
-  
-  <!-- Victorian House 2 -->
-  <g transform="translate(420,480)">
-    <rect x="0" y="50" width="180" height="200" fill="#6B5B95"/>
-    <rect x="15" y="65" width="150" height="135" fill="#E6E6FA"/>
-    <!-- Turret -->
-    <circle cx="160" cy="125" r="35" fill="#6B5B95"/>
-    <polygon points="125,90 160,70 195,90" fill="#4B0082"/>
-    <!-- Windows -->
-    <rect x="25" y="75" width="35" height="70" fill="#4A90E2"/>
-    <rect x="70" y="75" width="35" height="70" fill="#4A90E2"/>
-    <rect x="115" y="75" width="35" height="70" fill="#4A90E2"/>
-    <!-- Victorian roof -->
-    <polygon points="0,50 90,15 180,50" fill="#4B0082"/>
-    <!-- Entrance -->
-    <rect x="80" y="150" width="25" height="50" fill="#654321"/>
-    <!-- Front steps -->
-    <rect x="70" y="200" width="45" height="50" fill="#8B7D6B"/>
-  </g>
-  
-  <!-- Local Restaurant -->
-  <g transform="translate(630,540)">
-    <rect x="0" y="0" width="170" height="190" fill="#8B0000"/>
-    <rect x="10" y="10" width="150" height="130" fill="#F5DEB3"/>
-    <rect x="20" y="20" width="45" height="90" fill="#4A90E2"/>
-    <rect x="75" y="20" width="45" height="90" fill="#4A90E2"/>
-    <rect x="130" y="20" width="30" height="90" fill="#4A90E2"/>
-    <!-- Slanted roof -->
-    <polygon points="0,0 85,−20 170,0" fill="#4B0000"/>
-    <!-- Restaurant sign -->
-    <rect x="15" y="120" width="140" height="20" fill="#FFD700"/>
-    <text x="85" y="220" text-anchor="middle" fill="#2D3748" font-family="serif" font-size="16" font-weight="bold">BISTRO</text>
-    <!-- Entrance with awning -->
-    <rect x="65" y="150" width="40" height="40" fill="#654321"/>
-    <polygon points="55,150 105,140 115,150" fill="#FF6347"/>
-  </g>
-  
-  <!-- Local Bookstore -->
-  <g transform="translate(830,560)">
-    <rect x="0" y="0" width="140" height="170" fill="#228B22"/>
-    <rect x="10" y="10" width="120" height="110" fill="#F0F8FF"/>
-    <rect x="20" y="20" width="40" height="80" fill="#4A90E2"/>
-    <rect x="70" y="20" width="40" height="80" fill="#4A90E2"/>
-    <rect x="120" y="20" width="20" height="80" fill="#4A90E2"/>
-    <!-- Bookstore roof -->
-    <polygon points="0,0 70,−15 140,0" fill="#006400"/>
-    <!-- Books in window -->
-    <rect x="25" y="30" width="30" height="60" fill="#1f2937"/>
-    <rect x="75" y="30" width="30" height="60" fill="#1f2937"/>
-    <text x="70" y="200" text-anchor="middle" fill="#2D3748" font-family="serif" font-size="16" font-weight="bold">BOOKS</text>
-    <!-- Door -->
-    <rect x="55" y="130" width="30" height="40" fill="#654321"/>
-  </g>
-  
-  <!-- Victorian House 3 -->
-  <g transform="translate(1000,490)">
-    <rect x="0" y="50" width="170" height="190" fill="#8B4513"/>
-    <rect x="15" y="65" width="140" height="125" fill="#DEB887"/>
-    <!-- Steep Victorian roof -->
-    <polygon points="0,50 85,10 170,50" fill="#654321"/>
-    <!-- Dormer windows -->
-    <rect x="30" y="30" width="25" height="30" fill="#4A90E2"/>
-    <rect x="115" y="30" width="25" height="30" fill="#4A90E2"/>
-    <!-- Main windows -->
-    <rect x="25" y="75" width="40" height="70" fill="#4A90E2"/>
-    <rect x="75" y="75" width="40" height="70" fill="#4A90E2"/>
-    <rect x="125" y="75" width="30" height="70" fill="#4A90E2"/>
-    <!-- Front door -->
-    <rect x="70" y="155" width="30" height="50" fill="#654321"/>
-    <!-- Wraparound porch -->
-    <rect x="10" y="190" width="150" height="50" fill="#8B7D6B"/>
-  </g>
-  
-  <!-- Local Brewery -->
-  <g transform="translate(1200,550)">
-    <rect x="0" y="0" width="180" height="180" fill="#92400e"/>
-    <rect x="15" y="15" width="150" height="115" fill="#D97706"/>
-    <rect x="25" y="25" width="45" height="85" fill="#4A90E2"/>
-    <rect x="80" y="25" width="45" height="85" fill="#4A90E2"/>
-    <rect x="135" y="25" width="30" height="85" fill="#4A90E2"/>
-    <!-- Industrial roof -->
-    <rect x="0" y="0" width="180" height="20" fill="#78350f"/>
-    <!-- Brewery tanks visible -->
-    <circle cx="40" cy="70" r="12" fill="#C0C0C0"/>
-    <circle cx="70" cy="70" r="12" fill="#C0C0C0"/>
-    <circle cx="100" cy="70" r="12" fill="#C0C0C0"/>
-    <text x="90" y="210" text-anchor="middle" fill="#2D3748" font-family="serif" font-size="16" font-weight="bold">BREWERY</text>
-    <!-- Loading dock -->
-    <rect x="130" y="140" width="50" height="40" fill="#654321"/>
-  </g>
-  
-  <!-- Victorian House 4 -->
-  <g transform="translate(1410,510)">
-    <rect x="0" y="50" width="150" height="170" fill="#4B0082"/>
-    <rect x="10" y="60" width="130" height="110" fill="#E6E6FA"/>
-    <!-- Queen Anne style tower -->
-    <polygon points="130,50 150,30 170,50 170,120 130,120" fill="#4B0082"/>
-    <polygon points="130,30 150,10 170,30" fill="#2F0052"/>
-    <!-- Windows -->
-    <rect x="20" y="70" width="30" height="60" fill="#4A90E2"/>
-    <rect x="60" y="70" width="30" height="60" fill="#4A90E2"/>
-    <rect x="100" y="70" width="25" height="60" fill="#4A90E2"/>
-    <!-- Main roof -->
-    <polygon points="0,50 75,20 150,50" fill="#2F0052"/>
-    <!-- Door -->
-    <rect x="65" y="140" width="25" height="40" fill="#654321"/>
-  </g>
-  
-  <!-- Tree-lined street -->
-  <rect x="0" y="730" width="1920" height="150" fill="#36454F"/>
-  <rect x="0" y="760" width="1920" height="15" fill="#FFFF00" opacity="0.3"/>
-  
-  <!-- Street trees (mature neighborhood trees) -->
-  <g>
-    <!-- Tree 1 -->
-    <rect x="180" y="650" width="15" height="80" fill="#8B4513"/>
-    <circle cx="188" cy="640" r="45" fill="#228B22"/>
-    
-    <!-- Tree 2 -->
-    <rect x="380" y="660" width="15" height="70" fill="#8B4513"/>
-    <circle cx="388" cy="650" r="40" fill="#228B22"/>
-    
-    <!-- Tree 3 -->
-    <rect x="580" y="650" width="15" height="80" fill="#8B4513"/>
-    <circle cx="588" cy="640" r="45" fill="#228B22"/>
-    
-    <!-- Tree 4 -->
-    <rect x="780" y="660" width="15" height="70" fill="#8B4513"/>
-    <circle cx="788" cy="650" r="40" fill="#228B22"/>
-    
-    <!-- Tree 5 -->
-    <rect x="980" y="650" width="15" height="80" fill="#8B4513"/>
-    <circle cx="988" cy="640" r="45" fill="#228B22"/>
-    
-    <!-- Tree 6 -->
-    <rect x="1180" y="660" width="15" height="70" fill="#8B4513"/>
-    <circle cx="1188" cy="650" r="40" fill="#228B22"/>
-    
-    <!-- Tree 7 -->
-    <rect x="1380" y="650" width="15" height="80" fill="#8B4513"/>
-    <circle cx="1388" cy="640" r="45" fill="#228B22"/>
-  </g>
-  
-  <!-- Historic street lamps -->
-  <g fill="#2F4F4F">
-    <rect x="320" y="680" width="8" height="50"/>
-    <rect x="520" y="680" width="8" height="50"/>
-    <rect x="720" y="680" width="8" height="50"/>
-    <rect x="920" y="680" width="8" height="50"/>
-    <rect x="1120" y="680" width="8" height="50"/>
-    <rect x="1320" y="680" width="8" height="50"/>
-  </g>
-  <g fill="#FFD700" opacity="0.8">
-    <circle cx="324" cy="675" r="12"/>
-    <circle cx="524" cy="675" r="12"/>
-    <circle cx="724" cy="675" r="12"/>
-    <circle cx="924" cy="675" r="12"/>
-    <circle cx="1124" cy="675" r="12"/>
-    <circle cx="1324" cy="675" r="12"/>
-  </g>
-  
-  <!-- People walking and enjoying the neighborhood -->
-  <g fill="#2D3748">
-    <!-- Person 1 -->
-    <circle cx="280" cy="710" r="8"/>
-    <rect x="276" y="718" width="8" height="15"/>
-    
-    <!-- Person 2 -->
-    <circle cx="450" cy="715" r="8"/>
-    <rect x="446" y="723" width="8" height="12"/>
-    
-    <!-- Person 3 -->
-    <circle cx="680" cy="710" r="8"/>
-    <rect x="676" y="718" width="8" height="15"/>
-    
-    <!-- Person 4 -->
-    <circle cx="850" cy="715" r="8"/>
-    <rect x="846" y="723" width="8" height="12"/>
-    
-    <!-- Person 5 -->
-    <circle cx="1050" cy="710" r="8"/>
-    <rect x="1046" y="718" width="8" height="15"/>
-  </g>
+  <!-- Street surface with perspective -->
+  <path d="M 0 780 C 480 760, 960 750, 1440 760 C 1680 765, 1800 770, 1920 775 L 1920 880 C 1800 890, 1680 895, 1440 900 C 960 910, 480 920, 0 940 Z" fill="url(#streetGradient)"/>
   
   <!-- Sidewalks -->
-  <rect x="0" y="745" width="1920" height="25" fill="#D3D3D3"/>
+  <path d="M 0 740 C 480 720, 960 710, 1440 720 C 1680 725, 1800 730, 1920 735 L 1920 780 C 1800 770, 1680 765, 1440 760 C 960 750, 480 760, 0 780 Z" fill="#D3D3D3"/>
+  <path d="M 0 880 C 480 900, 960 910, 1440 900 C 1680 895, 1800 890, 1920 885 L 1920 920 C 1800 925, 1680 930, 1440 935 C 960 945, 480 955, 0 975 Z" fill="#D3D3D3"/>
   
-  <!-- Storefront awnings and details -->
-  <rect x="250" y="510" width="130" height="20" fill="#DC143C"/>
-  <rect x="640" y="530" width="150" height="20" fill="#FF6347"/>
-  <rect x="840" y="550" width="120" height="20" fill="#32CD32"/>
-  <rect x="1210" y="540" width="150" height="20" fill="#DAA520"/>
+  <!-- Street markings -->
+  <rect x="0" y="815" width="1920" height="8" fill="#FFFF00" opacity="0.8"/>
+  <rect x="100" y="820" width="150" height="4" fill="#FFFFFF" opacity="0.9"/>
+  <rect x="350" y="818" width="150" height="4" fill="#FFFFFF" opacity="0.9"/>
+  <rect x="600" y="820" width="150" height="4" fill="#FFFFFF" opacity="0.9"/>
+  <rect x="850" y="818" width="150" height="4" fill="#FFFFFF" opacity="0.9"/>
+  <rect x="1100" y="820" width="150" height="4" fill="#FFFFFF" opacity="0.9"/>
+  <rect x="1350" y="818" width="150" height="4" fill="#FFFFFF" opacity="0.9"/>
+  <rect x="1600" y="820" width="150" height="4" fill="#FFFFFF" opacity="0.9"/>
   
-  <!-- Denver clouds -->
-  <g fill="white" opacity="0.8">
-    <ellipse cx="300" cy="120" rx="50" ry="30"/>
-    <ellipse cx="270" cy="130" rx="35" ry="22"/>
-    <ellipse cx="330" cy="130" rx="40" ry="25"/>
+  <!-- Victorian house with realistic proportions and shadows -->
+  <g transform="translate(80,520)">
+    <!-- Building shadow -->
+    <ellipse cx="90" cy="230" rx="120" ry="25" fill="#000000" opacity="0.2"/>
     
-    <ellipse cx="700" cy="150" rx="60" ry="35"/>
-    <ellipse cx="665" cy="160" rx="45" ry="28"/>
-    <ellipse cx="735" cy="160" rx="50" ry="30"/>
+    <!-- Main structure -->
+    <rect x="0" y="60" width="180" height="170" fill="#8B7D6B"/>
+    <rect x="8" y="68" width="164" height="154" fill="url(#victorianGradient)"/>
     
-    <ellipse cx="1100" cy="100" rx="55" ry="32"/>
-    <ellipse cx="1070" cy="110" rx="40" ry="25"/>
-    <ellipse cx="1130" cy="110" rx="45" ry="28"/>
+    <!-- Victorian bay windows with depth -->
+    <rect x="20" y="80" width="35" height="70" fill="#8B7D6B"/>
+    <rect x="22" y="82" width="31" height="66" fill="url(#windowGradient)"/>
+    <rect x="70" y="80" width="35" height="70" fill="#8B7D6B"/>
+    <rect x="72" y="82" width="31" height="66" fill="url(#windowGradient)"/>
+    <rect x="125" y="80" width="35" height="70" fill="#8B7D6B"/>
+    <rect x="127" y="82" width="31" height="66" fill="url(#windowGradient)"/>
+    
+    <!-- Window frames and mullions -->
+    <rect x="22" y="100" width="31" height="2" fill="#654321"/>
+    <rect x="37" y="82" width="2" height="66" fill="#654321"/>
+    <rect x="72" y="100" width="31" height="2" fill="#654321"/>
+    <rect x="87" y="82" width="2" height="66" fill="#654321"/>
+    <rect x="127" y="100" width="31" height="2" fill="#654321"/>
+    <rect x="142" y="82" width="2" height="66" fill="#654321"/>
+    
+    <!-- Victorian roof with proper perspective -->
+    <polygon points="0,60 90,25 180,60 165,70 90,35 15,70" fill="#8B4513"/>
+    <polygon points="15,70 90,35 165,70 180,60 180,75 90,40 0,75" fill="#654321"/>
+    
+    <!-- Ornate Victorian trim -->
+    <rect x="5" y="55" width="170" height="8" fill="#654321"/>
+    <rect x="10" y="50" width="160" height="5" fill="#8B4513"/>
+    
+    <!-- Front door with architectural details -->
+    <rect x="75" y="160" width="30" height="70" fill="#654321"/>
+    <rect x="77" y="162" width="26" height="66" fill="#8B4513"/>
+    <circle cx="95" cy="195" r="2" fill="#FFD700"/>
+    
+    <!-- Front porch with columns -->
+    <rect x="40" y="210" width="100" height="20" fill="#8B7D6B"/>
+    <rect x="50" y="190" width="8" height="40" fill="#E6E6FA"/>
+    <rect x="122" y="190" width="8" height="40" fill="#E6E6FA"/>
+    
+    <!-- Architectural shadows -->
+    <rect x="55" y="80" width="5" height="70" fill="#000000" opacity="0.2"/>
+    <rect x="105" y="80" width="5" height="70" fill="#000000" opacity="0.2"/>
+    <rect x="160" y="80" width="5" height="70" fill="#000000" opacity="0.2"/>
   </g>
   
-  <!-- Main Award Crown with Local Legends branding - positioned over the neighborhood -->
-  <g transform="translate(720,150)">
-    <!-- Golden circle background -->
-    <circle cx="240" cy="120" r="80" fill="url(#goldGradient)" stroke="#f59e0b" stroke-width="6"/>
+  <!-- Local coffee shop with realistic brick texture -->
+  <g transform="translate(280,540)">
+    <!-- Building shadow -->
+    <ellipse cx="80" cy="210" rx="100" ry="20" fill="#000000" opacity="0.25"/>
     
-    <!-- Crown in Denver blue -->
-    <g transform="translate(240,120)">
-      <polygon points="-35,-20 -25,-45 -12,-20 0,-50 12,-20 25,-45 35,-20 35,20 -35,20" fill="#1e40af" stroke="#1d4ed8" stroke-width="2"/>
-      <circle cx="-25" cy="-40" r="5" fill="#fbbf24"/>
-      <circle cx="0" cy="-45" r="7" fill="#fbbf24"/>
-      <circle cx="25" cy="-40" r="5" fill="#fbbf24"/>
-      <rect x="-30" y="0" width="60" height="15" fill="#1e40af"/>
+    <!-- Brick building structure -->
+    <rect x="0" y="30" width="160" height="180" fill="url(#brickGradient)"/>
+    
+    <!-- Storefront windows -->
+    <rect x="15" y="50" width="60" height="100" fill="url(#windowGradient)"/>
+    <rect x="85" y="50" width="60" height="100" fill="url(#windowGradient)"/>
+    
+    <!-- Window frames -->
+    <rect x="12" y="47" width="66" height="106" fill="#2F4F4F"/>
+    <rect x="15" y="50" width="60" height="100" fill="url(#windowGradient)"/>
+    <rect x="82" y="47" width="66" height="106" fill="#2F4F4F"/>
+    <rect x="85" y="50" width="60" height="100" fill="url(#windowGradient)"/>
+    
+    <!-- Coffee shop signage -->
+    <rect x="10" y="160" width="140" height="25" fill="#8B4513"/>
+    <rect x="12" y="162" width="136" height="21" fill="#D2691E"/>
+    <text x="80" y="178" text-anchor="middle" fill="#654321" font-family="serif" font-size="14" font-weight="bold">HIGHLANDS COFFEE</text>
+    
+    <!-- Entrance door -->
+    <rect x="70" y="185" width="20" height="25" fill="#654321"/>
+    <circle cx="85" cy="197" r="1" fill="#FFD700"/>
+    
+    <!-- Brick texture details -->
+    <rect x="5" y="35" width="150" height="2" fill="#654321" opacity="0.8"/>
+    <rect x="5" y="50" width="150" height="2" fill="#654321" opacity="0.8"/>
+    <rect x="5" y="65" width="150" height="2" fill="#654321" opacity="0.8"/>
+    <rect x="5" y="80" width="150" height="2" fill="#654321" opacity="0.8"/>
+    
+    <!-- Awning -->
+    <polygon points="5,160 155,160 150,140 10,140" fill="#DC143C"/>
+    <rect x="5" y="157" width="150" height="3" fill="#8B0000"/>
+  </g>
+  
+  <!-- Upscale restaurant with detailed architecture -->
+  <g transform="translate(460,525)">
+    <!-- Building shadow -->
+    <ellipse cx="95" cy="225" rx="120" ry="25" fill="#000000" opacity="0.2"/>
+    
+    <!-- Main building -->
+    <rect x="0" y="40" width="190" height="185" fill="#8B0000"/>
+    <rect x="8" y="48" width="174" height="169" fill="#CD5C5C"/>
+    
+    <!-- Large restaurant windows -->
+    <rect x="20" y="65" width="50" height="80" fill="url(#windowGradient)"/>
+    <rect x="80" y="65" width="50" height="80" fill="url(#windowGradient)"/>
+    <rect x="140" y="65" width="40" height="80" fill="url(#windowGradient)"/>
+    
+    <!-- Window frames with detail -->
+    <rect x="18" y="63" width="54" height="84" fill="#2F4F4F"/>
+    <rect x="20" y="65" width="50" height="80" fill="url(#windowGradient)"/>
+    <rect x="78" y="63" width="54" height="84" fill="#2F4F4F"/>
+    <rect x="80" y="65" width="50" height="80" fill="url(#windowGradient)"/>
+    <rect x="138" y="63" width="44" height="84" fill="#2F4F4F"/>
+    <rect x="140" y="65" width="40" height="80" fill="url(#windowGradient)"/>
+    
+    <!-- Restaurant signage -->
+    <rect x="15" y="155" width="160" height="30" fill="#FFD700"/>
+    <rect x="17" y="157" width="156" height="26" fill="#FFA500"/>
+    <text x="95" y="175" text-anchor="middle" fill="#8B0000" font-family="serif" font-size="16" font-weight="bold">FARM & TABLE</text>
+    
+    <!-- Entrance with glass doors -->
+    <rect x="85" y="195" width="20" height="30" fill="url(#windowGradient)"/>
+    <rect x="83" y="193" width="24" height="34" fill="#2F4F4F"/>
+    <rect x="85" y="195" width="20" height="30" fill="url(#windowGradient)" opacity="0.8"/>
+    
+    <!-- Decorative cornice -->
+    <rect x="0" y="35" width="190" height="8" fill="#654321"/>
+    <rect x="5" y="30" width="180" height="5" fill="#8B4513"/>
+  </g>
+  
+  <!-- Independent bookstore -->
+  <g transform="translate(670,555)">
+    <!-- Building shadow -->
+    <ellipse cx="75" cy="195" rx="90" ry="18" fill="#000000" opacity="0.2"/>
+    
+    <!-- Building structure -->
+    <rect x="0" y="25" width="150" height="170" fill="#228B22"/>
+    <rect x="6" y="31" width="138" height="158" fill="#32CD32"/>
+    
+    <!-- Bookstore windows -->
+    <rect x="15" y="45" width="45" height="70" fill="url(#windowGradient)"/>
+    <rect x="70" y="45" width="45" height="70" fill="url(#windowGradient)"/>
+    <rect x="125" y="45" width="20" height="70" fill="url(#windowGradient)"/>
+    
+    <!-- Window displays with book shelves -->
+    <rect x="17" y="47" width="41" height="66" fill="#1f2937"/>
+    <rect x="20" y="50" width="35" height="60" fill="#654321"/>
+    <rect x="72" y="47" width="41" height="66" fill="#1f2937"/>
+    <rect x="75" y="50" width="35" height="60" fill="#654321"/>
+    
+    <!-- Book spines visible -->
+    <rect x="22" y="52" width="3" height="56" fill="#8B0000"/>
+    <rect x="26" y="52" width="3" height="56" fill="#4169E1"/>
+    <rect x="30" y="52" width="3" height="56" fill="#228B22"/>
+    <rect x="34" y="52" width="3" height="56" fill="#8B4513"/>
+    <rect x="38" y="52" width="3" height="56" fill="#4B0082"/>
+    <rect x="77" y="52" width="3" height="56" fill="#DC143C"/>
+    <rect x="81" y="52" width="3" height="56" fill="#FF8C00"/>
+    <rect x="85" y="52" width="3" height="56" fill="#2E8B57"/>
+    
+    <!-- Store sign -->
+    <rect x="10" y="125" width="130" height="20" fill="#1f2937"/>
+    <text x="75" y="138" text-anchor="middle" fill="#FFD700" font-family="serif" font-size="12" font-weight="bold">TATTERED COVER BOOKS</text>
+    
+    <!-- Front door -->
+    <rect x="65" y="155" width="20" height="40" fill="#654321"/>
+    <rect x="67" y="157" width="16" height="36" fill="url(#windowGradient)" opacity="0.6"/>
+    
+    <!-- Green roof -->
+    <polygon points="0,25 75,10 150,25 145,35 75,20 5,35" fill="#006400"/>
+  </g>
+  
+  <!-- Local brewery with industrial elements -->
+  <g transform="translate(840,545)">
+    <!-- Building shadow -->
+    <ellipse cx="110" cy="215" rx="140" ry="22" fill="#000000" opacity="0.2"/>
+    
+    <!-- Main brewery building -->
+    <rect x="0" y="20" width="220" height="195" fill="#92400e"/>
+    <rect x="8" y="28" width="204" height="179" fill="#D2691E"/>
+    
+    <!-- Industrial windows -->
+    <rect x="25" y="50" width="40" height="60" fill="url(#windowGradient)"/>
+    <rect x="75" y="50" width="40" height="60" fill="url(#windowGradient)"/>
+    <rect x="125" y="50" width="40" height="60" fill="url(#windowGradient)"/>
+    <rect x="175" y="50" width="35" height="60" fill="url(#windowGradient)"/>
+    
+    <!-- Brewing tanks visible through windows -->
+    <circle cx="35" cy="75" r="8" fill="#C0C0C0"/>
+    <circle cx="55" cy="75" r="8" fill="#C0C0C0"/>
+    <circle cx="85" cy="75" r="8" fill="#C0C0C0"/>
+    <circle cx="105" cy="75" r="8" fill="#C0C0C0"/>
+    <circle cx="135" cy="75" r="8" fill="#C0C0C0"/>
+    <circle cx="155" cy="75" r="8" fill="#C0C0C0"/>
+    
+    <!-- Brewery signage -->
+    <rect x="20" y="120" width="180" height="25" fill="#1f2937"/>
+    <rect x="22" y="122" width="176" height="21" fill="#654321"/>
+    <text x="110" y="137" text-anchor="middle" fill="#FFD700" font-family="serif" font-size="14" font-weight="bold">HIGHLANDS TAPHOUSE</text>
+    
+    <!-- Loading dock -->
+    <rect x="160" y="170" width="50" height="45" fill="#654321"/>
+    <rect x="165" y="175" width="40" height="35" fill="#8B4513"/>
+    
+    <!-- Industrial roof -->
+    <rect x="0" y="15" width="220" height="10" fill="#2F4F4F"/>
+    <rect x="5" y="10" width="210" height="5" fill="#1e40af"/>
+  </g>
+  
+  <!-- Another Victorian house -->
+  <g transform="translate(1080,535)">
+    <!-- Building shadow -->
+    <ellipse cx="85" cy="215" rx="110" ry="20" fill="#000000" opacity="0.2"/>
+    
+    <!-- Main structure -->
+    <rect x="0" y="45" width="170" height="170" fill="#4B0082"/>
+    <rect x="8" y="53" width="154" height="154" fill="#E6E6FA"/>
+    
+    <!-- Queen Anne tower -->
+    <polygon points="140,45 160,25 180,45 180,100 140,100" fill="#4B0082"/>
+    <polygon points="140,25 160,10 180,25 175,35 160,20 145,35" fill="#2F0052"/>
+    
+    <!-- Tower window -->
+    <rect x="150" y="60" width="20" height="30" fill="url(#windowGradient)"/>
+    
+    <!-- Main windows -->
+    <rect x="20" y="70" width="35" height="60" fill="url(#windowGradient)"/>
+    <rect x="65" y="70" width="35" height="60" fill="url(#windowGradient)"/>
+    <rect x="110" y="70" width="25" height="60" fill="url(#windowGradient)"/>
+    
+    <!-- Window details -->
+    <rect x="18" y="68" width="39" height="64" fill="#2F4F4F"/>
+    <rect x="20" y="70" width="35" height="60" fill="url(#windowGradient)"/>
+    <rect x="63" y="68" width="39" height="64" fill="#2F4F4F"/>
+    <rect x="65" y="70" width="35" height="60" fill="url(#windowGradient)"/>
+    <rect x="108" y="68" width="29" height="64" fill="#2F4F4F"/>
+    <rect x="110" y="70" width="25" height="60" fill="url(#windowGradient)"/>
+    
+    <!-- Victorian roof -->
+    <polygon points="0,45 85,15 170,45 160,55 85,25 10,55" fill="#2F0052"/>
+    
+    <!-- Front door -->
+    <rect x="75" y="160" width="25" height="55" fill="#654321"/>
+    <rect x="77" y="162" width="21" height="51" fill="#8B4513"/>
+    
+    <!-- Ornate details -->
+    <rect x="5" y="40" width="160" height="6" fill="#654321"/>
+  </g>
+  
+  <!-- Final Victorian house -->
+  <g transform="translate(1270,550)">
+    <!-- Building shadow -->
+    <ellipse cx="75" cy="200" rx="95" ry="18" fill="#000000" opacity="0.2"/>
+    
+    <!-- Building structure -->
+    <rect x="0" y="35" width="150" height="165" fill="#8B4513"/>
+    <rect x="8" y="43" width="134" height="149" fill="#DEB887"/>
+    
+    <!-- Steep Victorian roof -->
+    <polygon points="0,35 75,5 150,35 140,45 75,15 10,45" fill="#654321"/>
+    
+    <!-- Dormer windows -->
+    <rect x="30" y="20" width="20" height="25" fill="url(#windowGradient)"/>
+    <rect x="100" y="20" width="20" height="25" fill="url(#windowGradient)"/>
+    
+    <!-- Main floor windows -->
+    <rect x="20" y="60" width="35" height="55" fill="url(#windowGradient)"/>
+    <rect x="65" y="60" width="35" height="55" fill="url(#windowGradient)"/>
+    <rect x="110" y="60" width="25" height="55" fill="url(#windowGradient)"/>
+    
+    <!-- Front door -->
+    <rect x="65" y="140" width="20" height="60" fill="#654321"/>
+    
+    <!-- Wraparound porch -->
+    <rect x="10" y="180" width="130" height="20" fill="#8B7D6B"/>
+    <rect x="20" y="160" width="6" height="40" fill="#E6E6FA"/>
+    <rect x="40" y="160" width="6" height="40" fill="#E6E6FA"/>
+    <rect x="104" y="160" width="6" height="40" fill="#E6E6FA"/>
+    <rect x="124" y="160" width="6" height="40" fill="#E6E6FA"/>
+  </g>
+  
+  <!-- Mature street trees with realistic foliage -->
+  <g>
+    <!-- Tree 1 -->
+    <ellipse cx="210" cy="740" rx="25" ry="8" fill="#000000" opacity="0.3"/>
+    <rect x="205" y="680" width="10" height="60" fill="#8B4513"/>
+    <ellipse cx="210" cy="660" rx="40" ry="35" fill="url(#foliageGradient)"/>
+    <ellipse cx="200" cy="655" rx="35" ry="30" fill="#228B22" opacity="0.8"/>
+    <ellipse cx="220" cy="665" rx="30" ry="25" fill="#32CD32" opacity="0.6"/>
+    
+    <!-- Tree 2 -->
+    <ellipse cx="410" cy="745" rx="20" ry="6" fill="#000000" opacity="0.3"/>
+    <rect x="407" y="690" width="8" height="55" fill="#8B4513"/>
+    <ellipse cx="410" cy="675" rx="35" ry="30" fill="url(#foliageGradient)"/>
+    <ellipse cx="405" cy="670" rx="30" ry="25" fill="#228B22" opacity="0.8"/>
+    
+    <!-- Tree 3 -->
+    <ellipse cx="610" cy="740" rx="25" ry="8" fill="#000000" opacity="0.3"/>
+    <rect x="605" y="680" width="10" height="60" fill="#8B4513"/>
+    <ellipse cx="610" cy="660" rx="40" ry="35" fill="url(#foliageGradient)"/>
+    <ellipse cx="600" cy="655" rx="35" ry="30" fill="#228B22" opacity="0.8"/>
+    <ellipse cx="620" cy="665" rx="30" ry="25" fill="#32CD32" opacity="0.6"/>
+    
+    <!-- Tree 4 -->
+    <ellipse cx="810" cy="745" rx="20" ry="6" fill="#000000" opacity="0.3"/>
+    <rect x="807" y="690" width="8" height="55" fill="#8B4513"/>
+    <ellipse cx="810" cy="675" rx="35" ry="30" fill="url(#foliageGradient)"/>
+    
+    <!-- Tree 5 -->
+    <ellipse cx="1010" cy="740" rx="25" ry="8" fill="#000000" opacity="0.3"/>
+    <rect x="1005" y="680" width="10" height="60" fill="#8B4513"/>
+    <ellipse cx="1010" cy="660" rx="40" ry="35" fill="url(#foliageGradient)"/>
+    <ellipse cx="1000" cy="655" rx="35" ry="30" fill="#228B22" opacity="0.8"/>
+    
+    <!-- Tree 6 -->
+    <ellipse cx="1210" cy="745" rx="20" ry="6" fill="#000000" opacity="0.3"/>
+    <rect x="1207" y="690" width="8" height="55" fill="#8B4513"/>
+    <ellipse cx="1210" cy="675" rx="35" ry="30" fill="url(#foliageGradient)"/>
+  </g>
+  
+  <!-- Historic street lamps with realistic lighting -->
+  <g>
+    <ellipse cx="350" cy="760" rx="15" ry="4" fill="#000000" opacity="0.3"/>
+    <rect x="348" y="720" width="4" height="40" fill="#2F4F4F"/>
+    <rect x="346" y="715" width="8" height="8" fill="#2F4F4F"/>
+    <circle cx="350" cy="710" r="8" fill="#FFD700" opacity="0.9"/>
+    <circle cx="350" cy="710" r="12" fill="#FFF8DC" opacity="0.3"/>
+    
+    <ellipse cx="550" cy="760" rx="15" ry="4" fill="#000000" opacity="0.3"/>
+    <rect x="548" y="720" width="4" height="40" fill="#2F4F4F"/>
+    <rect x="546" y="715" width="8" height="8" fill="#2F4F4F"/>
+    <circle cx="550" cy="710" r="8" fill="#FFD700" opacity="0.9"/>
+    <circle cx="550" cy="710" r="12" fill="#FFF8DC" opacity="0.3"/>
+    
+    <ellipse cx="750" cy="760" rx="15" ry="4" fill="#000000" opacity="0.3"/>
+    <rect x="748" y="720" width="4" height="40" fill="#2F4F4F"/>
+    <rect x="746" y="715" width="8" height="8" fill="#2F4F4F"/>
+    <circle cx="750" cy="710" r="8" fill="#FFD700" opacity="0.9"/>
+    <circle cx="750" cy="710" r="12" fill="#FFF8DC" opacity="0.3"/>
+    
+    <ellipse cx="950" cy="760" rx="15" ry="4" fill="#000000" opacity="0.3"/>
+    <rect x="948" y="720" width="4" height="40" fill="#2F4F4F"/>
+    <rect x="946" y="715" width="8" height="8" fill="#2F4F4F"/>
+    <circle cx="950" cy="710" r="8" fill="#FFD700" opacity="0.9"/>
+    <circle cx="950" cy="710" r="12" fill="#FFF8DC" opacity="0.3"/>
+    
+    <ellipse cx="1150" cy="760" rx="15" ry="4" fill="#000000" opacity="0.3"/>
+    <rect x="1148" y="720" width="4" height="40" fill="#2F4F4F"/>
+    <rect x="1146" y="715" width="8" height="8" fill="#2F4F4F"/>
+    <circle cx="1150" cy="710" r="8" fill="#FFD700" opacity="0.9"/>
+    <circle cx="1150" cy="710" r="12" fill="#FFF8DC" opacity="0.3"/>
+  </g>
+  
+  <!-- People walking with realistic proportions and shadows -->
+  <g>
+    <!-- Person 1 - walking with dog -->
+    <ellipse cx="320" cy="770" rx="12" ry="3" fill="#000000" opacity="0.3"/>
+    <circle cx="320" cy="750" r="5" fill="#D2691E"/>
+    <rect x="317" y="755" width="6" height="12" fill="#4169E1"/>
+    <rect x="318" y="767" width="4" height="8" fill="#654321"/>
+    <!-- Small dog -->
+    <ellipse cx="335" cy="770" rx="6" ry="2" fill="#000000" opacity="0.3"/>
+    <ellipse cx="335" cy="765" rx="4" ry="3" fill="#8B4513"/>
+    
+    <!-- Person 2 - couple walking -->
+    <ellipse cx="520" cy="772" rx="10" ry="3" fill="#000000" opacity="0.3"/>
+    <circle cx="515" cy="752" r="4" fill="#F4A460"/>
+    <rect x="513" y="756" width="4" height="10" fill="#DC143C"/>
+    <rect x="514" y="766" width="2" height="6" fill="#191970"/>
+    <circle cx="525" cy="752" r="4" fill="#DEB887"/>
+    <rect x="523" y="756" width="4" height="10" fill="#228B22"/>
+    <rect x="524" y="766" width="2" height="6" fill="#654321"/>
+    
+    <!-- Person 3 - jogger -->
+    <ellipse cx="720" cy="770" rx="8" ry="2" fill="#000000" opacity="0.3"/>
+    <circle cx="720" cy="750" r="4" fill="#F0E68C"/>
+    <rect x="718" y="754" width="4" height="10" fill="#FF6347"/>
+    <rect x="719" y="764" width="2" height="6" fill="#2F4F4F"/>
+    
+    <!-- Person 4 - window shopping -->
+    <ellipse cx="680" cy="765" rx="10" ry="3" fill="#000000" opacity="0.3"/>
+    <circle cx="680" cy="748" r="4" fill="#DDA0DD"/>
+    <rect x="678" y="752" width="4" height="10" fill="#9370DB"/>
+    <rect x="679" y="762" width="2" height="6" fill="#000080"/>
+  </g>
+  
+  <!-- Realistic clouds with depth -->
+  <g fill="white" opacity="0.8">
+    <ellipse cx="250" cy="120" rx="60" ry="25"/>
+    <ellipse cx="220" cy="128" rx="40" ry="18"/>
+    <ellipse cx="280" cy="132" rx="45" ry="20"/>
+    <ellipse cx="300" cy="125" rx="35" ry="15"/>
+    
+    <ellipse cx="600" cy="140" rx="70" ry="30"/>
+    <ellipse cx="565" cy="148" rx="50" ry="22"/>
+    <ellipse cx="635" cy="152" rx="55" ry="25"/>
+    
+    <ellipse cx="950" cy="110" rx="65" ry="28"/>
+    <ellipse cx="915" cy="118" rx="45" ry="20"/>
+    <ellipse cx="985" cy="122" rx="50" ry="23"/>
+    
+    <ellipse cx="1300" cy="130" rx="55" ry="25"/>
+    <ellipse cx="1270" cy="138" rx="35" ry="18"/>
+    <ellipse cx="1330" cy="142" rx="40" ry="20"/>
+  </g>
+  
+  <!-- Local Legends crown with realistic metallic finish -->
+  <g transform="translate(760,180)">
+    <!-- Golden circle background with metallic gradient -->
+    <circle cx="200" cy="100" r="75" fill="url(#goldGradient)" stroke="#B8860B" stroke-width="4"/>
+    <circle cx="200" cy="100" r="70" fill="none" stroke="#FFD700" stroke-width="2" opacity="0.6"/>
+    <circle cx="190" cy="90" r="8" fill="#FFF8DC" opacity="0.4"/>
+    
+    <!-- Crown with realistic metallic blue -->
+    <g transform="translate(200,100)">
+      <polygon points="-30,-18 -22,-40 -10,-18 0,-45 10,-18 22,-40 30,-18 30,18 -30,18" fill="#1e40af" stroke="#1d4ed8" stroke-width="2"/>
+      <polygon points="-30,-18 -22,-40 -10,-18 0,-45 10,-18 22,-40 30,-18" fill="#3b82f6" opacity="0.3"/>
+      
+      <!-- Crown jewels -->
+      <circle cx="-22" cy="-35" r="4" fill="#FFD700"/>
+      <circle cx="-22" cy="-35" r="2" fill="#FFF8DC"/>
+      <circle cx="0" cy="-40" r="6" fill="#FFD700"/>
+      <circle cx="0" cy="-40" r="3" fill="#FFF8DC"/>
+      <circle cx="22" cy="-35" r="4" fill="#FFD700"/>
+      <circle cx="22" cy="-35" r="2" fill="#FFF8DC"/>
+      
+      <!-- Crown base -->
+      <rect x="-28" y="8" width="56" height="12" fill="#1e40af"/>
+      <rect x="-28" y="8" width="56" height="4" fill="#60a5fa" opacity="0.6"/>
+      
+      <!-- Metallic highlights -->
+      <rect x="-25" y="-15" width="2" height="30" fill="#60a5fa" opacity="0.4"/>
+      <rect x="0" y="-20" width="2" height="35" fill="#60a5fa" opacity="0.4"/>
+      <rect x="23" y="-15" width="2" height="30" fill="#60a5fa" opacity="0.4"/>
     </g>
     
-    <!-- Text styling -->
-    <text x="240" y="230" text-anchor="middle" font-family="serif" font-size="36" font-weight="bold" fill="#fbbf24">LOCAL LEGENDS</text>
-    <text x="240" y="260" text-anchor="middle" font-family="serif" font-size="26" font-weight="bold" fill="#1e40af">DENVER AWARDS</text>
-    <text x="240" y="285" text-anchor="middle" font-family="serif" font-size="16" fill="#374151">Celebrating Denver's Most Loved Local Businesses</text>
+    <!-- Text with realistic typography -->
+    <text x="200" y="210" text-anchor="middle" font-family="serif" font-size="32" font-weight="bold" fill="#B8860B" stroke="#8B7D3A" stroke-width="1">LOCAL LEGENDS</text>
+    <text x="200" y="235" text-anchor="middle" font-family="serif" font-size="22" font-weight="bold" fill="#1e40af" stroke="#1d4ed8" stroke-width="0.5">DENVER AWARDS</text>
+    <text x="200" y="255" text-anchor="middle" font-family="serif" font-size="14" fill="#4B5563">Celebrating Denver's Most Loved Local Businesses</text>
   </g>
   
-  <!-- Award sparkles around the neighborhood -->
-  <g fill="#fbbf24" opacity="0.8">
-    <circle cx="150" cy="450" r="3"/>
-    <circle cx="450" cy="400" r="4"/>
-    <circle cx="750" cy="420" r="3"/>
-    <circle cx="1050" cy="380" r="2"/>
-    <circle cx="1350" cy="410" r="3"/>
-    <polygon points="200,380 205,390 215,390 207,397 210,407 200,402 190,407 193,397 185,390 195,390"/>
-    <polygon points="650,350 655,360 665,360 657,367 660,377 650,372 640,377 643,367 635,360 645,360"/>
-    <polygon points="1150,360 1155,370 1165,370 1157,377 1160,387 1150,382 1140,387 1143,377 1135,370 1145,370"/>
+  <!-- Atmospheric lighting effects -->
+  <rect x="0" y="0" width="1920" height="1080" fill="url(#shadowGradient)" opacity="0.1"/>
+  
+  <!-- Award sparkles with realistic glow -->
+  <g fill="#FFD700" opacity="0.7">
+    <circle cx="150" cy="450" r="2"/>
+    <circle cx="150" cy="450" r="4" fill="#FFF8DC" opacity="0.3"/>
+    
+    <circle cx="450" cy="400" r="3"/>
+    <circle cx="450" cy="400" r="6" fill="#FFF8DC" opacity="0.3"/>
+    
+    <circle cx="750" cy="420" r="2"/>
+    <circle cx="750" cy="420" r="4" fill="#FFF8DC" opacity="0.3"/>
+    
+    <circle cx="1050" cy="380" r="1.5"/>
+    <circle cx="1050" cy="380" r="3" fill="#FFF8DC" opacity="0.3"/>
+    
+    <circle cx="1350" cy="410" r="2.5"/>
+    <circle cx="1350" cy="410" r="5" fill="#FFF8DC" opacity="0.3"/>
+    
+    <!-- Star sparkles -->
+    <polygon points="200,350 203,358 211,358 205,363 207,371 200,367 193,371 195,363 189,358 197,358"/>
+    <polygon points="650,320 653,328 661,328 655,333 657,341 650,337 643,341 645,333 639,328 647,328"/>
+    <polygon points="1150,340 1153,348 1161,348 1155,353 1157,361 1150,357 1143,361 1145,353 1139,348 1147,348"/>
   </g>
   
-  <!-- Foreground depth -->
-  <rect x="0" y="880" width="1920" height="200" fill="#1f2937" opacity="0.3"/>
+  <!-- Foreground atmospheric depth -->
+  <rect x="0" y="920" width="1920" height="160" fill="#1f2937" opacity="0.15"/>
 </svg>
