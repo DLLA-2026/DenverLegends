@@ -393,9 +393,9 @@ export default function Showcase() {
                   <div className="flex items-start space-x-2">
                     <CheckCircle className="w-5 h-5 text-blue-600 mt-0.5" />
                     <div>
-                      <h4 className="font-semibold text-blue-800 mb-1">Free for Nominees & Winners</h4>
+                      <h4 className="font-semibold text-blue-800 mb-1">Winners Receive Complimentary Tickets</h4>
                       <p className="text-sm text-blue-700">
-                        All nominees receive free admission plus one guest. Winners get 2 additional tickets.
+                        Winners receive 2 complimentary tickets to the awards ceremony.
                       </p>
                     </div>
                   </div>
