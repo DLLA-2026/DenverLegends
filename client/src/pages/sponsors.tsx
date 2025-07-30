@@ -407,7 +407,7 @@ export default function Sponsors() {
           <Card>
             <CardContent className="p-8">
               <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-7 gap-4">
-                {availableCategories.slice(0, 14).map((category) => {
+                {BUSINESS_CATEGORIES.map((category) => {
                   const Icon = category.icon;
                   return (
                     <div key={category.id} className={`${category.color} rounded-xl p-4 text-white text-center cursor-pointer hover:transform hover:scale-105 transition-all`}>
@@ -510,7 +510,7 @@ export default function Sponsors() {
 
         {/* Contact Section */}
         <section>
-          <Card className="border-legend-gold bg-gradient-legend text-white">
+          <Card className="border-legend-blue bg-legend-blue text-white">
             <CardContent className="p-8 text-center">
               <h2 className="font-serif text-3xl font-bold mb-4">Ready to Champion Local Business?</h2>
               <p className="text-xl mb-8 text-gray-100">
