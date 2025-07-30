@@ -81,6 +81,9 @@ export default function Footer() {
 
         {/* Bottom Bar */}
         <div className="border-t border-gray-700 mt-8 pt-8 text-center">
+          <p className="text-gray-300 text-sm mb-3">
+            Celebrating the independently owned businesses that make Denver neighborhoods feel like home.
+          </p>
           <p className="text-gray-400 text-sm mb-2">
             Powered by <span className="text-legend-gold font-semibold">Go Local Denver</span> & 
             <span className="text-legend-gold font-semibold"> 303 Pulse</span>
