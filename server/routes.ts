@@ -1,7 +1,8 @@
 import type { Express } from "express";
 import { createServer, type Server } from "http";
 import { storage } from "./storage";
-import { insertUserSchema, insertBusinessSchema, insertNominationSchema, insertVoteSchema, insertSpecialNominationSchema, insertSpecialVoteSchema } from "@shared/schema";
+import { sponsorAnalyticsService } from "./sponsor-analytics-service";
+import { insertUserSchema, insertBusinessSchema, insertNominationSchema, insertVoteSchema, insertSpecialNominationSchema, insertSpecialVoteSchema, insertSponsorEngagementEventSchema } from "@shared/schema";
 import { z } from "zod";
 
 export async function registerRoutes(app: Express): Promise<Server> {
@@ -262,6 +263,62 @@ export async function registerRoutes(app: Express): Promise<Server> {
     try {
       const settings = await storage.getCampaignSettings();
       res.json(settings);
+    } catch (error: any) {
+      res.status(500).json({ message: error.message });
+    }
+  });
+
+  // Sponsor analytics routes
+  app.post("/api/sponsors/track-engagement", async (req, res) => {
+    try {
+      const eventData = {
+        sponsorId: req.body.sponsorId,
+        eventType: req.body.eventType,
+        userId: req.body.userId,
+        ipAddress: req.ip || req.connection.remoteAddress,
+        userAgent: req.get('User-Agent'),
+        referrer: req.body.referrer
+      };
+      
+      const event = await sponsorAnalyticsService.trackSponsorEngagement(eventData);
+      res.json(event);
+    } catch (error: any) {
+      res.status(400).json({ message: error.message });
+    }
+  });
+
+  app.get("/api/sponsors/analytics", async (req, res) => {
+    try {
+      const { days } = req.query;
+      const analytics = await sponsorAnalyticsService.getAllSponsorsAnalytics(days ? parseInt(days as string) : undefined);
+      res.json(analytics);
+    } catch (error: any) {
+      res.status(500).json({ message: error.message });
+    }
+  });
+
+  app.get("/api/sponsors/engagement-summary/:sponsorId", async (req, res) => {
+    try {
+      const { days } = req.query;
+      const summary = await sponsorAnalyticsService.getSponsorEngagementSummary(
+        req.params.sponsorId, 
+        days ? parseInt(days as string) : undefined
+      );
+      res.json(summary);
+    } catch (error: any) {
+      res.status(500).json({ message: error.message });
+    }
+  });
+
+  app.get("/api/sponsors/:sponsorId/analytics", async (req, res) => {
+    try {
+      const { startDate, endDate } = req.query;
+      const analytics = await storage.getSponsorAnalytics(
+        req.params.sponsorId,
+        startDate ? new Date(startDate as string) : undefined,
+        endDate ? new Date(endDate as string) : undefined
+      );
+      res.json(analytics);
     } catch (error: any) {
       res.status(500).json({ message: error.message });
     }

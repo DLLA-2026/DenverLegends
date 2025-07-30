@@ -1,10 +1,12 @@
 import { 
   users, businesses, nominations, votes, specialNominations, specialVotes, 
-  sponsors, campaignSettings,
+  sponsors, campaignSettings, sponsorAnalytics, sponsorEngagementEvents,
   type User, type InsertUser, type Business, type InsertBusiness,
   type Nomination, type InsertNomination, type Vote, type InsertVote,
   type SpecialNomination, type InsertSpecialNomination,
   type SpecialVote, type InsertSpecialVote, type Sponsor, type InsertSponsor,
+  type SponsorAnalytics, type InsertSponsorAnalytics,
+  type SponsorEngagementEvent, type InsertSponsorEngagementEvent,
   type CampaignSettings
 } from "@shared/schema";
 import { db } from "./db";
@@ -50,6 +52,28 @@ export interface IStorage {
   // Campaign settings
   getCampaignSettings(): Promise<CampaignSettings | undefined>;
   updateCampaignStats(): Promise<void>;
+
+  // Sponsor analytics
+  trackSponsorEngagement(event: InsertSponsorEngagementEvent): Promise<SponsorEngagementEvent>;
+  getSponsorAnalytics(sponsorId: string, startDate?: Date, endDate?: Date): Promise<SponsorAnalytics[]>;
+  getSponsorEngagementSummary(sponsorId: string, days?: number): Promise<{
+    totalViews: number;
+    totalClicks: number;
+    categoryViews: number;
+    dailyBreakdown: Array<{
+      date: string;
+      views: number;
+      clicks: number;
+      engagement: number;
+    }>;
+  }>;
+  getAllSponsorsAnalytics(days?: number): Promise<Array<{
+    sponsor: Sponsor;
+    totalViews: number;
+    totalClicks: number;
+    categoryViews: number;
+    engagementRate: number;
+  }>>;
 }
 
 export class DatabaseStorage implements IStorage {
@@ -282,6 +306,153 @@ export class DatabaseStorage implements IStorage {
         totalBusinesses: businessCount.count,
         updatedAt: new Date()
       });
+  }
+
+  async trackSponsorEngagement(event: InsertSponsorEngagementEvent): Promise<SponsorEngagementEvent> {
+    const [engagementEvent] = await db.insert(sponsorEngagementEvents)
+      .values(event)
+      .returning();
+    
+    // Update daily analytics
+    const today = new Date();
+    today.setHours(0, 0, 0, 0);
+    
+    const [existingAnalytics] = await db.select()
+      .from(sponsorAnalytics)
+      .where(and(
+        eq(sponsorAnalytics.sponsorId, event.sponsorId),
+        eq(sponsorAnalytics.date, today)
+      ));
+
+    const updateData: any = {
+      totalEngagement: sql`${sponsorAnalytics.totalEngagement} + 1`
+    };
+
+    if (event.eventType === 'logo_view') {
+      updateData.logoViews = sql`${sponsorAnalytics.logoViews} + 1`;
+    } else if (event.eventType === 'website_click') {
+      updateData.websiteClicks = sql`${sponsorAnalytics.websiteClicks} + 1`;
+    } else if (event.eventType === 'category_view') {
+      updateData.categoryPageViews = sql`${sponsorAnalytics.categoryPageViews} + 1`;
+    }
+
+    if (existingAnalytics) {
+      await db.update(sponsorAnalytics)
+        .set(updateData)
+        .where(eq(sponsorAnalytics.id, existingAnalytics.id));
+    } else {
+      await db.insert(sponsorAnalytics)
+        .values({
+          sponsorId: event.sponsorId,
+          date: today,
+          websiteClicks: event.eventType === 'website_click' ? 1 : 0,
+          logoViews: event.eventType === 'logo_view' ? 1 : 0,
+          categoryPageViews: event.eventType === 'category_view' ? 1 : 0,
+          totalEngagement: 1
+        });
+    }
+
+    return engagementEvent;
+  }
+
+  async getSponsorAnalytics(sponsorId: string, startDate?: Date, endDate?: Date): Promise<SponsorAnalytics[]> {
+    let conditions = [eq(sponsorAnalytics.sponsorId, sponsorId)];
+
+    if (startDate) {
+      conditions.push(sql`${sponsorAnalytics.date} >= ${startDate}`);
+    }
+    if (endDate) {
+      conditions.push(sql`${sponsorAnalytics.date} <= ${endDate}`);
+    }
+
+    return await db.select().from(sponsorAnalytics)
+      .where(and(...conditions))
+      .orderBy(desc(sponsorAnalytics.date));
+  }
+
+  async getSponsorEngagementSummary(sponsorId: string, days: number = 30): Promise<{
+    totalViews: number;
+    totalClicks: number;
+    categoryViews: number;
+    dailyBreakdown: Array<{
+      date: string;
+      views: number;
+      clicks: number;
+      engagement: number;
+    }>;
+  }> {
+    const startDate = new Date();
+    startDate.setDate(startDate.getDate() - days);
+
+    const analytics = await this.getSponsorAnalytics(sponsorId, startDate);
+    
+    const totalViews = analytics.reduce((sum, a) => sum + (a.logoViews || 0), 0);
+    const totalClicks = analytics.reduce((sum, a) => sum + (a.websiteClicks || 0), 0);
+    const categoryViews = analytics.reduce((sum, a) => sum + (a.categoryPageViews || 0), 0);
+
+    const dailyBreakdown = analytics.map(a => ({
+      date: a.date.toISOString().split('T')[0],
+      views: a.logoViews || 0,
+      clicks: a.websiteClicks || 0,
+      engagement: a.totalEngagement || 0
+    }));
+
+    return {
+      totalViews,
+      totalClicks,
+      categoryViews,
+      dailyBreakdown
+    };
+  }
+
+  async getAllSponsorsAnalytics(days: number = 30): Promise<Array<{
+    sponsor: Sponsor;
+    totalViews: number;
+    totalClicks: number;
+    categoryViews: number;
+    engagementRate: number;
+  }>> {
+    const startDate = new Date();
+    startDate.setDate(startDate.getDate() - days);
+
+    const sponsorsWithAnalytics = await db.select({
+      sponsor: sponsors,
+      analytics: sponsorAnalytics
+    })
+    .from(sponsors)
+    .leftJoin(sponsorAnalytics, and(
+      eq(sponsors.id, sponsorAnalytics.sponsorId),
+      sql`${sponsorAnalytics.date} >= ${startDate}`
+    ))
+    .where(eq(sponsors.active, true));
+
+    const groupedData = new Map();
+    
+    sponsorsWithAnalytics.forEach(row => {
+      const sponsorId = row.sponsor.id;
+      if (!groupedData.has(sponsorId)) {
+        groupedData.set(sponsorId, {
+          sponsor: row.sponsor,
+          totalViews: 0,
+          totalClicks: 0,
+          categoryViews: 0,
+          totalEngagement: 0
+        });
+      }
+      
+      if (row.analytics) {
+        const data = groupedData.get(sponsorId);
+        data.totalViews += row.analytics.logoViews || 0;
+        data.totalClicks += row.analytics.websiteClicks || 0;
+        data.categoryViews += row.analytics.categoryPageViews || 0;
+        data.totalEngagement += row.analytics.totalEngagement || 0;
+      }
+    });
+
+    return Array.from(groupedData.values()).map(data => ({
+      ...data,
+      engagementRate: data.totalViews > 0 ? (data.totalClicks / data.totalViews) * 100 : 0
+    }));
   }
 }
 

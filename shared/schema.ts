@@ -107,6 +107,28 @@ export const campaignSettings = pgTable("campaign_settings", {
   updatedAt: timestamp("updated_at").defaultNow(),
 });
 
+export const sponsorAnalytics = pgTable("sponsor_analytics", {
+  id: varchar("id").primaryKey().default(sql`gen_random_uuid()`),
+  sponsorId: varchar("sponsor_id").references(() => sponsors.id).notNull(),
+  date: timestamp("date").notNull(),
+  websiteClicks: integer("website_clicks").default(0),
+  logoViews: integer("logo_views").default(0),
+  categoryPageViews: integer("category_page_views").default(0),
+  totalEngagement: integer("total_engagement").default(0),
+  createdAt: timestamp("created_at").defaultNow(),
+});
+
+export const sponsorEngagementEvents = pgTable("sponsor_engagement_events", {
+  id: varchar("id").primaryKey().default(sql`gen_random_uuid()`),
+  sponsorId: varchar("sponsor_id").references(() => sponsors.id).notNull(),
+  eventType: text("event_type").notNull(), // "logo_view", "website_click", "category_view"
+  userId: varchar("user_id").references(() => users.id),
+  ipAddress: text("ip_address"),
+  userAgent: text("user_agent"),
+  referrer: text("referrer"),
+  createdAt: timestamp("created_at").defaultNow(),
+});
+
 // Relations
 export const usersRelations = relations(users, ({ many }) => ({
   nominations: many(nominations),
@@ -166,6 +188,29 @@ export const specialVotesRelations = relations(specialVotes, ({ one }) => ({
   }),
 }));
 
+export const sponsorsRelations = relations(sponsors, ({ many }) => ({
+  analytics: many(sponsorAnalytics),
+  engagementEvents: many(sponsorEngagementEvents),
+}));
+
+export const sponsorAnalyticsRelations = relations(sponsorAnalytics, ({ one }) => ({
+  sponsor: one(sponsors, {
+    fields: [sponsorAnalytics.sponsorId],
+    references: [sponsors.id],
+  }),
+}));
+
+export const sponsorEngagementEventsRelations = relations(sponsorEngagementEvents, ({ one }) => ({
+  sponsor: one(sponsors, {
+    fields: [sponsorEngagementEvents.sponsorId],
+    references: [sponsors.id],
+  }),
+  user: one(users, {
+    fields: [sponsorEngagementEvents.userId],
+    references: [users.id],
+  }),
+}));
+
 // Insert schemas
 export const insertUserSchema = createInsertSchema(users).omit({
   id: true,
@@ -208,6 +253,16 @@ export const insertSponsorSchema = createInsertSchema(sponsors).omit({
   createdAt: true,
 });
 
+export const insertSponsorAnalyticsSchema = createInsertSchema(sponsorAnalytics).omit({
+  id: true,
+  createdAt: true,
+});
+
+export const insertSponsorEngagementEventSchema = createInsertSchema(sponsorEngagementEvents).omit({
+  id: true,
+  createdAt: true,
+});
+
 // Types
 export type InsertUser = z.infer<typeof insertUserSchema>;
 export type User = typeof users.$inferSelect;
@@ -229,5 +284,11 @@ export type SpecialVote = typeof specialVotes.$inferSelect;
 
 export type InsertSponsor = z.infer<typeof insertSponsorSchema>;
 export type Sponsor = typeof sponsors.$inferSelect;
+
+export type InsertSponsorAnalytics = z.infer<typeof insertSponsorAnalyticsSchema>;
+export type SponsorAnalytics = typeof sponsorAnalytics.$inferSelect;
+
+export type InsertSponsorEngagementEvent = z.infer<typeof insertSponsorEngagementEventSchema>;
+export type SponsorEngagementEvent = typeof sponsorEngagementEvents.$inferSelect;
 
 export type CampaignSettings = typeof campaignSettings.$inferSelect;
