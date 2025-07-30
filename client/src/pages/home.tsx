@@ -274,29 +274,29 @@ export default function Home() {
           
           {/* Win Amazing Prizes Section */}
           <div className="mt-16">
-            <div className="bg-legend-gold rounded-3xl p-8 text-center">
+            <div className="bg-legend-blue rounded-3xl p-8 text-center">
               <div className="flex items-center justify-center mb-4">
-                <Gift className="w-8 h-8 text-legend-blue mr-3" />
-                <h3 className="font-serif text-3xl font-bold text-legend-blue">Win Amazing Prizes!</h3>
+                <Gift className="w-8 h-8 text-legend-gold mr-3" />
+                <h3 className="font-serif text-3xl font-bold text-legend-gold">Win Amazing Prizes!</h3>
               </div>
-              <p className="text-legend-blue text-lg mb-8 max-w-2xl mx-auto">
+              <p className="text-white text-lg mb-8 max-w-2xl mx-auto">
                 Every nomination and vote enters you to win $100 Local Gift Card Packs. Plus, weekly drawings throughout the campaign!
               </p>
               
               <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-2xl mx-auto">
-                <div className="bg-yellow-300/50 rounded-2xl p-6 text-center">
-                  <div className="text-3xl font-bold text-legend-blue mb-2">$2,000</div>
-                  <div className="text-legend-blue font-semibold">Total Prize Budget</div>
+                <div className="bg-white/20 backdrop-blur-sm rounded-2xl p-6 text-center">
+                  <div className="text-3xl font-bold text-legend-gold mb-2">$2,000</div>
+                  <div className="text-white font-semibold">Total Prize Budget</div>
                 </div>
                 
-                <div className="bg-yellow-300/50 rounded-2xl p-6 text-center">
-                  <div className="text-3xl font-bold text-legend-blue mb-2">Weekly</div>
-                  <div className="text-legend-blue font-semibold">Prize Drawings</div>
+                <div className="bg-white/20 backdrop-blur-sm rounded-2xl p-6 text-center">
+                  <div className="text-3xl font-bold text-legend-gold mb-2">Weekly</div>
+                  <div className="text-white font-semibold">Prize Drawings</div>
                 </div>
                 
-                <div className="bg-yellow-300/50 rounded-2xl p-6 text-center">
-                  <div className="text-3xl font-bold text-legend-blue mb-2">$100</div>
-                  <div className="text-legend-blue font-semibold">Gift Card Packs</div>
+                <div className="bg-white/20 backdrop-blur-sm rounded-2xl p-6 text-center">
+                  <div className="text-3xl font-bold text-legend-gold mb-2">$100</div>
+                  <div className="text-white font-semibold">Gift Card Packs</div>
                 </div>
               </div>
             </div>
