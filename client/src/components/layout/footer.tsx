@@ -44,7 +44,6 @@ export default function Footer() {
             <h4 className="font-semibold text-lg mb-4">Quick Links</h4>
             <ul className="space-y-2">
               <li><Link href="/nominate" className="text-gray-300 hover:text-legend-gold transition-colors">Nominate</Link></li>
-              <li><Link href="/winners" className="text-gray-300 hover:text-legend-gold transition-colors">Winners</Link></li>
               <li><Link href="/claim" className="text-gray-300 hover:text-legend-gold transition-colors">Claim Business</Link></li>
               <li><Link href="/about" className="text-gray-300 hover:text-legend-gold transition-colors">FAQ</Link></li>
             </ul>
