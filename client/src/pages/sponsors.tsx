@@ -266,6 +266,11 @@ export default function Sponsors() {
                     </ul>
                   </div>
                 </div>
+                <div className="mt-6 flex justify-center">
+                  <Button className="bg-legend-blue text-white hover:bg-blue-700">
+                    Become a Presenting Sponsor
+                  </Button>
+                </div>
               </CardContent>
             </Card>
 
@@ -311,6 +316,11 @@ export default function Sponsors() {
                     </ul>
                   </div>
                 </div>
+                <div className="mt-6 flex justify-center">
+                  <Button className="bg-legend-emerald text-white hover:bg-green-600">
+                    Sponsor a Category
+                  </Button>
+                </div>
               </CardContent>
             </Card>
 
@@ -345,6 +355,11 @@ export default function Sponsors() {
                       <span>4 VIP event tickets</span>
                     </li>
                   </ul>
+                  <div className="mt-4 flex justify-center">
+                    <Button className="bg-warm-coral text-white hover:bg-red-500">
+                      Become a Neighborhood Builder
+                    </Button>
+                  </div>
                 </CardContent>
               </Card>
 
@@ -373,49 +388,16 @@ export default function Sponsors() {
                       <span>2 VIP event tickets</span>
                     </li>
                   </ul>
+                  <div className="mt-4 flex justify-center">
+                    <Button className="bg-gray-600 text-white hover:bg-gray-700">
+                      Become a Community Connector
+                    </Button>
+                  </div>
                 </CardContent>
               </Card>
             </div>
           </div>
         </section>
-
-        {/* Current Sponsors */}
-        {sponsors && sponsors.length > 0 && (
-          <section className="mb-16">
-            <h2 className="font-serif text-3xl font-bold text-legend-blue text-center mb-8">
-              Current Champions
-            </h2>
-            <Card>
-              <CardContent className="p-8">
-                <div className="text-center mb-8">
-                  <p className="text-legend-blue font-semibold">Join these community leaders in supporting local business</p>
-                </div>
-                
-                {Object.entries(sponsorsByTier).map(([tier, tierSponsors]) => {
-                  const tierInfo = SPONSOR_TIERS.find(t => t.id === tier);
-                  return (
-                    <div key={tier} className="mb-8">
-                      <h3 className="text-legend-gold font-semibold text-center mb-4 uppercase">
-                        {tierInfo?.name || tier}
-                      </h3>
-                      <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
-                        {tierSponsors.map((sponsor) => (
-                          <div key={sponsor.id} className="bg-white rounded-xl p-4 shadow-sm border flex items-center justify-center h-20">
-                            {sponsor.logoUrl ? (
-                              <img src={sponsor.logoUrl} alt={sponsor.name} className="max-h-12 max-w-full object-contain" />
-                            ) : (
-                              <span className="text-legend-blue font-semibold text-sm text-center">{sponsor.name}</span>
-                            )}
-                          </div>
-                        ))}
-                      </div>
-                    </div>
-                  );
-                })}
-              </CardContent>
-            </Card>
-          </section>
-        )}
 
         {/* Category Sponsorship Opportunities */}
         <section className="mb-16">
