@@ -183,7 +183,7 @@ export default function Nominate() {
             Who's Your Favorite Local Spot in Denver?
           </h1>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-            Nominate a business you love for the 2025 Local Legends Denver Awards™
+            Nominate a business you love for the 2025 Denver Local Legends Awards™
           </p>
         </div>
 

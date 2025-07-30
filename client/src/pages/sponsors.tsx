@@ -40,7 +40,7 @@ export default function Sponsors() {
         <section className="text-center mb-16">
           <HandHeart className="w-12 h-12 text-legend-gold mx-auto mb-4" />
           <h1 className="font-serif text-4xl md:text-5xl font-bold text-legend-blue mb-6">
-            Become a Champion of Denver's Local Legends
+            Become a Champion of Denver Local Legends
           </h1>
           <p className="text-xl text-gray-600 max-w-4xl mx-auto mb-8">
             Align your brand with a community-powered movement supporting local business
@@ -60,7 +60,7 @@ export default function Sponsors() {
           <Card className="border-legend-emerald">
             <CardHeader>
               <CardTitle className="text-legend-blue text-center">
-                Why Sponsor the Local Legends Denver Awards?
+                Why Sponsor the Denver Local Legends Awards?
               </CardTitle>
             </CardHeader>
             <CardContent>
@@ -170,7 +170,7 @@ export default function Sponsors() {
                     <ul className="space-y-2 text-sm">
                       <li className="flex items-center space-x-2">
                         <div className="w-2 h-2 bg-legend-emerald rounded-full"></div>
-                        <span>"Local Legends Denver Awards presented by [Your Brand]"</span>
+                        <span>"Denver Local Legends Awards presented by [Your Brand]"</span>
                       </li>
                       <li className="flex items-center space-x-2">
                         <div className="w-2 h-2 bg-legend-emerald rounded-full"></div>

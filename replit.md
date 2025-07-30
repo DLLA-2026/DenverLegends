@@ -1,8 +1,8 @@
-# Local Legends Denver Awards Website
+# Denver Local Legends Awards Website
 
 ## Overview
 
-This is a full-stack web application for the Local Legends Denver Awards™ - "The People's Choice Awards for the Most Loved Local Businesses in the Mile High City." The application is built as a community-driven contest platform where Denver residents can nominate and vote for their favorite local, independently-owned businesses across multiple categories.
+This is a full-stack web application for the Denver Local Legends Awards™ - "The People's Choice Awards for the Most Loved Local Businesses in the Mile High City." The application is built as a community-driven contest platform where Denver residents can nominate and vote for their favorite local, independently-owned businesses across multiple categories.
 
 ## User Preferences
 

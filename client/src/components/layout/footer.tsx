@@ -15,8 +15,8 @@ export default function Footer() {
                 <Crown className="w-6 h-6 text-blue-800" />
               </div>
               <div>
-                <h3 className="font-script text-3xl font-bold text-legend-gold">Local Legends</h3>
-                <p className="text-sm text-legend-gold font-semibold">DENVER AWARDS</p>
+                <h3 className="font-script text-3xl font-bold text-legend-gold">Denver Local Legends</h3>
+                <p className="text-sm text-legend-gold font-semibold">AWARDS</p>
               </div>
             </div>
             <p className="text-gray-300 mb-6 max-w-md">
@@ -86,7 +86,7 @@ export default function Footer() {
             <span className="text-legend-gold font-semibold"> 303 Pulse</span>
           </p>
           <p className="text-gray-500 text-xs">
-            © 2025 Local Legends Denver Awards. All rights reserved. | 
+            © 2025 Denver Local Legends Awards. All rights reserved. | 
             <Link href="/about" className="hover:text-legend-gold transition-colors ml-1">Privacy Policy</Link> | 
             <Link href="/about" className="hover:text-legend-gold transition-colors ml-1">Terms of Service</Link>
           </p>

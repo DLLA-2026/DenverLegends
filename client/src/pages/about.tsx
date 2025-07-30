@@ -82,7 +82,7 @@ export default function About() {
         <div className="text-center mb-12">
           <Info className="w-12 h-12 text-legend-gold mx-auto mb-4" />
           <h1 className="font-serif text-4xl md:text-5xl font-bold text-legend-blue mb-4">
-            About Local Legends Denver Awards
+            About Denver Local Legends Awards
           </h1>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
             Learn everything you need to know about Denver's premier community-driven business awards
@@ -158,7 +158,7 @@ export default function About() {
                 <div>
                   <h3 className="font-semibold text-blue-800 mb-2">What Qualifies As A Local Business?</h3>
                   <p className="text-sm text-blue-700">
-                    To participate in the Local Legends Denver Awards, a business must be both 
+                    To participate in the Denver Local Legends Awards, a business must be both 
                     <strong> Independent</strong> and <strong>Locally Owned</strong>.
                   </p>
                 </div>
@@ -250,7 +250,7 @@ export default function About() {
             <div className="space-y-4 text-sm text-gray-700">
               <div>
                 <h3 className="font-semibold text-legend-blue mb-2">Contest Period</h3>
-                <p>The 2025 Local Legends Denver Awards contest begins January 15, 2025 and ends March 15, 2025 at 11:59 PM MST.</p>
+                <p>The 2025 Denver Local Legends Awards contest begins January 15, 2025 and ends March 15, 2025 at 11:59 PM MST.</p>
               </div>
               
               <div>

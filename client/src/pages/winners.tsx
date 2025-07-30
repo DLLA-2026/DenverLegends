@@ -221,7 +221,7 @@ export default function Winners() {
                         {category && (
                           <>
                             <category.icon className="w-12 h-12 text-legend-blue mx-auto mb-2" />
-                            <Badge className={`${category.color} text-white`}>
+                            <Badge className={`${'color' in category ? category.color : 'bg-legend-blue'} text-white`}>
                               {category.name}
                             </Badge>
                           </>
@@ -291,7 +291,7 @@ export default function Winners() {
           <CardContent className="p-8 text-center">
             <Download className="w-12 h-12 text-legend-gold mx-auto mb-4" />
             <h3 className="font-serif text-2xl font-bold text-legend-blue mb-4">
-              2025 Local Legends Report
+              2025 Denver Local Legends Report
             </h3>
             <p className="text-gray-600 mb-6 max-w-2xl mx-auto">
               Download the complete report featuring all winners, statistics, and insights about 
@@ -309,7 +309,7 @@ export default function Winners() {
           <CardContent className="p-8 text-center">
             <h3 className="font-serif text-2xl font-bold mb-4">Stay Tuned for 2026</h3>
             <p className="text-gray-200 mb-6">
-              The Local Legends Denver Awards will return next year. Be the first to know when 
+              The Denver Local Legends Awards will return next year. Be the first to know when 
               nominations open and help us celebrate even more amazing local businesses.
             </p>
             <Button variant="outline" className="border-legend-gold text-legend-gold hover:bg-legend-gold hover:text-legend-blue">

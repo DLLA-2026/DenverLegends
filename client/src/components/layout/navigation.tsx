@@ -32,8 +32,8 @@ export default function Navigation() {
                 <Crown className="w-5 h-5 text-blue-800" />
               </div>
               <div>
-                <h1 className="font-script text-2xl font-bold text-legend-gold">Local Legends</h1>
-                <p className="text-xs text-legend-blue font-semibold">DENVER AWARDS</p>
+                <h1 className="font-script text-2xl font-bold text-legend-gold">Denver Local Legends</h1>
+                <p className="text-xs text-legend-blue font-semibold">AWARDS</p>
               </div>
             </div>
           </Link>
