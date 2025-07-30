@@ -491,14 +491,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Sticky Vote Button (Mobile) */}
-      <div className="fixed bottom-4 right-4 md:hidden z-50">
-        <Link href="/vote">
-          <Button className="bg-legend-gold text-legend-blue w-16 h-16 rounded-full shadow-2xl hover:bg-yellow-400">
-            <ChartBar className="w-6 h-6" />
-          </Button>
-        </Link>
-      </div>
+
     </div>
   );
 }
