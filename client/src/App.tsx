@@ -5,6 +5,7 @@ import { Toaster } from "@/components/ui/toaster";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import Navigation from "@/components/layout/navigation";
 import Footer from "@/components/layout/footer";
+import { useScrollToTop } from "@/hooks/use-scroll-to-top";
 import Home from "@/pages/home";
 import Nominate from "@/pages/nominate";
 import Vote from "@/pages/vote";
@@ -18,6 +19,8 @@ import SponsorAnalytics from "@/pages/sponsor-analytics";
 import NotFound from "@/pages/not-found";
 
 function Router() {
+  useScrollToTop();
+  
   return (
     <div className="min-h-screen flex flex-col">
       <Navigation />
