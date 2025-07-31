@@ -45,6 +45,7 @@ export default function Footer() {
             <ul className="space-y-2">
               <li><Link href="/nominate" className="text-gray-300 hover:text-legend-gold transition-colors">Nominate</Link></li>
               <li><Link href="/claim" className="text-gray-300 hover:text-legend-gold transition-colors">Promotional Toolkit</Link></li>
+              <li><Link href="/why-go-local" className="text-gray-300 hover:text-legend-gold transition-colors">Why Go Local</Link></li>
               <li><Link href="/about" className="text-gray-300 hover:text-legend-gold transition-colors">FAQ</Link></li>
             </ul>
           </div>
