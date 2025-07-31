@@ -566,11 +566,11 @@ export default function Showcase() {
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">
               <div className="flex items-center justify-center space-x-3">
                 <Mail className="w-5 h-5 text-legend-gold" />
-                <span>events@locallegendsdenver.com</span>
+                <span>events@denverlocallegendsawards.com</span>
               </div>
               <div className="flex items-center justify-center space-x-3">
                 <Phone className="w-5 h-5 text-legend-gold" />
-                <span>(303) 555-EVENT</span>
+                <span>(303) 555-GALA</span>
               </div>
             </div>
 
