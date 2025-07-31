@@ -64,7 +64,7 @@ export default function Home() {
               Who Are Denver's True <span className="text-legend-gold">Local Legends</span>?
             </h1>
             <p className="text-xl md:text-2xl mb-8 text-gray-200 max-w-4xl mx-auto">
-              Thousands of residents have already nominated their favorite spots. Will yours make the list?
+              Be the first to nominate your favorite local spots and help celebrate Denver's best businesses.
             </p>
           </div>
 
