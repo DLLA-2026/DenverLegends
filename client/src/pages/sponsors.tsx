@@ -111,14 +111,14 @@ export default function Sponsors() {
                         <Megaphone className="w-4 h-4 mr-2" />
                         Marketing & Promotion
                       </span>
-                      <span className="font-bold">25%</span>
+                      <span className="font-bold">30%</span>
                     </div>
                     <div className="flex justify-between items-center p-3 bg-legend-blue/10 rounded-lg">
                       <span className="flex items-center">
                         <BarChart3 className="w-4 h-4 mr-2" />
                         Contest Operations
                       </span>
-                      <span className="font-bold">20%</span>
+                      <span className="font-bold">15%</span>
                     </div>
                     <div className="flex justify-between items-center p-3 bg-warm-coral/10 rounded-lg">
                       <span className="flex items-center">
