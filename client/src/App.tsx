@@ -13,6 +13,7 @@ import Winners from "@/pages/winners";
 import Sponsors from "@/pages/sponsors";
 import About from "@/pages/about";
 import Showcase from "@/pages/showcase";
+import WhyGoLocal from "@/pages/why-go-local";
 import SponsorAnalytics from "@/pages/sponsor-analytics";
 import NotFound from "@/pages/not-found";
 
@@ -31,6 +32,7 @@ function Router() {
           <Route path="/sponsor-analytics" component={SponsorAnalytics} />
           <Route path="/about" component={About} />
           <Route path="/showcase" component={Showcase} />
+          <Route path="/why-go-local" component={WhyGoLocal} />
           <Route component={NotFound} />
         </Switch>
       </main>

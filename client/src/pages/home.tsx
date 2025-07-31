@@ -5,7 +5,7 @@ import { Card, CardContent } from '@/components/ui/card';
 import CountdownTimer from '@/components/countdown-timer';
 import NominationFeed from '@/components/nomination-feed';
 import CategoryCard from '@/components/category-card';
-import { Crown, Heart, ChartBar, Trophy, Gem, Rocket, HandHeart, Ticket, MapPin, Clock, Users, Gift } from 'lucide-react';
+import { Crown, Heart, ChartBar, Trophy, Gem, Rocket, HandHeart, Ticket, MapPin, Clock, Users, Gift, ArrowRight } from 'lucide-react';
 import { BUSINESS_CATEGORIES, SPECIAL_AWARDS, SPONSOR_TIERS } from '@/lib/constants';
 import denverHeroImage from '@/assets/denver-local-business-hero.svg';
 
@@ -301,6 +301,40 @@ export default function Home() {
               </div>
             </div>
           </div>
+        </div>
+      </section>
+
+      {/* Why Go Local Micro-Section */}
+      <section className="py-16 bg-legend-blue text-white">
+        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+          <div className="flex items-center justify-center mb-6">
+            <div className="flex space-x-4">
+              <div className="text-center">
+                <div className="text-4xl font-bold text-legend-gold mb-2">67¢</div>
+                <div className="text-sm text-gray-300">stays local</div>
+              </div>
+              <div className="text-legend-gold text-4xl font-light mx-4">vs</div>
+              <div className="text-center">
+                <div className="text-4xl font-bold text-gray-400 mb-2">14¢</div>
+                <div className="text-sm text-gray-400">big chains</div>
+              </div>
+            </div>
+          </div>
+          
+          <p className="text-xl mb-6 text-gray-200">
+            Shopping local keeps Denver's heart beating.
+          </p>
+          
+          <Link href="/why-go-local">
+            <Button 
+              size="lg" 
+              variant="outline" 
+              className="border-2 border-legend-gold text-legend-gold hover:bg-legend-gold hover:text-legend-blue px-8 py-4 text-lg font-bold"
+            >
+              Learn More
+              <ArrowRight className="w-5 h-5 ml-2" />
+            </Button>
+          </Link>
         </div>
       </section>
 
