@@ -327,7 +327,7 @@ export default function About() {
                   </div>
                 </div>
                 <p className="text-sm text-gray-600 mt-4">
-                  Supporting Denver's local business community since 2020, connecting residents 
+                  Supporting Denver's local business community since 2022, connecting residents 
                   with the independently owned businesses that make our city unique.
                 </p>
               </div>
