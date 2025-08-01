@@ -186,7 +186,7 @@ export default function Sponsors() {
                       </li>
                       <li className="flex items-center space-x-2">
                         <div className="w-2 h-2 bg-legend-emerald rounded-full"></div>
-                        <span>Stage presence at Awards Showcase</span>
+                        <span>Speaking opportunity at Awards Showcase</span>
                       </li>
                     </ul>
                   </div>
@@ -250,7 +250,7 @@ export default function Sponsors() {
                       </li>
                       <li className="flex items-center space-x-2">
                         <div className="w-2 h-2 bg-legend-emerald rounded-full"></div>
-                        <span>Speaking opportunity at Awards Showcase</span>
+                        <span>Stage presence at Awards Showcase</span>
                       </li>
                       <li className="flex items-center space-x-2">
                         <div className="w-2 h-2 bg-legend-emerald rounded-full"></div>
@@ -325,7 +325,7 @@ export default function Sponsors() {
                       </li>
                       <li className="flex items-center space-x-2">
                         <div className="w-2 h-2 bg-legend-blue rounded-full"></div>
-                        <span>5 VIP event tickets</span>
+                        <span>6 VIP event tickets</span>
                       </li>
                       <li className="flex items-center space-x-2">
                         <div className="w-2 h-2 bg-legend-blue rounded-full"></div>
