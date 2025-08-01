@@ -104,7 +104,7 @@ export default function Sponsors() {
                         <Trophy className="w-4 h-4 mr-2" />
                         Premium Gala Experience
                       </span>
-                      <span className="font-bold">40%</span>
+                      <span className="font-bold">30%</span>
                     </div>
                     <div className="flex justify-between items-center p-3 bg-legend-emerald/10 rounded-lg">
                       <span className="flex items-center">
@@ -124,6 +124,13 @@ export default function Sponsors() {
                       <span className="flex items-center">
                         <Gift className="w-4 h-4 mr-2" />
                         Sponsor Benefits
+                      </span>
+                      <span className="font-bold">10%</span>
+                    </div>
+                    <div className="flex justify-between items-center p-3 bg-legend-emerald/10 rounded-lg">
+                      <span className="flex items-center">
+                        <HandHeart className="w-4 h-4 mr-2" />
+                        Small-Biz Grant Pool
                       </span>
                       <span className="font-bold">10%</span>
                     </div>
@@ -500,6 +507,10 @@ export default function Sponsors() {
                     <li className="flex items-center space-x-2">
                       <div className="w-2 h-2 bg-gray-600 rounded-full"></div>
                       <span><strong>$250 Small-Biz Grant Pool contribution</strong></span>
+                    </li>
+                    <li className="flex items-center space-x-2">
+                      <div className="w-2 h-2 bg-gray-600 rounded-full"></div>
+                      <span>Coupon included in voter confirmation emails</span>
                     </li>
                   </ul>
                   <div className="mt-4 flex justify-center">
