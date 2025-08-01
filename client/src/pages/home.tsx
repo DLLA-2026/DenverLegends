@@ -314,7 +314,7 @@ export default function Home() {
           <div className="flex items-center justify-center mb-6">
             <div className="flex space-x-4">
               <div className="text-center">
-                <div className="text-4xl font-bold text-legend-gold mb-2">67¢</div>
+                <div className="text-4xl font-bold text-legend-gold mb-2">48¢</div>
                 <div className="text-sm text-gray-300">stays local</div>
               </div>
               <div className="text-legend-gold text-4xl font-light mx-4">vs</div>
@@ -324,6 +324,10 @@ export default function Home() {
               </div>
             </div>
           </div>
+          
+          <p className="text-lg mb-4 text-gray-200">
+            Independent retailers return more than three times as much money per dollar of sales as chain competitors.
+          </p>
           
           <p className="text-xl mb-6 text-gray-200">
             Shopping local keeps Denver's heart beating.
