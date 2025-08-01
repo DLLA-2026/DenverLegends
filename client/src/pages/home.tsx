@@ -71,12 +71,17 @@ export default function Home() {
                 <span className="text-sm md:text-base font-medium text-gray-300 tracking-wide">
                   PRESENTED BY
                 </span>
-                <div>
+                <div className="relative">
                   <img 
                     src={firstBankLogo} 
                     alt="FirstBank" 
-                    className="h-24 md:h-32 w-auto brightness-0 invert"
+                    className="h-24 md:h-32 w-auto"
                   />
+                  <div className="absolute bottom-2 left-1/2 transform -translate-x-1/2">
+                    <span className="text-white text-xs md:text-sm font-medium tracking-wide">
+                      banking for good
+                    </span>
+                  </div>
                 </div>
               </div>
             </div>
