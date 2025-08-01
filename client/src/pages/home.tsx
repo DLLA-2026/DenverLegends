@@ -75,7 +75,7 @@ export default function Home() {
                   <img 
                     src={firstBankLogo} 
                     alt="FirstBank" 
-                    className="h-24 md:h-32 w-auto"
+                    className="h-24 md:h-32 w-auto brightness-0 invert"
                   />
                 </div>
               </div>
