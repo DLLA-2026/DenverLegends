@@ -105,8 +105,7 @@ export default function Showcase() {
 
   const eventProgram = [
     { time: '6:00 PM', activity: 'Doors Open & Networking', icon: Users },
-    { time: '6:30 PM', activity: 'Welcome Cocktail Reception', icon: Utensils },
-    { time: '7:00 PM', activity: 'Dinner Service Begins', icon: Utensils },
+    { time: '6:30 PM', activity: 'Welcome Cocktail Reception & Appetizers', icon: Utensils },
     { time: '7:30 PM', activity: 'Welcome Remarks', icon: Users },
     { time: '8:00 PM', activity: 'Award Presentations', icon: Trophy },
     { time: '9:00 PM', activity: 'Live Entertainment', icon: Music },
