@@ -350,7 +350,7 @@ export default function Sponsors() {
                     <Trophy className="w-6 h-6 mr-2" />
                     Category Sponsor
                   </span>
-                  <span className="text-2xl font-bold">$5,000</span>
+                  <span className="text-2xl font-bold">$10,000</span>
                 </CardTitle>
               </CardHeader>
               <CardContent className="p-6">
@@ -379,7 +379,7 @@ export default function Sponsors() {
                       </li>
                       <li className="flex items-center space-x-2">
                         <div className="w-2 h-2 bg-legend-emerald rounded-full"></div>
-                        <span>4 VIP event tickets</span>
+                        <span>5 VIP event tickets</span>
                       </li>
                     </ul>
                   </div>
@@ -401,7 +401,7 @@ export default function Sponsors() {
                       <Building className="w-5 h-5 mr-2" />
                       Neighborhood Builder
                     </span>
-                    <span className="text-xl font-bold">$3,500</span>
+                    <span className="text-xl font-bold">$5,000</span>
                   </CardTitle>
                 </CardHeader>
                 <CardContent className="p-4">
@@ -438,7 +438,7 @@ export default function Sponsors() {
                       <Users className="w-5 h-5 mr-2" />
                       Community Connector
                     </span>
-                    <span className="text-xl font-bold">$1,500</span>
+                    <span className="text-xl font-bold">$2,500</span>
                   </CardTitle>
                 </CardHeader>
                 <CardContent className="p-4">
@@ -481,7 +481,7 @@ export default function Sponsors() {
                     <div key={category.id} className={`${category.color} rounded-xl p-4 text-white text-center cursor-pointer hover:transform hover:scale-105 transition-all`}>
                       <Icon className="w-6 h-6 mx-auto mb-2" />
                       <h4 className="font-semibold text-xs mb-1">{category.name}</h4>
-                      <p className="text-xs opacity-90">$5,000</p>
+                      <p className="text-xs opacity-90">$10,000</p>
                       <Button size="sm" variant="secondary" className="mt-2 bg-white/20 hover:bg-white/30 text-white border-0 text-xs">
                         Claim
                       </Button>
