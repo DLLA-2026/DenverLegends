@@ -8,6 +8,7 @@ import CategoryCard from '@/components/category-card';
 import { Crown, Heart, ChartBar, Trophy, Gem, Rocket, HandHeart, Ticket, MapPin, Clock, Users, Gift, ArrowRight } from 'lucide-react';
 import { BUSINESS_CATEGORIES, SPECIAL_AWARDS, SPONSOR_TIERS } from '@/lib/constants';
 import denverHeroImage from '@/assets/denver-local-business-hero.svg';
+import firstBankLogo from '@assets/image_1754078018311.png';
 
 interface CampaignSettings {
   id: string;
@@ -59,7 +60,27 @@ export default function Home() {
         
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-white">
           <div className="mb-8">
-            <Crown className="text-legend-gold w-16 h-16 mx-auto mb-4" />
+            <Crown className="text-legend-gold w-16 h-16 mx-auto mb-6" />
+            
+            {/* Presented By Section */}
+            <div className="mb-8">
+              <div className="text-lg md:text-xl font-semibold text-gray-300 mb-4 tracking-wider">
+                DENVER LOCAL LEGENDS
+              </div>
+              <div className="flex items-center justify-center space-x-4 mb-4">
+                <span className="text-sm md:text-base font-medium text-gray-300 tracking-wide">
+                  PRESENTED BY
+                </span>
+                <div className="bg-white rounded-lg p-3 shadow-xl">
+                  <img 
+                    src={firstBankLogo} 
+                    alt="FirstBank" 
+                    className="h-8 md:h-10 w-auto"
+                  />
+                </div>
+              </div>
+            </div>
+            
             <h1 className="font-serif text-4xl md:text-6xl lg:text-7xl font-bold mb-6">
               Who Are Denver's True <span className="text-legend-gold">Local Legends</span>?
             </h1>
