@@ -75,7 +75,7 @@ export default function Home() {
                   <img 
                     src={firstBankLogo} 
                     alt="FirstBank" 
-                    className="h-24 md:h-32 w-auto opacity-80"
+                    className="h-24 md:h-32 w-auto opacity-20"
                   />
                 </div>
               </div>
