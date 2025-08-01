@@ -67,15 +67,15 @@ export default function Home() {
               <div className="text-lg md:text-xl font-semibold text-gray-300 mb-4 tracking-wider">
                 DENVER LOCAL LEGENDS
               </div>
-              <div className="flex items-center justify-center space-x-4 mb-4">
+              <div className="flex items-center justify-center space-x-6 mb-4">
                 <span className="text-sm md:text-base font-medium text-gray-300 tracking-wide">
                   PRESENTED BY
                 </span>
-                <div className="bg-white rounded-lg p-3 shadow-xl">
+                <div>
                   <img 
                     src={firstBankLogo} 
                     alt="FirstBank" 
-                    className="h-8 md:h-10 w-auto"
+                    className="h-24 md:h-32 w-auto"
                   />
                 </div>
               </div>
