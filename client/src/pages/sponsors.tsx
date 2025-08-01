@@ -88,6 +88,12 @@ export default function Sponsors() {
                     <Progress value={95} className="h-2" />
                     
                     <div className="flex justify-between items-center">
+                      <span>Businesses Nominated</span>
+                      <span className="font-bold text-legend-emerald">300+</span>
+                    </div>
+                    <Progress value={70} className="h-2" />
+                    
+                    <div className="flex justify-between items-center">
                       <span>Gala Attendees</span>
                       <span className="font-bold text-legend-emerald">150</span>
                     </div>
