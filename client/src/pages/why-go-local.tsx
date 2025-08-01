@@ -55,7 +55,7 @@ export default function WhyGoLocal() {
                       <Building className="w-6 h-6 mr-3 text-legend-gold" />
                       <h3 className="font-bold text-lg">Local Independent Business</h3>
                     </div>
-                    <div className="text-3xl font-bold text-legend-gold mb-2">67¢</div>
+                    <div className="text-3xl font-bold text-legend-gold mb-2">48¢</div>
                     <p className="text-sm">of every dollar stays in Denver</p>
                   </div>
                   
@@ -96,7 +96,7 @@ export default function WhyGoLocal() {
 
           <p className="text-gray-600 leading-relaxed">
             Every time you buy a latte, hire a plumber, or take a yoga class from an independent Denver business, 
-            up to 67¢ of your dollar stays right here, looping through wages, local suppliers, and taxes that pay 
+            up to 48¢ of your dollar stays right here, looping through wages, local suppliers, and taxes that pay 
             for better parks and roads. Big-box chains keep less than 14¢ in town.
             <sup><a href="#citation-1" className="text-legend-blue hover:underline ml-1">1</a></sup>
           </p>
