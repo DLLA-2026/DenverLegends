@@ -220,6 +220,74 @@ export default function Sponsors() {
               </CardContent>
             </Card>
 
+            {/* Platinum Sponsor */}
+            <Card className="border-gray-400 shadow-lg">
+              <CardHeader className="bg-gradient-to-r from-gray-600 to-gray-700 text-white">
+                <CardTitle className="flex items-center justify-between">
+                  <span className="flex items-center">
+                    <Crown className="w-6 h-6 mr-2" />
+                    Platinum Sponsor
+                  </span>
+                  <span className="text-2xl font-bold">$25,000</span>
+                </CardTitle>
+              </CardHeader>
+              <CardContent className="p-6">
+                <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                  <div>
+                    <h4 className="font-semibold text-legend-blue mb-3">Premium Benefits Include:</h4>
+                    <ul className="space-y-2 text-sm">
+                      <li className="flex items-center space-x-2">
+                        <div className="w-2 h-2 bg-legend-emerald rounded-full"></div>
+                        <span>Prominent logo on all marketing materials</span>
+                      </li>
+                      <li className="flex items-center space-x-2">
+                        <div className="w-2 h-2 bg-legend-emerald rounded-full"></div>
+                        <span>Co-branded social media campaigns</span>
+                      </li>
+                      <li className="flex items-center space-x-2">
+                        <div className="w-2 h-2 bg-legend-emerald rounded-full"></div>
+                        <span>Featured content in Local Legends Report™</span>
+                      </li>
+                      <li className="flex items-center space-x-2">
+                        <div className="w-2 h-2 bg-legend-emerald rounded-full"></div>
+                        <span>Speaking opportunity at Awards Showcase</span>
+                      </li>
+                      <li className="flex items-center space-x-2">
+                        <div className="w-2 h-2 bg-legend-emerald rounded-full"></div>
+                        <span>Premium website placement</span>
+                      </li>
+                    </ul>
+                  </div>
+                  <div>
+                    <h4 className="font-semibold text-legend-blue mb-3">Additional Perks:</h4>
+                    <ul className="space-y-2 text-sm">
+                      <li className="flex items-center space-x-2">
+                        <div className="w-2 h-2 bg-gray-600 rounded-full"></div>
+                        <span>Category naming rights available</span>
+                      </li>
+                      <li className="flex items-center space-x-2">
+                        <div className="w-2 h-2 bg-gray-600 rounded-full"></div>
+                        <span>8 VIP event tickets</span>
+                      </li>
+                      <li className="flex items-center space-x-2">
+                        <div className="w-2 h-2 bg-gray-600 rounded-full"></div>
+                        <span>3 dedicated email campaigns to subscribers</span>
+                      </li>
+                      <li className="flex items-center space-x-2">
+                        <div className="w-2 h-2 bg-gray-600 rounded-full"></div>
+                        <span>Priority access to partnership opportunities</span>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+                <div className="mt-6 flex justify-center">
+                  <Button className="bg-gray-600 text-white hover:bg-gray-700">
+                    Become a Platinum Sponsor
+                  </Button>
+                </div>
+              </CardContent>
+            </Card>
+
             {/* Presenting Sponsor */}
             <Card className="border-legend-blue">
               <CardHeader className="bg-legend-blue text-white">
@@ -228,7 +296,7 @@ export default function Sponsors() {
                     <Star className="w-6 h-6 mr-2" />
                     Presenting Sponsor
                   </span>
-                  <span className="text-2xl font-bold">$25,000</span>
+                  <span className="text-2xl font-bold">$15,000</span>
                 </CardTitle>
               </CardHeader>
               <CardContent className="p-6">
@@ -257,7 +325,7 @@ export default function Sponsors() {
                       </li>
                       <li className="flex items-center space-x-2">
                         <div className="w-2 h-2 bg-legend-blue rounded-full"></div>
-                        <span>6 VIP event tickets</span>
+                        <span>5 VIP event tickets</span>
                       </li>
                       <li className="flex items-center space-x-2">
                         <div className="w-2 h-2 bg-legend-blue rounded-full"></div>
