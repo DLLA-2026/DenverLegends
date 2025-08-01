@@ -8,7 +8,7 @@ import CategoryCard from '@/components/category-card';
 import { Crown, Heart, ChartBar, Trophy, Gem, Rocket, HandHeart, Ticket, MapPin, Clock, Users, Gift, ArrowRight } from 'lucide-react';
 import { BUSINESS_CATEGORIES, SPECIAL_AWARDS, SPONSOR_TIERS } from '@/lib/constants';
 import denverHeroImage from '@/assets/denver-local-business-hero.svg';
-import firstBankLogo from '@assets/image_1754078018311.png';
+import firstBankLogo from '@assets/image_1754078555720.png';
 
 interface CampaignSettings {
   id: string;
@@ -75,7 +75,7 @@ export default function Home() {
                   <img 
                     src={firstBankLogo} 
                     alt="FirstBank" 
-                    className="h-24 md:h-32 w-auto"
+                    className="h-24 md:h-32 w-auto opacity-80"
                   />
                 </div>
               </div>
