@@ -136,10 +136,24 @@ export default function Sponsors() {
               </div>
 
               <div className="mt-8 p-6 bg-legend-blue rounded-xl text-white text-center">
-                <h3 className="font-semibold mb-2">Genuine Community Engagement</h3>
-                <p className="text-gray-200">
-                  ROI through authentic brand alignment with local values and community impact
+                <h3 className="font-semibold mb-2">Small-Biz Grant Pool Impact</h3>
+                <p className="text-gray-200 mb-4">
+                  10% of every sponsorship contributes directly to supporting Denver's local businesses through grants
                 </p>
+                <div className="grid grid-cols-1 md:grid-cols-3 gap-4 text-sm">
+                  <div className="bg-white/10 rounded-lg p-3">
+                    <div className="font-bold text-legend-gold">$15,000+</div>
+                    <div>Projected Grant Pool</div>
+                  </div>
+                  <div className="bg-white/10 rounded-lg p-3">
+                    <div className="font-bold text-legend-gold">5-10</div>
+                    <div>Businesses Supported</div>
+                  </div>
+                  <div className="bg-white/10 rounded-lg p-3">
+                    <div className="font-bold text-legend-gold">100%</div>
+                    <div>Transparent Impact</div>
+                  </div>
+                </div>
               </div>
             </CardContent>
           </Card>
@@ -209,6 +223,14 @@ export default function Sponsors() {
                         <div className="w-2 h-2 bg-legend-gold rounded-full"></div>
                         <span>Social media co-branding throughout campaign</span>
                       </li>
+                      <li className="flex items-center space-x-2">
+                        <div className="w-2 h-2 bg-legend-gold rounded-full"></div>
+                        <span><strong>$5,000 Small-Biz Grant Pool contribution</strong></span>
+                      </li>
+                      <li className="flex items-center space-x-2">
+                        <div className="w-2 h-2 bg-legend-gold rounded-full"></div>
+                        <span>Co-sign oversized grant checks at gala</span>
+                      </li>
                     </ul>
                   </div>
                 </div>
@@ -277,6 +299,14 @@ export default function Sponsors() {
                         <div className="w-2 h-2 bg-gray-600 rounded-full"></div>
                         <span>Priority access to partnership opportunities</span>
                       </li>
+                      <li className="flex items-center space-x-2">
+                        <div className="w-2 h-2 bg-gray-600 rounded-full"></div>
+                        <span><strong>$2,500 Small-Biz Grant Pool contribution</strong></span>
+                      </li>
+                      <li className="flex items-center space-x-2">
+                        <div className="w-2 h-2 bg-gray-600 rounded-full"></div>
+                        <span>Grant recipient announcement recognition</span>
+                      </li>
                     </ul>
                   </div>
                 </div>
@@ -331,6 +361,10 @@ export default function Sponsors() {
                         <div className="w-2 h-2 bg-legend-blue rounded-full"></div>
                         <span>Social media features</span>
                       </li>
+                      <li className="flex items-center space-x-2">
+                        <div className="w-2 h-2 bg-legend-blue rounded-full"></div>
+                        <span><strong>$1,500 Small-Biz Grant Pool contribution</strong></span>
+                      </li>
                     </ul>
                   </div>
                 </div>
@@ -381,6 +415,10 @@ export default function Sponsors() {
                         <div className="w-2 h-2 bg-legend-emerald rounded-full"></div>
                         <span>5 VIP event tickets</span>
                       </li>
+                      <li className="flex items-center space-x-2">
+                        <div className="w-2 h-2 bg-legend-emerald rounded-full"></div>
+                        <span><strong>$1,000 Small-Biz Grant Pool contribution</strong></span>
+                      </li>
                     </ul>
                   </div>
                 </div>
@@ -422,6 +460,10 @@ export default function Sponsors() {
                       <div className="w-2 h-2 bg-warm-coral rounded-full"></div>
                       <span>4 VIP event tickets</span>
                     </li>
+                    <li className="flex items-center space-x-2">
+                      <div className="w-2 h-2 bg-warm-coral rounded-full"></div>
+                      <span><strong>$500 Small-Biz Grant Pool contribution</strong></span>
+                    </li>
                   </ul>
                   <div className="mt-4 flex justify-center">
                     <Button className="bg-warm-coral text-white hover:bg-red-500">
@@ -454,6 +496,10 @@ export default function Sponsors() {
                     <li className="flex items-center space-x-2">
                       <div className="w-2 h-2 bg-gray-600 rounded-full"></div>
                       <span>2 VIP event tickets</span>
+                    </li>
+                    <li className="flex items-center space-x-2">
+                      <div className="w-2 h-2 bg-gray-600 rounded-full"></div>
+                      <span><strong>$250 Small-Biz Grant Pool contribution</strong></span>
                     </li>
                   </ul>
                   <div className="mt-4 flex justify-center">
@@ -488,6 +534,68 @@ export default function Sponsors() {
                     </div>
                   );
                 })}
+              </div>
+            </CardContent>
+          </Card>
+        </section>
+
+        {/* Small-Biz Grant Pool Details */}
+        <section className="mb-16">
+          <Card className="border-legend-emerald bg-gradient-to-r from-legend-emerald/5 to-legend-blue/5">
+            <CardHeader>
+              <CardTitle className="text-legend-blue text-center flex items-center justify-center">
+                <Gift className="w-6 h-6 mr-2" />
+                Denver Small-Biz Grant Pool
+              </CardTitle>
+            </CardHeader>
+            <CardContent className="p-8">
+              <div className="text-center mb-8">
+                <h3 className="text-2xl font-bold text-legend-blue mb-4">
+                  Supporting Local Business Growth Through Sponsorship
+                </h3>
+                <p className="text-gray-600 max-w-3xl mx-auto">
+                  10% of every sponsorship dollar flows directly into grants for Denver's local businesses. 
+                  This creates measurable community impact that sponsors can showcase to stakeholders and customers.
+                </p>
+              </div>
+              
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+                <div className="text-center p-6 bg-white rounded-xl shadow-sm">
+                  <div className="w-12 h-12 bg-legend-emerald rounded-full flex items-center justify-center mx-auto mb-4">
+                    <HandHeart className="w-6 h-6 text-white" />
+                  </div>
+                  <h4 className="font-semibold text-legend-blue mb-2">Direct Impact</h4>
+                  <p className="text-sm text-gray-600">
+                    Grants go directly to local businesses for equipment, marketing, or expansion needs
+                  </p>
+                </div>
+                
+                <div className="text-center p-6 bg-white rounded-xl shadow-sm">
+                  <div className="w-12 h-12 bg-legend-blue rounded-full flex items-center justify-center mx-auto mb-4">
+                    <Camera className="w-6 h-6 text-white" />
+                  </div>
+                  <h4 className="font-semibold text-legend-blue mb-2">Gala Recognition</h4>
+                  <p className="text-sm text-gray-600">
+                    Grant recipients announced at the Awards Showcase with sponsors presenting oversized checks
+                  </p>
+                </div>
+                
+                <div className="text-center p-6 bg-white rounded-xl shadow-sm">
+                  <div className="w-12 h-12 bg-legend-gold rounded-full flex items-center justify-center mx-auto mb-4">
+                    <BarChart3 className="w-6 h-6 text-white" />
+                  </div>
+                  <h4 className="font-semibold text-legend-blue mb-2">CSR Storytelling</h4>
+                  <p className="text-sm text-gray-600">
+                    Full transparency and reporting on grant impact for sponsor CSR communications
+                  </p>
+                </div>
+              </div>
+              
+              <div className="bg-legend-blue rounded-xl p-6 text-white text-center">
+                <h4 className="font-semibold mb-2">Total Projected Grant Pool: $15,000+</h4>
+                <p className="text-gray-200 text-sm">
+                  Based on full sponsorship participation, supporting 5-10 local businesses with meaningful grants
+                </p>
               </div>
             </CardContent>
           </Card>
