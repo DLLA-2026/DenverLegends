@@ -442,15 +442,15 @@ export default function Sponsors() {
                 <ul className="space-y-3 text-sm">
                   <li className="flex justify-between">
                     <span>Logo placements on all materials</span>
-                    <span className="font-semibold text-legend-emerald">$2,000</span>
+                    <span className="font-semibold text-legend-emerald">$4,000</span>
                   </li>
                   <li className="flex justify-between">
                     <span>Email newsletter features</span>
-                    <span className="font-semibold text-legend-emerald">$2,000</span>
+                    <span className="font-semibold text-legend-emerald">$3,500</span>
                   </li>
                   <li className="flex justify-between">
                     <span>Dedicated social media promotion</span>
-                    <span className="font-semibold text-legend-emerald">$1,000</span>
+                    <span className="font-semibold text-legend-emerald">$2,500</span>
                   </li>
                 </ul>
               </CardContent>
@@ -467,15 +467,15 @@ export default function Sponsors() {
                 <ul className="space-y-3 text-sm">
                   <li className="flex justify-between">
                     <span>Speaking opportunities at gala</span>
-                    <span className="font-semibold text-legend-emerald">$1,000</span>
+                    <span className="font-semibold text-legend-emerald">$2,500</span>
                   </li>
                   <li className="flex justify-between">
                     <span>Exhibition booth space</span>
-                    <span className="font-semibold text-legend-emerald">$2,000</span>
+                    <span className="font-semibold text-legend-emerald">$4,000</span>
                   </li>
                   <li className="flex justify-between">
                     <span>VIP experiences and networking</span>
-                    <span className="font-semibold text-legend-emerald">$2,000</span>
+                    <span className="font-semibold text-legend-emerald">$3,500</span>
                   </li>
                 </ul>
               </CardContent>
@@ -492,15 +492,15 @@ export default function Sponsors() {
                 <ul className="space-y-3 text-sm">
                   <li className="flex justify-between">
                     <span>Professional photography</span>
-                    <span className="font-semibold text-legend-emerald">$500</span>
+                    <span className="font-semibold text-legend-emerald">$1,000</span>
                   </li>
                   <li className="flex justify-between">
                     <span>Custom content creation</span>
-                    <span className="font-semibold text-legend-emerald">$1,500</span>
+                    <span className="font-semibold text-legend-emerald">$3,000</span>
                   </li>
                   <li className="flex justify-between">
                     <span>Post-event media assets</span>
-                    <span className="font-semibold text-legend-emerald">$500</span>
+                    <span className="font-semibold text-legend-emerald">$1,000</span>
                   </li>
                 </ul>
               </CardContent>
