@@ -330,7 +330,7 @@ export default function Home() {
           </div>
           
           <p className="text-lg mb-6 text-gray-200">
-            Independent retailers return more than three times as much money per dollar of sales as chain competitors.
+            Independent retailers return more than three times as much money per dollar of sales as chains.
           </p>
           
           <Link href="/why-go-local">
