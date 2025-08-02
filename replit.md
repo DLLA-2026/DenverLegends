@@ -15,9 +15,9 @@ Preferred communication style: Simple, everyday language.
 - All content, headers, and buttons changed to Partner terminology
 - API endpoints duplicated: /api/partners mirrors /api/sponsors functionality
 - Maintains backward compatibility with existing sponsor routes
-- Partnership tiers now: Founding Partner, Platinum Partner, Business Support Partner, Category Partner, etc.
+- Partnership tiers now: Founding Partner, Platinum Partner, Business Success Partner, Category Partner, etc.
 - Speaking opportunities at gala pricing updated to $4,500 (previously $2,500)
-- Gold Partner renamed to "Business Support Partner" for clearer value proposition
+- Gold Partner renamed to "Business Success Partner" for clearer value proposition
 
 ## System Architecture
 
