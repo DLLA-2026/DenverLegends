@@ -19,6 +19,12 @@ Preferred communication style: Simple, everyday language.
 - Speaking opportunities at gala pricing updated to $4,500 (previously $2,500)
 - Gold Partner renamed to "Business Success Partner" for clearer value proposition
 
+**2025 Campaign Timeline Updated**:
+- Nominations Open: September 1 - September 18
+- Finalists Selection: September 19 - September 24
+- Voting Period: September 25 - October 9
+- Winners Announced: Thursday, October 16th at Awards Gala
+
 ## System Architecture
 
 The application follows a monorepo structure with a clear separation between client, server, and shared components:
