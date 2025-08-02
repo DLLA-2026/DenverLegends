@@ -337,21 +337,14 @@ export default function Home() {
           </p>
           
           <div className="flex items-center justify-center mb-6">
-            <div className="flex space-x-4">
-              <div className="text-center">
-                <div className="text-4xl font-bold text-legend-gold mb-2">48¢</div>
-                <div className="text-sm text-gray-300">stays local</div>
-              </div>
-              <div className="text-legend-gold text-4xl font-light mx-4">vs</div>
-              <div className="text-center">
-                <div className="text-4xl font-bold text-gray-400 mb-2">14¢</div>
-                <div className="text-sm text-gray-400">big chains</div>
-              </div>
+            <div className="text-center">
+              <div className="text-6xl font-bold text-legend-gold mb-2">3X</div>
+              <div className="text-lg text-gray-300">more economic impact than big chains</div>
             </div>
           </div>
           
           <p className="text-lg mb-6 text-gray-200">
-            Independent retailers return more than three times as much money per dollar of sales as chains.
+            When you shop local, your dollar has 3X more impact on Denver's economy.
           </p>
           
           <Link href="/why-go-local">

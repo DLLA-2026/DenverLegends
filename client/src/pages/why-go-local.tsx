@@ -55,8 +55,8 @@ export default function WhyGoLocal() {
                       <Building className="w-6 h-6 mr-3 text-legend-gold" />
                       <h3 className="font-bold text-lg">Local Independent Business</h3>
                     </div>
-                    <div className="text-3xl font-bold text-legend-gold mb-2">3X</div>
-                    <p className="text-sm">more money stays in Denver vs big chains</p>
+                    <div className="text-3xl font-bold text-legend-gold mb-2">48¢</div>
+                    <p className="text-sm">of every dollar stays in Denver</p>
                   </div>
                   
                   <div className="bg-gray-500 text-white p-6 rounded-xl">
@@ -64,8 +64,8 @@ export default function WhyGoLocal() {
                       <Building className="w-6 h-6 mr-3 text-gray-300" />
                       <h3 className="font-bold text-lg">Big-Box Chain Store</h3>
                     </div>
-                    <div className="text-3xl font-bold text-gray-300 mb-2">1X</div>
-                    <p className="text-sm">baseline economic impact</p>
+                    <div className="text-3xl font-bold text-gray-300 mb-2">14¢</div>
+                    <p className="text-sm">of every dollar stays in Denver</p>
                   </div>
                 </div>
 
@@ -96,8 +96,8 @@ export default function WhyGoLocal() {
 
           <p className="text-gray-600 leading-relaxed">
             Every time you buy a latte, hire a plumber, or take a yoga class from an independent Denver business, 
-            your dollar has 3X more economic impact in our community compared to big-box chains, looping through wages, 
-            local suppliers, and taxes that pay for better parks and roads.
+            up to 48¢ of your dollar stays right here, looping through wages, local suppliers, and taxes that pay 
+            for better parks and roads. Big-box chains keep less than 14¢ in town.
             <sup><a href="#citation-1" className="text-legend-blue hover:underline ml-1">1</a></sup>
           </p>
         </section>
