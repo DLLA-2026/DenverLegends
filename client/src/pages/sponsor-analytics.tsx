@@ -46,7 +46,7 @@ const TIER_COLORS = {
 
 const COLORS = ['#0088FE', '#00C49F', '#FFBB28', '#FF8042', '#8884D8'];
 
-export default function SponsorAnalytics() {
+export default function PartnerAnalytics() {
   const [selectedPeriod, setSelectedPeriod] = useState('30');
   const [selectedSponsor, setSelectedSponsor] = useState<string>('');
 
@@ -95,8 +95,8 @@ export default function SponsorAnalytics() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
         <div className="mb-8">
-          <h1 className="text-3xl font-bold text-legend-blue mb-2">Sponsor Analytics Dashboard</h1>
-          <p className="text-gray-600">Track sponsor engagement and performance metrics</p>
+          <h1 className="text-3xl font-bold text-legend-blue mb-2">Partner Analytics Dashboard</h1>
+          <p className="text-gray-600">Track partner engagement and performance metrics</p>
           
           <div className="flex gap-4 mt-4">
             <Select value={selectedPeriod} onValueChange={setSelectedPeriod}>
@@ -112,7 +112,7 @@ export default function SponsorAnalytics() {
             
             <Select value={selectedSponsor} onValueChange={setSelectedSponsor}>
               <SelectTrigger className="w-60">
-                <SelectValue placeholder="Select sponsor for details" />
+                <SelectValue placeholder="Select partner for details" />
               </SelectTrigger>
               <SelectContent>
                 {allSponsorsAnalytics?.map(sponsor => (

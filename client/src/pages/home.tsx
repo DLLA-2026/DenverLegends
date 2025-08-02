@@ -44,7 +44,7 @@ export default function Home() {
   });
 
   const foundingPartners = sponsors?.filter(s => s.tier === 'founding_partner') || [];
-  const presentingSponsors = sponsors?.filter(s => s.tier === 'presenting_sponsor') || [];
+  const presentingPartners = sponsors?.filter(s => s.tier === 'presenting_sponsor') || [];
 
   return (
     <div className="bg-gray-50">
@@ -462,12 +462,12 @@ export default function Home() {
             </div>
           )}
 
-          {/* Presenting Sponsors */}
-          {presentingSponsors.length > 0 && (
+          {/* Presenting Partners */}
+          {presentingPartners.length > 0 && (
             <div className="mb-16">
-              <h3 className="text-center text-legend-gold font-semibold text-lg mb-8">PRESENTING SPONSORS</h3>
+              <h3 className="text-center text-legend-gold font-semibold text-lg mb-8">PRESENTING PARTNERS</h3>
               <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
-                {presentingSponsors.map((sponsor) => (
+                {presentingPartners.map((sponsor) => (
                   <div key={sponsor.id} className="bg-white rounded-xl p-4 flex items-center justify-center h-20">
                     {sponsor.logoUrl ? (
                       <img src={sponsor.logoUrl} alt={sponsor.name} className="max-h-8 max-w-full object-contain" />
@@ -488,7 +488,7 @@ export default function Home() {
                 <p className="text-gray-200 mb-6">
                   Align your brand with a community-powered movement supporting local business
                 </p>
-                <Link href="/sponsors">
+                <Link href="/partners">
                   <Button size="lg" className="bg-legend-gold text-legend-blue hover:bg-yellow-400">
                     <HandHeart className="w-5 h-5 mr-2" />
                     Partner With Us

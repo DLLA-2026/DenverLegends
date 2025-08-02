@@ -32,7 +32,9 @@ function Router() {
           <Route path="/claim" component={Claim} />
           <Route path="/winners" component={Winners} />
           <Route path="/sponsors" component={Sponsors} />
+          <Route path="/partners" component={Sponsors} />
           <Route path="/sponsor-analytics" component={SponsorAnalytics} />
+          <Route path="/partner-analytics" component={SponsorAnalytics} />
           <Route path="/about" component={About} />
           <Route path="/showcase" component={Showcase} />
           <Route path="/why-go-local" component={WhyGoLocal} />

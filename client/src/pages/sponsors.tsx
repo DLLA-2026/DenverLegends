@@ -47,7 +47,7 @@ export default function Sponsors() {
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Button size="lg" className="bg-legend-gold text-legend-blue hover:bg-yellow-400">
-              Download Sponsor Deck
+              Download Partner Deck
             </Button>
             <Button size="lg" variant="outline" className="border-legend-blue text-legend-blue hover:bg-legend-blue hover:text-white">
               Contact Us
@@ -60,7 +60,7 @@ export default function Sponsors() {
           <Card className="border-legend-emerald">
             <CardHeader>
               <CardTitle className="text-legend-blue text-center">
-                Why Sponsor the Denver Local Legends Awards?
+                Why Partner with the Denver Local Legends Awards?
               </CardTitle>
             </CardHeader>
             <CardContent>
@@ -129,7 +129,7 @@ export default function Sponsors() {
                     <div className="flex justify-between items-center p-3 bg-warm-coral/10 rounded-lg">
                       <span className="flex items-center">
                         <Gift className="w-4 h-4 mr-2" />
-                        Sponsor Benefits
+                        Partner Benefits
                       </span>
                       <span className="font-bold">10%</span>
                     </div>
@@ -151,7 +151,7 @@ export default function Sponsors() {
               <div className="mt-8 p-6 bg-legend-blue rounded-xl text-white text-center">
                 <h3 className="font-semibold mb-2">Small-Biz Grant Pool Impact</h3>
                 <p className="text-gray-200 mb-4">
-                  10% of every sponsorship contributes directly to supporting Denver's local businesses through grants
+                  10% of every partnership contributes directly to supporting Denver's local businesses through grants
                 </p>
                 <div className="grid grid-cols-1 md:grid-cols-3 gap-4 text-sm">
                   <div className="bg-white/10 rounded-lg p-3">
@@ -175,7 +175,7 @@ export default function Sponsors() {
         {/* Sponsorship Tiers */}
         <section className="mb-16">
           <h2 className="font-serif text-3xl font-bold text-legend-blue text-center mb-12">
-            Sponsorship Opportunities
+            Partnership Opportunities
           </h2>
 
           <div className="space-y-8">
@@ -261,7 +261,7 @@ export default function Sponsors() {
                 <CardTitle className="flex items-center justify-between">
                   <span className="flex items-center">
                     <Crown className="w-6 h-6 mr-2" />
-                    Platinum Sponsor
+                    Platinum Partner
                   </span>
                   <span className="text-2xl font-bold">$25,000</span>
                 </CardTitle>
@@ -325,7 +325,7 @@ export default function Sponsors() {
                 </div>
                 <div className="mt-6 flex justify-center">
                   <Button className="bg-gray-600 text-white hover:bg-gray-700">
-                    Become a Platinum Sponsor
+                    Become a Platinum Partner
                   </Button>
                 </div>
               </CardContent>
@@ -337,7 +337,7 @@ export default function Sponsors() {
                 <CardTitle className="flex items-center justify-between">
                   <span className="flex items-center">
                     <Star className="w-6 h-6 mr-2" />
-                    Gold Sponsor
+                    Gold Partner
                   </span>
                   <span className="text-2xl font-bold">$15,000</span>
                 </CardTitle>
@@ -383,7 +383,7 @@ export default function Sponsors() {
                 </div>
                 <div className="mt-6 flex justify-center">
                   <Button className="bg-legend-gold text-white hover:bg-yellow-500">
-                    Become a Gold Sponsor
+                    Become a Gold Partner
                   </Button>
                 </div>
               </CardContent>
@@ -395,7 +395,7 @@ export default function Sponsors() {
                 <CardTitle className="flex items-center justify-between">
                   <span className="flex items-center">
                     <Trophy className="w-6 h-6 mr-2" />
-                    Category Sponsor
+                    Category Partner
                   </span>
                   <span className="text-2xl font-bold">$10,000</span>
                 </CardTitle>
@@ -437,7 +437,7 @@ export default function Sponsors() {
                 </div>
                 <div className="mt-6 flex justify-center">
                   <Button className="bg-legend-emerald text-white hover:bg-green-600">
-                    Sponsor a Category
+                    Partner with a Category
                   </Button>
                 </div>
               </CardContent>
@@ -571,8 +571,8 @@ export default function Sponsors() {
                   Supporting Local Business Growth Through Sponsorship
                 </h3>
                 <p className="text-gray-600 max-w-3xl mx-auto">
-                  10% of every sponsorship dollar flows directly into grants for Denver's local businesses. 
-                  This creates measurable community impact that sponsors can showcase to stakeholders and customers.
+                  10% of every partnership dollar flows directly into grants for Denver's local businesses. 
+                  This creates measurable community impact that partners can showcase to stakeholders and customers.
                 </p>
               </div>
               
@@ -593,7 +593,7 @@ export default function Sponsors() {
                   </div>
                   <h4 className="font-semibold text-legend-blue mb-2">Gala Recognition</h4>
                   <p className="text-sm text-gray-600">
-                    Grant recipients announced at the Awards Showcase with sponsors presenting oversized checks
+                    Grant recipients announced at the Awards Showcase with partners presenting oversized checks
                   </p>
                 </div>
                 
@@ -603,7 +603,7 @@ export default function Sponsors() {
                   </div>
                   <h4 className="font-semibold text-legend-blue mb-2">CSR Storytelling</h4>
                   <p className="text-sm text-gray-600">
-                    Full transparency and reporting on grant impact for sponsor CSR communications
+                    Full transparency and reporting on grant impact for partner CSR communications
                   </p>
                 </div>
               </div>
@@ -611,17 +611,17 @@ export default function Sponsors() {
               <div className="bg-legend-blue rounded-xl p-6 text-white text-center">
                 <h4 className="font-semibold mb-2">Total Projected Grant Pool: $15,000+</h4>
                 <p className="text-gray-200 text-sm">
-                  Based on full sponsorship participation, supporting 5-10 local businesses with meaningful grants
+                  Based on full partnership participation, supporting 5-10 local businesses with meaningful grants
                 </p>
               </div>
             </CardContent>
           </Card>
         </section>
 
-        {/* Sponsor Benefits Details */}
+        {/* Partner Benefits Details */}
         <section className="mb-16">
           <h2 className="font-serif text-3xl font-bold text-legend-blue text-center mb-8">
-            Sponsor Benefits Breakdown
+            Partner Benefits Breakdown
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             <Card>

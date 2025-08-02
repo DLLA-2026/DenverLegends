@@ -11,7 +11,7 @@ export default function Navigation() {
   const navItems = [
     { href: '/', label: 'Home' },
     { href: '/nominate', label: 'Nominate' },
-    { href: '/sponsors', label: 'Sponsors' },
+    { href: '/partners', label: 'Partners' },
     { href: '/about', label: 'About' },
     { href: '/showcase', label: 'Event' }
   ];

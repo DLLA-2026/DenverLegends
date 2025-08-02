@@ -8,6 +8,15 @@ This is a full-stack web application for the Denver Local Legends Awards™ - "T
 
 Preferred communication style: Simple, everyday language.
 
+## Recent Changes
+
+**Major Branding Change (January 2025)**: Complete rebrand from "Sponsors" to "Partners" across entire platform:
+- Navigation updated from /sponsors to /partners (both routes active)
+- All content, headers, and buttons changed to Partner terminology
+- API endpoints duplicated: /api/partners mirrors /api/sponsors functionality
+- Maintains backward compatibility with existing sponsor routes
+- Partnership tiers now: Founding Partner, Platinum Partner, Gold Partner, Category Partner, etc.
+
 ## System Architecture
 
 The application follows a monorepo structure with a clear separation between client, server, and shared components:
