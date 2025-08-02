@@ -339,12 +339,11 @@ export default function Home() {
           <div className="flex items-center justify-center mb-6">
             <div className="text-center">
               <div className="text-6xl font-bold text-legend-gold mb-2">3X</div>
-              <div className="text-lg text-gray-300">more economic impact than big chains</div>
             </div>
           </div>
           
           <p className="text-lg mb-6 text-gray-200">
-            When you shop local, your dollar has 3X more impact on Denver's economy.
+            When you shop local, your dollar has 3X more impact on Denver's economy than shopping at big chains.
           </p>
           
           <Link href="/why-go-local">
