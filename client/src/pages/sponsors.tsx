@@ -660,7 +660,7 @@ export default function Sponsors() {
                 <ul className="space-y-3 text-sm">
                   <li className="flex justify-between">
                     <span>Speaking opportunities at gala</span>
-                    <span className="font-semibold text-legend-emerald">$2,500</span>
+                    <span className="font-semibold text-legend-emerald">$4,500</span>
                   </li>
                   <li className="flex justify-between">
                     <span>Exhibition booth space</span>
