@@ -180,8 +180,8 @@ export default function Sponsors() {
 
           <div className="space-y-8">
             {/* Founding Partner */}
-            <Card className="border-legend-gold shadow-xl">
-              <CardHeader className="bg-gradient-legend text-white">
+            <Card className="border-legend-blue shadow-xl">
+              <CardHeader className="bg-legend-blue text-white">
                 <CardTitle className="flex items-center justify-between">
                   <span className="flex items-center">
                     <Crown className="w-6 h-6 mr-2" />
@@ -331,13 +331,13 @@ export default function Sponsors() {
               </CardContent>
             </Card>
 
-            {/* Presenting Sponsor */}
-            <Card className="border-legend-blue">
-              <CardHeader className="bg-legend-blue text-white">
+            {/* Gold Sponsor */}
+            <Card className="border-legend-gold">
+              <CardHeader className="bg-legend-gold text-legend-blue">
                 <CardTitle className="flex items-center justify-between">
                   <span className="flex items-center">
                     <Star className="w-6 h-6 mr-2" />
-                    Presenting Sponsor
+                    Gold Sponsor
                   </span>
                   <span className="text-2xl font-bold">$15,000</span>
                 </CardTitle>
@@ -382,8 +382,8 @@ export default function Sponsors() {
                   </div>
                 </div>
                 <div className="mt-6 flex justify-center">
-                  <Button className="bg-legend-blue text-white hover:bg-blue-700">
-                    Become a Presenting Sponsor
+                  <Button className="bg-legend-gold text-legend-blue hover:bg-yellow-500">
+                    Become a Gold Sponsor
                   </Button>
                 </div>
               </CardContent>
