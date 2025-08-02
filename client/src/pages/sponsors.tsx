@@ -333,7 +333,7 @@ export default function Sponsors() {
 
             {/* Gold Sponsor */}
             <Card className="border-legend-gold">
-              <CardHeader className="bg-legend-gold text-legend-blue">
+              <CardHeader className="bg-legend-gold text-white">
                 <CardTitle className="flex items-center justify-between">
                   <span className="flex items-center">
                     <Star className="w-6 h-6 mr-2" />
@@ -382,7 +382,7 @@ export default function Sponsors() {
                   </div>
                 </div>
                 <div className="mt-6 flex justify-center">
-                  <Button className="bg-legend-gold text-legend-blue hover:bg-yellow-500">
+                  <Button className="bg-legend-gold text-white hover:bg-yellow-500">
                     Become a Gold Sponsor
                   </Button>
                 </div>
