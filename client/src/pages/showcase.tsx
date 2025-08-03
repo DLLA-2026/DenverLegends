@@ -443,31 +443,7 @@ export default function Showcase() {
               </CardContent>
             </Card>
 
-            <Card className="border-warm-coral">
-              <CardHeader>
-                <CardTitle className="text-warm-coral flex items-center">
-                  <Gavel className="w-5 h-5 mr-2" />
-                  Silent Auction
-                </CardTitle>
-              </CardHeader>
-              <CardContent>
-                <p className="text-gray-700 mb-4">
-                  Support local nonprofits through our silent auction featuring donated items from 
-                  local businesses including gift baskets, services, and unique experiences.
-                </p>
-                
-                <div className="grid grid-cols-2 gap-4 text-center">
-                  <div className="p-3 bg-warm-coral/10 rounded-lg">
-                    <div className="text-xl font-bold text-warm-coral">$5,000</div>
-                    <div className="text-sm text-gray-600">Expected Revenue</div>
-                  </div>
-                  <div className="p-3 bg-legend-emerald/10 rounded-lg">
-                    <div className="text-xl font-bold text-legend-emerald">Online</div>
-                    <div className="text-sm text-gray-600">Bidding Platform</div>
-                  </div>
-                </div>
-              </CardContent>
-            </Card>
+
           </div>
         </div>
 
