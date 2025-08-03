@@ -108,15 +108,14 @@ export default function Showcase() {
     { time: '6:30 PM', activity: 'Cocktail Reception & Appetizers', icon: Utensils },
     { time: '7:30 PM', activity: 'Welcome Remarks', icon: Users },
     { time: '8:00 PM', activity: 'Award Presentations', icon: Trophy },
-    { time: '9:00 PM', activity: 'Live Entertainment', icon: Music },
-    { time: '10:00 PM', activity: 'After Party & Networking', icon: Star }
+    { time: '9:00 PM', activity: 'Live Entertainment & After Party', icon: Music },
+    { time: '10:00 PM', activity: 'Event End', icon: Star }
   ];
 
   const eventIncludes = [
     { item: 'Premium catering & beverages', icon: Utensils },
     { item: 'Live music & entertainment', icon: Music },
     { item: 'Award presentations & networking', icon: Trophy },
-    { item: 'Silent auction supporting local nonprofits', icon: Gift },
     { item: 'Professional photography', icon: Camera },
     { item: 'Commemorative event program', icon: Award }
   ];
