@@ -182,9 +182,23 @@ export default function Nominate() {
           <h1 className="font-serif text-4xl md:text-5xl font-bold text-legend-blue mb-4">
             Who's Your Favorite Local Spot in Denver?
           </h1>
-          <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-            Nominate a business you love for the 2025 Denver Local Legends Awards™
+          <p className="text-xl text-gray-600 max-w-3xl mx-auto mb-8">
+            Nominate a business you love for the 2025 Denver Local Legends Awards™ and help them get the recognition they deserve. Winners will be featured in the official Local Legends Report™ and celebrated citywide.
           </p>
+        </div>
+
+        {/* What We're Looking For Section */}
+        <div className="max-w-3xl mx-auto mb-12">
+          <Card className="border-legend-gold/20 bg-gradient-to-br from-legend-gold/5 to-transparent">
+            <CardContent className="p-8">
+              <h2 className="font-serif text-2xl font-bold text-legend-blue mb-4 text-center">
+                What We're Looking For:
+              </h2>
+              <p className="text-lg text-gray-700 leading-relaxed text-center">
+                We're spotlighting independently owned businesses that make Denver shine—from neighborhood cafés to trusted contractors, family-run retailers, wellness studios, barbers, bakeries, and beyond. If they make you feel like a regular, they belong here.
+              </p>
+            </CardContent>
+          </Card>
         </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
