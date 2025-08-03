@@ -109,7 +109,6 @@ export default function Showcase() {
     { time: '7:30 PM', activity: 'Welcome Remarks', icon: Users },
     { time: '8:00 PM', activity: 'Award Presentations', icon: Trophy },
     { time: '9:00 PM', activity: 'Live Entertainment', icon: Music },
-    { time: '9:30 PM', activity: 'Silent Auction Closes', icon: Gavel },
     { time: '10:00 PM', activity: 'After Party & Networking', icon: Star }
   ];
 
