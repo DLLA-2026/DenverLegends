@@ -62,22 +62,9 @@ export default function Home() {
           <div className="mb-8">
             <Crown className="text-legend-gold w-16 h-16 mx-auto mb-6" />
             
-            {/* Presented By Section */}
             <div className="mb-8">
               <div className="text-lg md:text-xl font-semibold text-gray-300 mb-4 tracking-wider">
                 DENVER LOCAL LEGENDS
-              </div>
-              <div className="flex items-center justify-center space-x-6 mb-4">
-                <span className="text-sm md:text-base font-medium text-gray-300 tracking-wide">
-                  PRESENTED BY
-                </span>
-                <div>
-                  <img 
-                    src={firstBankLogo} 
-                    alt="FirstBank" 
-                    className="h-24 md:h-32 w-auto opacity-90"
-                  />
-                </div>
               </div>
             </div>
             
