@@ -404,7 +404,7 @@ export default function Showcase() {
               <img 
                 src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600" 
                 alt="Elegant awards ceremony venue with formal dining setup" 
-                className="rounded-2xl shadow-2xl w-full h-64 object-cover" 
+                className="rounded-2xl shadow-2xl w-full h-80 md:h-96 object-cover" 
               />
               <div className="absolute -bottom-6 -left-6 bg-legend-gold rounded-xl p-6 text-legend-blue">
                 <div className="text-center">
