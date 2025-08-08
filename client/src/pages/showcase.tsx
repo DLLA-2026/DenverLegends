@@ -399,7 +399,7 @@ export default function Showcase() {
           </div>
 
           {/* Event Program & Venue */}
-          <div className="space-y-8">
+          <div className="space-y-12">
             <div className="relative">
               <img 
                 src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&h=600" 
