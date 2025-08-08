@@ -32,7 +32,7 @@ export default function Winners() {
       category: 'restaurant',
       neighborhood: 'Capitol Hill',
       description: 'Creative breakfast and lunch spot known for signature pancakes and pineapple upside down pancakes.',
-      contactInfo: '(303) 297-0700',
+      contactInfo: '(303) 997-3901',
       voteCount: 1247,
       rank: 1
     },
@@ -42,7 +42,7 @@ export default function Winners() {
       category: 'restaurant',
       neighborhood: 'Glendale',
       description: 'Southern comfort food featuring house-made biscuits and creative breakfast combinations.',
-      contactInfo: '(303) 377-7900',
+      contactInfo: '(303) 997-3901',
       voteCount: 1098,
       rank: 2
     },

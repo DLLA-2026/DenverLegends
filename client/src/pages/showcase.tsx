@@ -202,7 +202,7 @@ export default function Showcase() {
                         <FormItem>
                           <FormLabel>Phone (Optional)</FormLabel>
                           <FormControl>
-                            <Input placeholder="(303) 555-0123" {...field} />
+                            <Input placeholder="(303) 997-3901" {...field} />
                           </FormControl>
                           <FormMessage />
                         </FormItem>
@@ -543,7 +543,7 @@ export default function Showcase() {
               </div>
               <div className="flex items-center justify-center space-x-3">
                 <Phone className="w-5 h-5 text-legend-gold" />
-                <span>(303) 555-GALA</span>
+                <span>(303) 997-3901</span>
               </div>
             </div>
 
