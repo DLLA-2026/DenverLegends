@@ -49,7 +49,7 @@ export default function Home() {
   return (
     <div className="bg-gray-50">
       {/* Hero Section */}
-      <section className="relative bg-legend-blue min-h-screen flex items-center">
+      <section className="relative bg-blue-900 min-h-screen flex items-center">
         <div className="absolute inset-0 bg-gradient-hero">
           <img 
             src={denverHeroImage} 
