@@ -424,8 +424,8 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Recently Nominated Feed */}
-      <section className="py-20 bg-gray-50">
+      {/* Recently Nominated Feed - HIDDEN */}
+      {/* <section className="py-20 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
             <h2 className="font-serif text-4xl font-bold text-legend-blue mb-4">
@@ -444,10 +444,10 @@ export default function Home() {
             </Link>
           </div>
         </div>
-      </section>
+      </section> */}
 
-      {/* Sponsors Section */}
-      <section className="py-20 bg-legend-blue text-white">
+      {/* Sponsors Section - Our Champions - HIDDEN */}
+      {/* <section className="py-20 bg-legend-blue text-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="font-serif text-4xl md:text-5xl font-bold mb-6">
@@ -458,7 +458,6 @@ export default function Home() {
             </p>
           </div>
 
-          {/* Founding Partners */}
           {foundingPartners.length > 0 && (
             <div className="mb-16">
               <h3 className="text-center text-legend-gold font-semibold text-lg mb-8">FOUNDING PARTNERS</h3>
@@ -476,7 +475,6 @@ export default function Home() {
             </div>
           )}
 
-          {/* Presenting Partners */}
           {presentingPartners.length > 0 && (
             <div className="mb-16">
               <h3 className="text-center text-legend-gold font-semibold text-lg mb-8">PRESENTING PARTNERS</h3>
@@ -494,7 +492,6 @@ export default function Home() {
             </div>
           )}
 
-          {/* CTA */}
           <div className="text-center">
             <Card className="bg-white/10 backdrop-blur-sm border-0 max-w-2xl mx-auto">
               <CardContent className="p-8 text-center">
@@ -512,7 +509,7 @@ export default function Home() {
             </Card>
           </div>
         </div>
-      </section>
+      </section> */}
 
       {/* Awards Showcase Event Section */}
       <section className="py-20 bg-white">
