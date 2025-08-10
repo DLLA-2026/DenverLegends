@@ -320,7 +320,7 @@ export default function Home() {
               Why It Matters
             </h2>
             <p className="text-xl text-gray-200 max-w-4xl mx-auto">
-              In a world dominated by corporate chains and digital algorithms, Local Legends 
+              In a world dominated by corporate chains, Local Legends 
               gives authentic local businesses the recognition they deserve.
             </p>
           </div>
@@ -361,11 +361,22 @@ export default function Home() {
           {/* Community Building Section */}
           <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-12 text-center border border-white/20">
             <h3 className="text-3xl font-bold text-white mb-6">Every Vote Builds Community</h3>
-            <p className="text-xl text-gray-200 max-w-4xl mx-auto">
+            <p className="text-xl text-gray-200 max-w-4xl mx-auto mb-8">
               When you nominate and vote for Local Legends, you're not just supporting a 
               business—you're strengthening the fabric of Denver's neighborhoods and 
               celebrating what makes our city unique.
             </p>
+            
+            <Link href="/why-go-local">
+              <Button 
+                size="lg" 
+                variant="outline" 
+                className="border-2 border-legend-gold text-legend-gold hover:bg-legend-gold hover:text-legend-blue px-8 py-4 text-lg font-bold"
+              >
+                Learn More
+                <ArrowRight className="w-5 h-5 ml-2" />
+              </Button>
+            </Link>
           </div>
         </div>
       </section>
