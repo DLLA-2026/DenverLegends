@@ -5,7 +5,7 @@ import { Card, CardContent } from '@/components/ui/card';
 import CountdownTimer from '@/components/countdown-timer';
 import NominationFeed from '@/components/nomination-feed';
 import CategoryCard from '@/components/category-card';
-import { Crown, Heart, ChartBar, Trophy, Gem, Rocket, HandHeart, Ticket, MapPin, Clock, Users, Gift, ArrowRight } from 'lucide-react';
+import { Crown, Heart, ChartBar, Trophy, Gem, Rocket, HandHeart, Ticket, MapPin, Clock, Users, Gift, ArrowRight, Star, MessageSquare } from 'lucide-react';
 import { BUSINESS_CATEGORIES, SPECIAL_AWARDS, SPONSOR_TIERS } from '@/lib/constants';
 import denverHeroImage from '@/assets/denver-local-business-hero.svg';
 import firstBankLogo from '@assets/image_1754078555720.png';
@@ -312,37 +312,61 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Why Go Local Micro-Section */}
-      <section className="py-16 bg-legend-blue text-white">
-        <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h2 className="font-serif text-3xl md:text-4xl font-bold text-legend-gold mb-4">
-            Why Support Local
-          </h2>
-          
-          <p className="text-xl mb-8 text-gray-200">
-            Shopping local keeps Denver's heart beating.
-          </p>
-          
-          <div className="flex items-center justify-center mb-6">
-            <div className="text-center">
-              <div className="text-6xl font-bold text-legend-gold mb-2">3X</div>
+      {/* Why It Matters Section */}
+      <section className="py-20 bg-legend-blue text-white">
+        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-16">
+            <h2 className="font-serif text-4xl md:text-5xl font-bold text-white mb-6">
+              Why It Matters
+            </h2>
+            <p className="text-xl text-gray-200 max-w-4xl mx-auto">
+              In a world dominated by corporate chains and digital algorithms, Local Legends 
+              gives authentic local businesses the recognition they deserve.
+            </p>
+          </div>
+
+          {/* Three Benefits Grid */}
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
+            <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-8 text-center border border-white/20">
+              <div className="w-16 h-16 bg-legend-gold rounded-full flex items-center justify-center mx-auto mb-6">
+                <Heart className="w-8 h-8 text-legend-blue" />
+              </div>
+              <h3 className="text-xl font-bold text-white mb-4">3X More Local Love</h3>
+              <p className="text-gray-200">
+                When you shop local, your dollar has 3X more impact on Denver's economy than shopping at big chains.
+              </p>
+            </div>
+
+            <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-8 text-center border border-white/20">
+              <div className="w-16 h-16 bg-legend-gold rounded-full flex items-center justify-center mx-auto mb-6">
+                <MessageSquare className="w-8 h-8 text-legend-blue" />
+              </div>
+              <h3 className="text-xl font-bold text-white mb-4">Trusted Local Voices</h3>
+              <p className="text-gray-200">
+                Local Legends are nominated by neighbors who actually shop there, eat there, and build relationships there.
+              </p>
+            </div>
+
+            <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-8 text-center border border-white/20">
+              <div className="w-16 h-16 bg-legend-gold rounded-full flex items-center justify-center mx-auto mb-6">
+                <Star className="w-8 h-8 text-legend-blue" />
+              </div>
+              <h3 className="text-xl font-bold text-white mb-4">Recognition That Matters</h3>
+              <p className="text-gray-200">
+                Winners receive official recognition, press coverage, and marketing assets to help them grow and thrive.
+              </p>
             </div>
           </div>
-          
-          <p className="text-lg mb-6 text-gray-200">
-            When you shop local, your dollar has 3X more impact on Denver's economy than shopping at big chains.
-          </p>
-          
-          <Link href="/why-go-local">
-            <Button 
-              size="lg" 
-              variant="outline" 
-              className="border-2 border-legend-gold text-legend-gold hover:bg-legend-gold hover:text-legend-blue px-8 py-4 text-lg font-bold"
-            >
-              Learn More
-              <ArrowRight className="w-5 h-5 ml-2" />
-            </Button>
-          </Link>
+
+          {/* Community Building Section */}
+          <div className="bg-white/10 backdrop-blur-sm rounded-2xl p-12 text-center border border-white/20">
+            <h3 className="text-3xl font-bold text-white mb-6">Every Vote Builds Community</h3>
+            <p className="text-xl text-gray-200 max-w-4xl mx-auto">
+              When you nominate and vote for Local Legends, you're not just supporting a 
+              business—you're strengthening the fabric of Denver's neighborhoods and 
+              celebrating what makes our city unique.
+            </p>
+          </div>
         </div>
       </section>
 
