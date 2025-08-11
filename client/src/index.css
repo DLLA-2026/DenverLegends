@@ -140,7 +140,11 @@
   }
 
   .bg-header-blue {
-    background-color: #0F2654 !important;
+    background: #0F2654 !important;
+  }
+  
+  .hero-section {
+    background: #0F2654 !important;
   }
 
   /* Category background utilities */
