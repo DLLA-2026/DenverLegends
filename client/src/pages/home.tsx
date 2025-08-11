@@ -49,28 +49,19 @@ export default function Home() {
   return (
     <div className="bg-gray-50">
       {/* Hero Section */}
-      <section className="hero-section relative min-h-screen flex items-center">
-        <div className="absolute inset-0">
-          <img 
-            src={denverHeroImage} 
-            alt="Denver local business scene with Rocky Mountains, coffee shops, restaurants, boutiques, bookstores and breweries" 
-            className="w-full h-full object-cover opacity-40" 
-          />
-        </div>
-        
+      <section className="relative min-h-screen flex items-center bg-[#0F2654]">
         <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-white">
           <div className="mb-8">
             <Crown className="text-legend-gold w-16 h-16 mx-auto mb-6" />
             
-            <div className="mb-8">
-              <div className="text-lg md:text-xl font-semibold text-gray-300 mb-4 tracking-wider">
-                DENVER LOCAL LEGENDS
-              </div>
+            <div className="text-lg md:text-xl font-semibold text-gray-300 mb-4 tracking-wider">
+              DENVER LOCAL LEGENDS
             </div>
             
             <h1 className="font-serif text-4xl md:text-6xl lg:text-7xl font-bold mb-6">
               Who Are Denver's True <span className="text-legend-gold">Local Legends</span>?
             </h1>
+            
             <p className="text-xl md:text-2xl mb-8 text-gray-200 max-w-4xl mx-auto">
               Be the first to nominate your favorite local spots and help celebrate Denver's best businesses.
             </p>
