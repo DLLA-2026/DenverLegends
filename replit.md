@@ -10,10 +10,17 @@ Preferred communication style: Simple, everyday language.
 
 ## Recent Changes
 
+**January 11, 2025 - Home Page Header Background Issue (UNRESOLVED)**:
+- Multiple attempts to change header background to #0F2654 failed
+- Tried: CSS variables, inline styles, !important rules, gradient removal, custom CSS classes
+- Current header shows #274F88 instead of requested #0F2654
+- Issue may be related to complex CSS layering or Tailwind CSS conflicts
+- User moved to alternative platform due to unresolved styling issue
+
 **Major Branding Change (January 2025)**: Complete rebrand from "Sponsors" to "Partners" across entire platform:
 - Navigation updated from /sponsors to /partners (both routes active)
 - All content, headers, and buttons changed to Partner terminology
-- API endpoints duplicated: /api/partners mirrors /api/sponsors functionality
+- API endpoints duplicated: /api/partners mirrors /api/partners functionality
 - Maintains backward compatibility with existing sponsor routes
 - Partnership tiers now: Founding Partner, Platinum Partner, Business Success Partner, Category Partner, etc.
 - Speaking opportunities at gala pricing updated to $4,500 (previously $2,500)
