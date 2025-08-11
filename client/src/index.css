@@ -139,6 +139,10 @@
     background: #0F2654;
   }
 
+  .bg-header-blue {
+    background-color: #0F2654 !important;
+  }
+
   /* Category background utilities */
   .bg-category-restaurant { background-color: var(--category-restaurant); }
   .bg-category-bar { background-color: var(--category-bar); }

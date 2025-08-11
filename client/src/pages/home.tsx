@@ -49,7 +49,7 @@ export default function Home() {
   return (
     <div className="bg-gray-50">
       {/* Hero Section */}
-      <section className="relative min-h-screen flex items-center" style={{backgroundColor: '#0F2654'}}>
+      <section className="relative min-h-screen flex items-center bg-header-blue">
         <div className="absolute inset-0">
           <img 
             src={denverHeroImage} 
