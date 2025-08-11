@@ -49,8 +49,8 @@ export default function Home() {
   return (
     <div className="bg-gray-50">
       {/* Hero Section */}
-      <section className="relative bg-legend-blue min-h-screen flex items-center">
-        <div className="absolute inset-0 bg-gradient-hero">
+      <section className="relative min-h-screen flex items-center" style={{backgroundColor: '#0F2654'}}>
+        <div className="absolute inset-0">
           <img 
             src={denverHeroImage} 
             alt="Denver local business scene with Rocky Mountains, coffee shops, restaurants, boutiques, bookstores and breweries" 
