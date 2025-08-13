@@ -258,25 +258,8 @@ export default function Home() {
                 <h3 className="font-serif text-3xl font-bold text-legend-gold">Win Amazing Prizes!</h3>
               </div>
               <p className="text-white text-lg mb-8 max-w-2xl mx-auto">
-                Every nomination and vote enters you to win $100 Local Gift Card Packs. Plus, weekly drawings throughout the campaign!
+                Every nomination and vote enters you to win $100 Local Gift Card Packs. Plus, one lucky winner will get two VIP tickets to the Awards Showcase!
               </p>
-              
-              <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-2xl mx-auto">
-                <div className="bg-white/20 backdrop-blur-sm rounded-2xl p-6 text-center">
-                  <div className="text-3xl font-bold text-legend-gold mb-2">$2,000</div>
-                  <div className="text-white font-semibold">Total Prize Budget</div>
-                </div>
-                
-                <div className="bg-white/20 backdrop-blur-sm rounded-2xl p-6 text-center">
-                  <div className="text-3xl font-bold text-legend-gold mb-2">Weekly</div>
-                  <div className="text-white font-semibold">Prize Drawings</div>
-                </div>
-                
-                <div className="bg-white/20 backdrop-blur-sm rounded-2xl p-6 text-center">
-                  <div className="text-3xl font-bold text-legend-gold mb-2">$100</div>
-                  <div className="text-white font-semibold">Gift Card Packs</div>
-                </div>
-              </div>
             </div>
           </div>
         </div>
