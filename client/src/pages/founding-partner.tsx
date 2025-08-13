@@ -51,12 +51,11 @@ export default function FoundingPartner() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="font-serif text-4xl font-bold text-legend-blue mb-6">Why a Founding Partner?</h2>
-            <div className="max-w-4xl mx-auto">
+            <div className="max-w-5xl mx-auto">
               <Card className="bg-legend-blue text-white p-8">
                 <CardContent className="p-0">
                   <p className="text-xl leading-relaxed">
-                    Because we're building a tradition, not just an event. Our Founding Partner will be the only brand to ever hold this title.<br/>
-                    Your name will be permanently attached to the Denver Local Legends Awards in all future years, press, and materials, no competition for top billing.
+                    Because we're building a tradition, not just an event. Our Founding Partner will be the only brand to ever hold this title. Your name will be permanently attached to the Denver Local Legends Awards in all future years, press, and materials, no competition for top billing.
                   </p>
                 </CardContent>
               </Card>
