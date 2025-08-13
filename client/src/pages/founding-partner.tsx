@@ -184,7 +184,7 @@ export default function FoundingPartner() {
               <div className="bg-white/10 rounded-full p-6 w-20 h-20 mx-auto mb-4 flex items-center justify-center">
                 <Star className="w-8 h-8 text-legend-gold" />
               </div>
-              <div className="text-3xl font-bold text-legend-gold mb-2">$500K</div>
+              <div className="text-3xl font-bold text-legend-gold mb-2">$250K</div>
               <div className="text-gray-200">In Earned Media Value from PR, Social Shares, and Nominee Marketing</div>
             </div>
             <div className="text-center">
@@ -217,15 +217,15 @@ export default function FoundingPartner() {
       </section>
 
       {/* Your Legacy Section */}
-      <section className="py-20 bg-gray-50">
+      <section className="py-20 bg-legend-blue text-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
-            <h2 className="font-serif text-4xl font-bold text-legend-blue mb-6">Your Legacy</h2>
-            <div className="max-w-4xl mx-auto text-lg text-gray-700 space-y-6">
+            <h2 className="font-serif text-4xl font-bold mb-6">Your Legacy</h2>
+            <div className="max-w-4xl mx-auto text-lg text-gray-200 space-y-6">
               <p>
                 By stepping up in Year 1, your brand will forever be remembered as the company that launched Denver's most meaningful celebration of local business.
               </p>
-              <p className="text-xl font-semibold text-legend-blue">
+              <p className="text-xl font-semibold text-legend-gold">
                 You won't just be a sponsor — you'll be part of the story.
               </p>
             </div>
@@ -234,31 +234,31 @@ export default function FoundingPartner() {
       </section>
 
       {/* CTA Section */}
-      <section className="py-20 bg-legend-blue text-white">
+      <section className="py-20 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h2 className="font-serif text-4xl font-bold mb-6">Ready to make history?</h2>
+          <h2 className="font-serif text-4xl font-bold mb-6 text-legend-blue">Ready to make history?</h2>
           
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
-            <Card className="bg-white/10 border-0 text-white">
+            <Card className="bg-legend-blue/10 border-legend-blue/20">
               <CardContent className="p-6 text-center">
-                <Phone className="w-8 h-8 text-legend-gold mx-auto mb-4" />
-                <h3 className="font-semibold mb-2">Call</h3>
-                <p className="text-legend-gold font-bold">(303) 997-3901</p>
+                <Phone className="w-8 h-8 text-legend-blue mx-auto mb-4" />
+                <h3 className="font-semibold mb-2 text-legend-blue">Call</h3>
+                <p className="text-legend-blue font-bold">(303) 997-3901</p>
               </CardContent>
             </Card>
             
-            <Card className="bg-white/10 border-0 text-white">
+            <Card className="bg-legend-blue/10 border-legend-blue/20">
               <CardContent className="p-6 text-center">
-                <Mail className="w-8 h-8 text-legend-gold mx-auto mb-4" />
-                <h3 className="font-semibold mb-2">Email</h3>
-                <p className="text-legend-gold font-bold">toby@denverlocallegends.com</p>
+                <Mail className="w-8 h-8 text-legend-blue mx-auto mb-4" />
+                <h3 className="font-semibold mb-2 text-legend-blue">Email</h3>
+                <p className="text-legend-blue font-bold">toby@denverlocallegends.com</p>
               </CardContent>
             </Card>
             
-            <Card className="bg-white/10 border-0 text-white">
+            <Card className="bg-legend-blue/10 border-legend-blue/20">
               <CardContent className="p-6 text-center">
-                <Calendar className="w-8 h-8 text-legend-gold mx-auto mb-4" />
-                <h3 className="font-semibold mb-2">Schedule</h3>
+                <Calendar className="w-8 h-8 text-legend-blue mx-auto mb-4" />
+                <h3 className="font-semibold mb-2 text-legend-blue">Schedule</h3>
                 <Button className="bg-legend-gold text-legend-blue hover:bg-yellow-400 w-full">
                   Private Conversation
                 </Button>
@@ -266,11 +266,11 @@ export default function FoundingPartner() {
             </Card>
           </div>
 
-          <div className="bg-legend-gold/20 rounded-lg p-8 max-w-2xl mx-auto">
-            <p className="text-2xl font-bold text-legend-gold mb-2">
+          <div className="bg-legend-blue/10 rounded-lg p-8 max-w-2xl mx-auto border border-legend-blue/20">
+            <p className="text-2xl font-bold text-legend-blue mb-2">
               Only one Founding Partner will ever exist.
             </p>
-            <p className="text-xl">Will it be you?</p>
+            <p className="text-xl text-legend-blue">Will it be you?</p>
           </div>
         </div>
       </section>
