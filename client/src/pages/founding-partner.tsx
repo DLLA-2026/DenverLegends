@@ -76,12 +76,12 @@ export default function FoundingPartner() {
 
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
             {/* Permanent Recognition */}
-            <Card className="border-legend-blue/20 hover:shadow-lg transition-shadow">
+            <Card className="border-2 border-legend-blue/30 hover:shadow-2xl hover:border-legend-blue/50 transition-all duration-300 transform hover:scale-105 bg-white shadow-xl">
               <CardContent className="p-8">
                 <div className="text-center mb-6">
                   <Shield className="w-12 h-12 text-legend-blue mx-auto mb-4" />
                   <h3 className="font-serif text-2xl font-bold text-legend-blue mb-2">Permanent Recognition</h3>
-                  <Badge variant="outline" className="border-legend-gold text-legend-blue">Forever</Badge>
+                  <Badge variant="outline" className="border-legend-gold text-legend-blue bg-legend-gold/10">Forever</Badge>
                 </div>
                 <ul className="space-y-3">
                   <li className="flex items-start">
@@ -101,12 +101,12 @@ export default function FoundingPartner() {
             </Card>
 
             {/* Exclusive Year 1 Benefits */}
-            <Card className="border-legend-blue/20 hover:shadow-lg transition-shadow">
+            <Card className="border-2 border-legend-blue/30 hover:shadow-2xl hover:border-legend-blue/50 transition-all duration-300 transform hover:scale-105 bg-white shadow-xl">
               <CardContent className="p-8">
                 <div className="text-center mb-6">
                   <Star className="w-12 h-12 text-legend-blue mx-auto mb-4" />
                   <h3 className="font-serif text-2xl font-bold text-legend-blue mb-2">Exclusive Year 1 Benefits</h3>
-                  <Badge variant="outline" className="border-legend-gold text-legend-blue">Launch Year</Badge>
+                  <Badge variant="outline" className="border-legend-gold text-legend-blue bg-legend-gold/10">Launch Year</Badge>
                 </div>
                 <ul className="space-y-3">
                   <li className="flex items-start">
@@ -130,12 +130,12 @@ export default function FoundingPartner() {
             </Card>
 
             {/* Legacy Advisory Role */}
-            <Card className="border-legend-blue/20 hover:shadow-lg transition-shadow">
+            <Card className="border-2 border-legend-blue/30 hover:shadow-2xl hover:border-legend-blue/50 transition-all duration-300 transform hover:scale-105 bg-white shadow-xl">
               <CardContent className="p-8">
                 <div className="text-center mb-6">
                   <Award className="w-12 h-12 text-legend-blue mx-auto mb-4" />
                   <h3 className="font-serif text-2xl font-bold text-legend-blue mb-2">Legacy Advisory Role</h3>
-                  <Badge variant="outline" className="border-legend-gold text-legend-blue">Ongoing</Badge>
+                  <Badge variant="outline" className="border-legend-gold text-legend-blue bg-legend-gold/10">Ongoing</Badge>
                 </div>
                 <ul className="space-y-3">
                   <li className="flex items-start">
