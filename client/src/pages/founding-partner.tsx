@@ -204,7 +204,7 @@ export default function FoundingPartner() {
           <div className="text-center mb-16">
             <h2 className="font-serif text-4xl font-bold text-legend-blue mb-6">Why Act Now?</h2>
             <div className="max-w-4xl mx-auto">
-              <Card className="bg-legend-gold/20 border-2 border-legend-gold shadow-2xl p-8 transform hover:scale-105 transition-all duration-300">
+              <Card className="bg-legend-gold border-2 border-legend-gold shadow-2xl p-8 transform hover:scale-105 transition-all duration-300">
                 <CardContent className="p-0">
                   <p className="text-xl text-legend-blue leading-relaxed">
                     <strong>This position will never be offered again.</strong> Next year, we'll introduce Category Partner Sponsors and Advisory Council seats, but the Founding Partner role will remain exclusive to you.
