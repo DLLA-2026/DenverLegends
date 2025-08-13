@@ -16,7 +16,7 @@ export default function FoundingPartner() {
           <p className="text-xl md:text-2xl mb-8 text-gray-200 max-w-4xl mx-auto">
             One Exclusive Position. Permanent Legacy. Authentic Impact.
           </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
+          <div className="flex justify-center">
             <Button 
               size="lg" 
               className="bg-legend-gold text-legend-blue hover:bg-yellow-400 px-8 py-4 text-lg font-bold"
@@ -24,15 +24,6 @@ export default function FoundingPartner() {
             >
               <Calendar className="w-5 h-5 mr-2" />
               Schedule a Private Consultation
-            </Button>
-            <Button 
-              size="lg" 
-              variant="outline" 
-              className="border-2 border-legend-gold text-legend-gold hover:bg-legend-gold hover:text-legend-blue px-8 py-4 text-lg font-bold"
-              onClick={() => window.open('tel:+13039973901', '_self')}
-            >
-              <Phone className="w-5 h-5 mr-2" />
-              Call (303) 997-3901
             </Button>
           </div>
         </div>
