@@ -16,6 +16,7 @@ import About from "@/pages/about";
 import Showcase from "@/pages/showcase";
 import WhyGoLocal from "@/pages/why-go-local";
 import SponsorAnalytics from "@/pages/sponsor-analytics";
+import FoundingPartner from "@/pages/founding-partner";
 import NotFound from "@/pages/not-found";
 
 function Router() {
@@ -38,6 +39,7 @@ function Router() {
           <Route path="/about" component={About} />
           <Route path="/showcase" component={Showcase} />
           <Route path="/why-go-local" component={WhyGoLocal} />
+          <Route path="/founding-partner" component={FoundingPartner} />
           <Route component={NotFound} />
         </Switch>
       </main>
