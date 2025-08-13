@@ -279,7 +279,7 @@ export default function FoundingPartner() {
                 <Calendar className="w-8 h-8 text-legend-blue mx-auto mb-4" />
                 <h3 className="font-semibold mb-2 text-legend-blue">Schedule</h3>
                 <Button 
-                  className="bg-legend-gold text-legend-blue hover:bg-yellow-400 w-full shadow-lg hover:shadow-xl transition-all duration-300"
+                  className="bg-legend-blue text-white hover:bg-legend-blue/90 w-full shadow-lg hover:shadow-xl transition-all duration-300"
                   onClick={() => window.open('https://calendly.com/toby-denverlocallegends/30min', '_blank')}
                 >
                   Private Consultation
