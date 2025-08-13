@@ -204,7 +204,7 @@ export default function FoundingPartner() {
           <div className="text-center mb-16">
             <h2 className="font-serif text-4xl font-bold text-legend-blue mb-6">Why Act Now?</h2>
             <div className="max-w-4xl mx-auto">
-              <Card className="bg-legend-gold/10 border-legend-gold/20 p-8">
+              <Card className="bg-legend-gold/20 border-2 border-legend-gold shadow-2xl p-8 transform hover:scale-105 transition-all duration-300">
                 <CardContent className="p-0">
                   <p className="text-xl text-legend-blue leading-relaxed">
                     <strong>This position will never be offered again.</strong> Next year, we'll introduce Category Partner Sponsors and Advisory Council seats, but the Founding Partner role will remain exclusive to you.
@@ -239,7 +239,7 @@ export default function FoundingPartner() {
           <h2 className="font-serif text-4xl font-bold mb-6 text-legend-blue">Ready to make history?</h2>
           
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
-            <Card className="bg-legend-blue/10 border-legend-blue/20">
+            <Card className="bg-white border-2 border-legend-blue/30 shadow-xl hover:shadow-2xl transform hover:scale-105 transition-all duration-300">
               <CardContent className="p-6 text-center">
                 <Phone className="w-8 h-8 text-legend-blue mx-auto mb-4" />
                 <h3 className="font-semibold mb-2 text-legend-blue">Call</h3>
@@ -247,7 +247,7 @@ export default function FoundingPartner() {
               </CardContent>
             </Card>
             
-            <Card className="bg-legend-blue/10 border-legend-blue/20">
+            <Card className="bg-white border-2 border-legend-blue/30 shadow-xl hover:shadow-2xl transform hover:scale-105 transition-all duration-300">
               <CardContent className="p-6 text-center">
                 <Mail className="w-8 h-8 text-legend-blue mx-auto mb-4" />
                 <h3 className="font-semibold mb-2 text-legend-blue">Email</h3>
@@ -255,18 +255,18 @@ export default function FoundingPartner() {
               </CardContent>
             </Card>
             
-            <Card className="bg-legend-blue/10 border-legend-blue/20">
+            <Card className="bg-white border-2 border-legend-blue/30 shadow-xl hover:shadow-2xl transform hover:scale-105 transition-all duration-300">
               <CardContent className="p-6 text-center">
                 <Calendar className="w-8 h-8 text-legend-blue mx-auto mb-4" />
                 <h3 className="font-semibold mb-2 text-legend-blue">Schedule</h3>
-                <Button className="bg-legend-gold text-legend-blue hover:bg-yellow-400 w-full">
+                <Button className="bg-legend-gold text-legend-blue hover:bg-yellow-400 w-full shadow-lg hover:shadow-xl transition-all duration-300">
                   Private Conversation
                 </Button>
               </CardContent>
             </Card>
           </div>
 
-          <div className="bg-legend-blue/10 rounded-lg p-8 max-w-2xl mx-auto border border-legend-blue/20">
+          <div className="bg-legend-gold/20 rounded-lg p-8 max-w-2xl mx-auto border-2 border-legend-gold shadow-2xl transform hover:scale-105 transition-all duration-300">
             <p className="text-2xl font-bold text-legend-blue mb-2">
               Only one Founding Partner will ever exist.
             </p>
