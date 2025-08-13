@@ -334,48 +334,7 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Categories Preview Section */}
-      <section className="py-20 bg-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-16">
-            <h2 className="font-serif text-4xl md:text-5xl font-bold text-legend-blue mb-6">
-              Vote by Category
-            </h2>
-            <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Discover and support amazing local businesses across Denver's diverse categories
-            </p>
-          </div>
 
-          {/* Category Grid */}
-          <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-7 gap-6 mb-12">
-            {BUSINESS_CATEGORIES.slice(0, 7).map((category) => (
-              <Link key={category.id} href="/vote">
-                <CategoryCard 
-                  categoryId={category.id} 
-                  nomineeCount={Math.floor(Math.random() * 200) + 50}
-                />
-              </Link>
-            ))}
-          </div>
-
-          {/* Special Awards Section */}
-          <div className="bg-legend-blue rounded-3xl p-8 text-white">
-            <h3 className="font-serif text-3xl font-bold text-center mb-8">Special Recognition Awards</h3>
-            <div className="grid grid-cols-1 md:grid-cols-4 gap-6">
-              {SPECIAL_AWARDS.map((award) => {
-                const Icon = award.icon;
-                return (
-                  <div key={award.id} className="bg-white/20 backdrop-blur-sm rounded-xl p-6 text-center">
-                    <Icon className="w-8 h-8 mx-auto mb-3" />
-                    <h4 className="font-semibold mb-2">{award.name.replace(' Award', '')}</h4>
-                    <p className="text-sm opacity-90">{award.description}</p>
-                  </div>
-                );
-              })}
-            </div>
-          </div>
-        </div>
-      </section>
 
       {/* Recently Nominated Feed - HIDDEN */}
       {/* <section className="py-20 bg-gray-50">
