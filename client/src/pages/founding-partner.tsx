@@ -76,7 +76,7 @@ export default function FoundingPartner() {
 
           <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
             {/* Permanent Recognition */}
-            <Card className="border-4 border-legend-blue bg-white shadow-2xl hover:shadow-blue-900/50 transition-all duration-300 transform hover:scale-110 hover:border-legend-gold" style={{ boxShadow: '0 25px 50px -12px rgba(15, 38, 84, 0.25)' }}>
+            <Card className="border-4 border-legend-blue bg-white shadow-2xl hover:shadow-blue-900/50 transition-all duration-300 transform hover:scale-110 hover:border-yellow-400" style={{ boxShadow: '0 25px 50px -12px rgba(15, 38, 84, 0.25)' }}>
               <CardContent className="p-8">
                 <div className="text-center mb-6">
                   <Shield className="w-12 h-12 text-legend-blue mx-auto mb-4" />
@@ -101,7 +101,7 @@ export default function FoundingPartner() {
             </Card>
 
             {/* Exclusive Year 1 Benefits */}
-            <Card className="border-4 border-legend-blue bg-white shadow-2xl hover:shadow-blue-900/50 transition-all duration-300 transform hover:scale-110 hover:border-legend-gold" style={{ boxShadow: '0 25px 50px -12px rgba(15, 38, 84, 0.25)' }}>
+            <Card className="border-4 border-legend-blue bg-white shadow-2xl hover:shadow-blue-900/50 transition-all duration-300 transform hover:scale-110 hover:border-yellow-400" style={{ boxShadow: '0 25px 50px -12px rgba(15, 38, 84, 0.25)' }}>
               <CardContent className="p-8">
                 <div className="text-center mb-6">
                   <Star className="w-12 h-12 text-legend-blue mx-auto mb-4" />
@@ -130,7 +130,7 @@ export default function FoundingPartner() {
             </Card>
 
             {/* Legacy Advisory Role */}
-            <Card className="border-4 border-legend-blue bg-white shadow-2xl hover:shadow-blue-900/50 transition-all duration-300 transform hover:scale-110 hover:border-legend-gold" style={{ boxShadow: '0 25px 50px -12px rgba(15, 38, 84, 0.25)' }}>
+            <Card className="border-4 border-legend-blue bg-white shadow-2xl hover:shadow-blue-900/50 transition-all duration-300 transform hover:scale-110 hover:border-yellow-400" style={{ boxShadow: '0 25px 50px -12px rgba(15, 38, 84, 0.25)' }}>
               <CardContent className="p-8">
                 <div className="text-center mb-6">
                   <Award className="w-12 h-12 text-legend-blue mx-auto mb-4" />
