@@ -55,7 +55,9 @@ export default function FoundingPartner() {
               <Card className="bg-legend-blue text-white p-8">
                 <CardContent className="p-0">
                   <p className="text-xl leading-relaxed">
-                    Because we're building a tradition, not just an event. Our Founding Partner will be the only brand to ever hold this title. Your name will be permanently attached to the Denver Local Legends Awards in all future years, press, and materials, no competition for top billing.
+                    Because we're building a tradition, not just an event. Our Founding Partner will be the only brand to ever hold this title.<br/>
+                    Your name will be permanently attached to the Denver Local Legends Awards in all future years, press, and materials,<br/>
+                    no competition for top billing.
                   </p>
                 </CardContent>
               </Card>
