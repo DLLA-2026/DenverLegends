@@ -17,11 +17,20 @@ export default function FoundingPartner() {
             One Exclusive Position. Permanent Legacy. Authentic Impact.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Button size="lg" className="bg-legend-gold text-legend-blue hover:bg-yellow-400 px-8 py-4 text-lg font-bold">
+            <Button 
+              size="lg" 
+              className="bg-legend-gold text-legend-blue hover:bg-yellow-400 px-8 py-4 text-lg font-bold"
+              onClick={() => window.open('https://calendly.com/toby-denverlocallegends/30min', '_blank')}
+            >
               <Calendar className="w-5 h-5 mr-2" />
-              Schedule a Private Conversation
+              Schedule a Private Consultation
             </Button>
-            <Button size="lg" variant="outline" className="border-2 border-legend-gold text-legend-gold hover:bg-legend-gold hover:text-legend-blue px-8 py-4 text-lg font-bold">
+            <Button 
+              size="lg" 
+              variant="outline" 
+              className="border-2 border-legend-gold text-legend-gold hover:bg-legend-gold hover:text-legend-blue px-8 py-4 text-lg font-bold"
+              onClick={() => window.open('tel:+13039973901', '_self')}
+            >
               <Phone className="w-5 h-5 mr-2" />
               Call (303) 997-3901
             </Button>
@@ -243,7 +252,12 @@ export default function FoundingPartner() {
               <CardContent className="p-6 text-center">
                 <Phone className="w-8 h-8 text-legend-blue mx-auto mb-4" />
                 <h3 className="font-semibold mb-2 text-legend-blue">Call</h3>
-                <p className="text-legend-blue font-bold">(303) 997-3901</p>
+                <Button 
+                  className="bg-legend-blue text-white hover:bg-legend-blue/90 w-full shadow-lg hover:shadow-xl transition-all duration-300"
+                  onClick={() => window.open('tel:+13039973901', '_self')}
+                >
+                  (303) 997-3901
+                </Button>
               </CardContent>
             </Card>
             
@@ -251,7 +265,12 @@ export default function FoundingPartner() {
               <CardContent className="p-6 text-center">
                 <Mail className="w-8 h-8 text-legend-blue mx-auto mb-4" />
                 <h3 className="font-semibold mb-2 text-legend-blue">Email</h3>
-                <p className="text-legend-blue font-bold">toby@denverlocallegends.com</p>
+                <Button 
+                  className="bg-legend-blue text-white hover:bg-legend-blue/90 w-full shadow-lg hover:shadow-xl transition-all duration-300"
+                  onClick={() => window.open('mailto:toby@denverlocallegends.com', '_self')}
+                >
+                  toby@denverlocallegends.com
+                </Button>
               </CardContent>
             </Card>
             
@@ -259,8 +278,11 @@ export default function FoundingPartner() {
               <CardContent className="p-6 text-center">
                 <Calendar className="w-8 h-8 text-legend-blue mx-auto mb-4" />
                 <h3 className="font-semibold mb-2 text-legend-blue">Schedule</h3>
-                <Button className="bg-legend-gold text-legend-blue hover:bg-yellow-400 w-full shadow-lg hover:shadow-xl transition-all duration-300">
-                  Private Conversation
+                <Button 
+                  className="bg-legend-gold text-legend-blue hover:bg-yellow-400 w-full shadow-lg hover:shadow-xl transition-all duration-300"
+                  onClick={() => window.open('https://calendly.com/toby-denverlocallegends/30min', '_blank')}
+                >
+                  Private Consultation
                 </Button>
               </CardContent>
             </Card>
