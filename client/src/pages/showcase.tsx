@@ -503,7 +503,7 @@ export default function Showcase() {
               This celebration is made possible by our generous sponsors who champion Denver's local business community
             </p>
             
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-6 mb-8">
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
               <div className="bg-white rounded-xl p-4 flex items-center justify-center h-20">
                 <span className="text-legend-blue font-semibold text-sm">Venue Partner</span>
               </div>
@@ -513,12 +513,9 @@ export default function Showcase() {
               <div className="bg-white rounded-xl p-4 flex items-center justify-center h-20">
                 <span className="text-legend-blue font-semibold text-sm">Media Partner</span>
               </div>
-              <div className="bg-white rounded-xl p-4 flex items-center justify-center h-20">
-                <span className="text-legend-blue font-semibold text-sm">Photo Booth</span>
-              </div>
             </div>
 
-            <Button variant="outline" className="border-legend-gold text-legend-gold hover:bg-legend-gold hover:text-legend-blue">
+            <Button className="bg-legend-gold text-legend-blue hover:bg-yellow-400 hover:text-legend-blue">
               Become an Event Sponsor
             </Button>
           </CardContent>
