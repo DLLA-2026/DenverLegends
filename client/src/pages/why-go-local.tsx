@@ -105,7 +105,7 @@ export default function WhyGoLocal() {
         {/* Community Giving Section */}
         <section id="community-giving" className="mb-20">
           <div className="text-center mb-12">
-            <HandHeart className="w-12 h-12 mx-auto mb-4 text-legend-blue" />
+            <HandHeart className="w-12 h-12 mx-auto mb-4 text-legend-gold" />
             <h2 className="font-serif text-3xl md:text-4xl font-bold text-legend-blue mb-6">
               Community Good
             </h2>
