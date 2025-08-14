@@ -350,19 +350,19 @@ export default function Claim() {
               <CardContent>
                 <ul className="space-y-3 text-sm">
                   <li className="flex items-start space-x-2">
-                    <CheckCircle className="w-4 h-4 text-legend-emerald mt-0.5" />
+                    <CheckCircle className="w-4 h-4 text-legend-emerald mt-0.5 flex-shrink-0" />
                     <span>GoLocalDenver.com profile with LEGEND100 code</span>
                   </li>
                   <li className="flex items-start space-x-2">
-                    <CheckCircle className="w-4 h-4 text-legend-emerald mt-0.5" />
+                    <CheckCircle className="w-4 h-4 text-legend-emerald mt-0.5 flex-shrink-0" />
                     <span>Social media and email templates</span>
                   </li>
                   <li className="flex items-start space-x-2">
-                    <CheckCircle className="w-4 h-4 text-legend-emerald mt-0.5" />
+                    <CheckCircle className="w-4 h-4 text-legend-emerald mt-0.5 flex-shrink-0" />
                     <span>Official nominee badge graphics</span>
                   </li>
                   <li className="flex items-start space-x-2">
-                    <CheckCircle className="w-4 h-4 text-legend-emerald mt-0.5" />
+                    <CheckCircle className="w-4 h-4 text-legend-emerald mt-0.5 flex-shrink-0" />
                     <span>QR code for easy customer voting</span>
                   </li>
 
