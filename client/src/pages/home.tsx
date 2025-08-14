@@ -63,7 +63,7 @@ export default function Home() {
             </h1>
             
             <p className="text-xl md:text-2xl mb-8 text-gray-200 max-w-4xl mx-auto">
-              Be the first to nominate your favorite local spots and help celebrate Denver's best businesses.
+              Denver's favorite local businesses are waiting to be discovered. Help us find them!
             </p>
           </div>
 
