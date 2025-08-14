@@ -80,16 +80,6 @@ export default function Home() {
                 Nominate Your Favorite
               </Button>
             </Link>
-            <Link href="/vote">
-              <Button 
-                size="lg" 
-                variant="outline" 
-                className="border-2 border-legend-gold text-legend-gold hover:bg-legend-gold hover:text-legend-blue px-8 py-4 text-lg font-bold"
-              >
-                <ChartBar className="w-5 h-5 mr-2" />
-                See Current Leaders
-              </Button>
-            </Link>
           </div>
 
           {/* Live Stats */}
