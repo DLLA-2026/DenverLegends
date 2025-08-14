@@ -313,7 +313,7 @@ export default function Home() {
             <Link href="/why-go-local">
               <Button 
                 size="lg" 
-                className="bg-legend-gold text-white hover:bg-yellow-400 hover:text-white px-8 py-4 text-lg font-bold"
+                className="bg-legend-blue text-white hover:bg-blue-700 hover:text-white px-8 py-4 text-lg font-bold"
               >
                 Learn More
                 <ArrowRight className="w-5 h-5 ml-2" />
