@@ -484,20 +484,10 @@ export default function Nominate() {
                     <p className="text-sm text-gray-600">Local Gift Card Pack</p>
                   </div>
                   
-                  <ul className="space-y-2 text-sm">
-                    <li className="flex items-center space-x-2">
-                      <div className="w-2 h-2 bg-legend-emerald rounded-full"></div>
-                      <span>Every nomination = entry to win</span>
-                    </li>
-                    <li className="flex items-center space-x-2">
-                      <div className="w-2 h-2 bg-legend-emerald rounded-full"></div>
-                      <span>Weekly winner announcements</span>
-                    </li>
-                    <li className="flex items-center space-x-2">
-                      <div className="w-2 h-2 bg-legend-emerald rounded-full"></div>
-                      <span>Grand prize for most engaged voter</span>
-                    </li>
-                  </ul>
+                  <div className="text-center p-4 bg-legend-blue/10 rounded-lg">
+                    <h3 className="font-bold text-legend-blue text-lg">2 VIP Tickets</h3>
+                    <p className="text-sm text-gray-600">to the Awards Showcase</p>
+                  </div>
                 </div>
               </CardContent>
             </Card>
