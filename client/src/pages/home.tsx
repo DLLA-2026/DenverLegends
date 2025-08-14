@@ -120,7 +120,7 @@ export default function Home() {
                 the coffee shop that knows your order, the bookstore that feels like home. These are 
                 the independently owned gems that make Denver neighborhoods feel like communities.
               </p>
-              <div className="bg-legend-blue rounded-2xl p-8 text-white">
+              <div className="bg-gradient-to-br from-legend-blue to-blue-800 rounded-2xl p-8 text-white">
                 <h3 className="text-2xl md:text-3xl font-bold mb-4">
                   This isn't just a contest
                 </h3>
