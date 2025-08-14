@@ -365,10 +365,7 @@ export default function Claim() {
                     <CheckCircle className="w-4 h-4 text-legend-emerald mt-0.5" />
                     <span>QR code for easy customer voting</span>
                   </li>
-                  <li className="flex items-start space-x-2">
-                    <CheckCircle className="w-4 h-4 text-legend-emerald mt-0.5" />
-                    <span>Real-time vote tracking</span>
-                  </li>
+
                 </ul>
               </CardContent>
             </Card>
