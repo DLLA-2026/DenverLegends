@@ -510,9 +510,9 @@ export default function Nominate() {
                   <div>
                     <div className="flex justify-between text-sm mb-1">
                       <span>Categories Covered</span>
-                      <span className="font-semibold">14/14</span>
+                      <span className="font-semibold">157/188</span>
                     </div>
-                    <Progress value={100} className="h-2" />
+                    <Progress value={83} className="h-2" />
                   </div>
                 </div>
               </CardContent>
