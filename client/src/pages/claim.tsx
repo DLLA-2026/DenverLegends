@@ -268,7 +268,7 @@ export default function Claim() {
             You've Been Nominated!
           </h1>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-            Claim your business profile to access your promotional toolkit and exclusive benefits
+            Claim Your Business Resource Kit
           </p>
         </div>
 
