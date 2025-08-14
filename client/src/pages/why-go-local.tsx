@@ -105,7 +105,7 @@ export default function WhyGoLocal() {
         {/* Community Giving Section */}
         <section id="community-giving" className="mb-20">
           <div className="text-center mb-12">
-            <HandHeart className="w-12 h-12 mx-auto mb-4 text-legend-gold" />
+            <HandHeart className="w-12 h-12 mx-auto mb-4 text-legend-blue" />
             <h2 className="font-serif text-3xl md:text-4xl font-bold text-legend-blue mb-6">
               Community Good
             </h2>
@@ -117,7 +117,7 @@ export default function WhyGoLocal() {
           <Card className="mb-8">
             <CardContent className="p-8">
               <div className="text-center mb-8">
-                <div className="text-6xl font-bold text-legend-gold mb-4">250%</div>
+                <div className="text-6xl font-bold text-legend-blue mb-4">250%</div>
                 <p className="text-xl font-semibold text-legend-blue">
                   More Charitable Giving Than Chain Stores
                 </p>
@@ -125,17 +125,17 @@ export default function WhyGoLocal() {
               
               <div className="grid md:grid-cols-3 gap-6 mt-8">
                 <div className="text-center">
-                  <Star className="w-8 h-8 mx-auto mb-3 text-legend-gold" />
+                  <Star className="w-8 h-8 mx-auto mb-3 text-legend-blue" />
                   <h4 className="font-semibold text-legend-blue mb-2">Little League Sponsors</h4>
                   <p className="text-sm text-gray-600">Supporting youth sports and activities</p>
                 </div>
                 <div className="text-center">
-                  <Heart className="w-8 h-8 mx-auto mb-3 text-legend-gold" />
+                  <Heart className="w-8 h-8 mx-auto mb-3 text-legend-blue" />
                   <h4 className="font-semibold text-legend-blue mb-2">Food Bank Partners</h4>
                   <p className="text-sm text-gray-600">Stocking neighborhood pantries</p>
                 </div>
                 <div className="text-center">
-                  <Users className="w-8 h-8 mx-auto mb-3 text-legend-gold" />
+                  <Users className="w-8 h-8 mx-auto mb-3 text-legend-blue" />
                   <h4 className="font-semibold text-legend-blue mb-2">Local Event Supporters</h4>
                   <p className="text-sm text-gray-600">Sponsoring community festivals and causes</p>
                 </div>
