@@ -86,8 +86,7 @@ export default function Footer() {
             Celebrating the independently owned businesses that make Denver neighborhoods feel like home.
           </p>
           <p className="text-gray-400 text-sm mb-2">
-            Powered by <span className="text-legend-gold font-semibold">Go Local Denver</span> & 
-            <span className="text-legend-gold font-semibold"> 303 Pulse</span>
+            Powered by <span className="text-legend-gold font-semibold">Pulse Media</span>
           </p>
           <p className="text-gray-500 text-xs">
             © 2025 Denver Local Legends Awards. All rights reserved. | 
