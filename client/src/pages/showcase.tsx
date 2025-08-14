@@ -503,12 +503,15 @@ export default function Showcase() {
               This celebration is made possible by our generous sponsors who champion Denver's local business community
             </p>
             
-            <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+            <div className="grid grid-cols-2 md:grid-cols-4 gap-6 mb-8">
               <div className="bg-white rounded-xl p-4 flex items-center justify-center h-20">
                 <span className="text-legend-blue font-semibold text-sm">Venue Partner</span>
               </div>
               <div className="bg-white rounded-xl p-4 flex items-center justify-center h-20">
-                <span className="text-legend-blue font-semibold text-sm">Beverage Sponsor</span>
+                <span className="text-legend-blue font-semibold text-sm">Beverage Partner</span>
+              </div>
+              <div className="bg-white rounded-xl p-4 flex items-center justify-center h-20">
+                <span className="text-legend-blue font-semibold text-sm">Food Partner</span>
               </div>
               <div className="bg-white rounded-xl p-4 flex items-center justify-center h-20">
                 <span className="text-legend-blue font-semibold text-sm">Media Partner</span>
