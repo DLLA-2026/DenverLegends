@@ -98,7 +98,7 @@ export default function About() {
                 To spotlight independently owned businesses that make Denver neighborhoods feel like home, 
                 celebrating the unique character and community spirit that defines the Mile High City.
               </p>
-              <div className="bg-gradient-to-br from-legend-blue to-blue-800 rounded-xl p-6 text-white">
+              <div className="bg-gradient-to-br from-blue-600 to-blue-900 rounded-xl p-6 text-white">
                 <p className="text-lg font-medium">
                   "This isn't just a contest; it's a movement to support our local economy 
                   and celebrate the businesses that give Denver its soul."
