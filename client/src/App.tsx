@@ -17,6 +17,7 @@ import Showcase from "@/pages/showcase";
 import WhyGoLocal from "@/pages/why-go-local";
 import SponsorAnalytics from "@/pages/sponsor-analytics";
 import FoundingPartner from "@/pages/founding-partner";
+import Kit from "@/pages/kit";
 import NotFound from "@/pages/not-found";
 
 function Router() {
@@ -40,6 +41,7 @@ function Router() {
           <Route path="/showcase" component={Showcase} />
           <Route path="/why-go-local" component={WhyGoLocal} />
           <Route path="/founding-partner" component={FoundingPartner} />
+          <Route path="/kit" component={Kit} />
           <Route component={NotFound} />
         </Switch>
       </main>
