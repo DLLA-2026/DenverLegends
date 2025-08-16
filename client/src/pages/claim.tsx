@@ -355,43 +355,7 @@ export default function Claim() {
               </CardContent>
             </Card>
 
-            {/* How It Works */}
-            <Card>
-              <CardHeader>
-                <CardTitle className="text-legend-blue">How It Works</CardTitle>
-              </CardHeader>
-              <CardContent>
-                <div className="space-y-4 text-sm">
-                  <div className="flex items-start space-x-3">
-                    <div className="w-6 h-6 bg-legend-gold rounded-full flex items-center justify-center text-xs font-bold text-legend-blue">1</div>
-                    <span>Enter your business ID and claim code received via email</span>
-                  </div>
-                  <div className="flex items-start space-x-3">
-                    <div className="w-6 h-6 bg-legend-gold rounded-full flex items-center justify-center text-xs font-bold text-legend-blue">2</div>
-                    <span>Access your promotional tools and resources</span>
-                  </div>
-                  <div className="flex items-start space-x-3">
-                    <div className="w-6 h-6 bg-legend-gold rounded-full flex items-center justify-center text-xs font-bold text-legend-blue">3</div>
-                    <span>Share with customers and watch the leaderboards</span>
-                  </div>
-                </div>
-              </CardContent>
-            </Card>
 
-            {/* Contact */}
-            <Card>
-              <CardHeader>
-                <CardTitle className="text-legend-blue">Need Help?</CardTitle>
-              </CardHeader>
-              <CardContent>
-                <p className="text-sm text-gray-600 mb-4">
-                  Can't find your claim code or need assistance? Our team is here to help.
-                </p>
-                <Button variant="outline" className="w-full">
-                  Get Support
-                </Button>
-              </CardContent>
-            </Card>
           </div>
         </div>
       </div>
