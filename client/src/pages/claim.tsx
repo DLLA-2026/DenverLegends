@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import { useQuery, useMutation } from '@tanstack/react-query';
 import { useForm } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
@@ -34,6 +34,22 @@ interface Business {
 export default function Claim() {
   const [claimedBusiness, setClaimedBusiness] = useState<Business | null>(null);
   const { toast } = useToast();
+
+  // Load external form script
+  useEffect(() => {
+    const script = document.createElement('script');
+    script.src = 'https://link.homeservicepro.io/js/form_embed.js';
+    script.async = true;
+    document.head.appendChild(script);
+
+    return () => {
+      // Clean up script when component unmounts
+      const existingScript = document.querySelector('script[src="https://link.homeservicepro.io/js/form_embed.js"]');
+      if (existingScript) {
+        document.head.removeChild(existingScript);
+      }
+    };
+  }, []);
 
   const form = useForm<ClaimForm>({
     resolver: zodResolver(claimSchema),
@@ -277,61 +293,30 @@ export default function Claim() {
           <div className="lg:col-span-2">
             <Card>
               <CardHeader>
-                <CardTitle className="text-legend-blue">Claim Your Promotional Toolkit</CardTitle>
+                <CardTitle className="text-legend-blue">Claim Your Business Resource Kit</CardTitle>
                 <CardDescription>
-                  Enter your business ID and claim code to access your nominee benefits
+                  Complete the form below to access your promotional toolkit and resources
                 </CardDescription>
               </CardHeader>
               <CardContent>
-                <Form {...form}>
-                  <form onSubmit={form.handleSubmit(onSubmit)} className="space-y-6">
-                    <FormField
-                      control={form.control}
-                      name="businessId"
-                      render={({ field }) => (
-                        <FormItem>
-                          <FormLabel>Business ID</FormLabel>
-                          <FormControl>
-                            <Input placeholder="Enter your business ID" {...field} />
-                          </FormControl>
-                          <FormMessage />
-                        </FormItem>
-                      )}
-                    />
-
-                    <FormField
-                      control={form.control}
-                      name="claimCode"
-                      render={({ field }) => (
-                        <FormItem>
-                          <FormLabel>Claim Code</FormLabel>
-                          <FormControl>
-                            <Input placeholder="LEGEND" {...field} />
-                          </FormControl>
-                          <FormMessage />
-                        </FormItem>
-                      )}
-                    />
-
-                    <Button 
-                      type="submit" 
-                      className="w-full bg-legend-gold text-legend-blue hover:bg-yellow-400 py-6 text-lg font-semibold"
-                      disabled={claimMutation.isPending}
-                    >
-                      {claimMutation.isPending ? 'Claiming...' : 'Claim Business'}
-                    </Button>
-                  </form>
-                </Form>
-
-                <Separator className="my-6" />
-
-                <div className="text-center">
-                  <p className="text-sm text-gray-600 mb-4">
-                    Don't have your claim code? Check your business email or contact us.
-                  </p>
-                  <Button variant="outline">
-                    Contact Support
-                  </Button>
+                <div style={{ minHeight: '432px' }}>
+                  <iframe
+                    src="https://link.homeservicepro.io/widget/form/qEONQXnVww1AZnKlO070"
+                    style={{ width: '100%', height: '100%', border: 'none', borderRadius: '3px' }}
+                    id="inline-qEONQXnVww1AZnKlO070"
+                    data-layout="{'id':'INLINE'}"
+                    data-trigger-type="alwaysShow"
+                    data-trigger-value=""
+                    data-activation-type="alwaysActivated"
+                    data-activation-value=""
+                    data-deactivation-type="neverDeactivate"
+                    data-deactivation-value=""
+                    data-form-name="Business Resource Kit"
+                    data-height="432"
+                    data-layout-iframe-id="inline-qEONQXnVww1AZnKlO070"
+                    data-form-id="qEONQXnVww1AZnKlO070"
+                    title="Business Resource Kit"
+                  />
                 </div>
               </CardContent>
             </Card>
