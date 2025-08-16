@@ -180,7 +180,7 @@ export default function Nominate() {
         <div className="text-center mb-12">
           <Heart className="w-12 h-12 text-legend-gold mx-auto mb-4" />
           <h1 className="font-serif text-4xl md:text-5xl font-bold text-legend-blue mb-4">
-            Who's Your Favorite Local Spot in Denver?
+            What Are Your Favorite Local Spots in Denver?
           </h1>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto mb-8">
             Nominate a business you love for the 2025 Denver Local Legends Awards™ and help them get the recognition they deserve. Winners will be featured in the official Denver Local Legends Magazine™ and celebrated citywide.
