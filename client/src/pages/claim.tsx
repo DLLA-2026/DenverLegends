@@ -350,6 +350,10 @@ export default function Claim() {
                     <CheckCircle className="w-4 h-4 text-legend-emerald mt-0.5 flex-shrink-0" />
                     <span>QR code for easy customer voting</span>
                   </li>
+                  <li className="flex items-start space-x-2">
+                    <CheckCircle className="w-4 h-4 text-legend-emerald mt-0.5 flex-shrink-0" />
+                    <span>Tips to increase your chance of winning</span>
+                  </li>
 
                 </ul>
               </CardContent>
