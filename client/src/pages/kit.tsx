@@ -157,12 +157,12 @@ export default function Kit() {
 
         {/* Get Your Kit Form */}
         <div className="mb-12">
-          <Card>
+          <Card className="bg-legend-blue text-white">
             <CardHeader className="text-center">
-              <CardTitle className="text-legend-blue text-2xl">
+              <CardTitle className="text-white text-2xl">
                 Get Your Business Resource Kit
               </CardTitle>
-              <CardDescription className="text-lg">
+              <CardDescription className="text-gray-200 text-lg">
                 Complete the form below to access your promotional toolkit and winning strategies
               </CardDescription>
             </CardHeader>
