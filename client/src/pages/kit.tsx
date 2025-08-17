@@ -201,7 +201,7 @@ export default function Kit() {
                 <div className="text-center">
                   <div className="w-16 h-16 bg-legend-gold rounded-full flex items-center justify-center text-2xl font-bold text-legend-blue mx-auto mb-4">1</div>
                   <h3 className="font-semibold text-legend-blue mb-2">Get Nominated</h3>
-                  <p className="text-sm text-gray-600">Have someone nominate your business for the Denver Local Legends Awards</p>
+                  <p className="text-sm text-gray-600">Anyone can nominate a business, including the business</p>
                 </div>
                 <div className="text-center">
                   <div className="w-16 h-16 bg-legend-gold rounded-full flex items-center justify-center text-2xl font-bold text-legend-blue mx-auto mb-4">2</div>
