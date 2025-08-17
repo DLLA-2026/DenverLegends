@@ -272,6 +272,12 @@ export default function About() {
                 <h3 className="font-semibold text-legend-blue mb-2">Data & Privacy</h3>
                 <p>Participant information is used solely for contest administration and opt-in communications. See our Privacy Policy for full details.</p>
               </div>
+              
+              <div className="mt-6 p-4 bg-gray-50 rounded-lg border-l-4 border-legend-blue">
+                <p className="text-sm font-semibold text-legend-blue">
+                  NOTE: We reserve the right to update and/or clarify these guidelines at our own discretion and without notice. Check back for updates.
+                </p>
+              </div>
             </div>
             
             <Separator className="my-6" />
