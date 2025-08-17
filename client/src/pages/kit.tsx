@@ -211,7 +211,7 @@ export default function Kit() {
                 <div className="text-center">
                   <div className="w-16 h-16 bg-legend-gold rounded-full flex items-center justify-center text-2xl font-bold text-legend-blue mx-auto mb-4">3</div>
                   <h3 className="font-semibold text-legend-blue mb-2">Start Promoting</h3>
-                  <p className="text-sm text-gray-600">Download materials and implement winning strategies from past champions</p>
+                  <p className="text-sm text-gray-600">Download the materials and start implementing the strategies</p>
                 </div>
               </div>
             </CardContent>
