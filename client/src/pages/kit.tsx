@@ -166,8 +166,8 @@ export default function Kit() {
                 Complete the form below to access your promotional toolkit and winning strategies
               </CardDescription>
             </CardHeader>
-            <CardContent>
-              <div style={{ minHeight: '493px' }}>
+            <CardContent className="pb-4">
+              <div style={{ height: '493px' }}>
                 <iframe
                   src="https://link.homeservicepro.io/widget/form/qEONQXnVww1AZnKlO070"
                   style={{ width: '100%', height: '100%', border: 'none', borderRadius: '3px' }}
