@@ -45,7 +45,7 @@ export default function Kit() {
               <p className="text-lg text-gray-700 leading-relaxed max-w-4xl mx-auto">
                 Our comprehensive Business Resource Kit provides everything nominated businesses need to maximize their visibility, 
                 engage customers, and increase their chances of winning. Get professional marketing materials, insider tips, 
-                and proven strategies used by previous winners.
+                and best practices.
               </p>
             </CardContent>
           </Card>
