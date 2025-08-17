@@ -1,9 +1,25 @@
+import { useEffect } from 'react';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import { Crown, Download, Share2, FileText, QrCode, Target, CheckCircle, Gift, Star, Trophy, Users, TrendingUp } from 'lucide-react';
 
 export default function Kit() {
+  // Load external form script
+  useEffect(() => {
+    const script = document.createElement('script');
+    script.src = 'https://link.homeservicepro.io/js/form_embed.js';
+    script.async = true;
+    document.head.appendChild(script);
+
+    return () => {
+      // Clean up script when component unmounts
+      const existingScript = document.querySelector('script[src="https://link.homeservicepro.io/js/form_embed.js"]');
+      if (existingScript) {
+        document.head.removeChild(existingScript);
+      }
+    };
+  }, []);
   return (
     <div className="min-h-screen bg-gray-50 py-12">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -172,19 +188,49 @@ export default function Kit() {
           </Card>
         </div>
 
-        {/* How to Get Started */}
+        {/* Get Your Kit Form */}
         <div className="mb-12">
           <Card>
             <CardHeader className="text-center">
               <CardTitle className="text-legend-blue text-2xl">
-                Ready to Get Your Business Resource Kit?
+                Get Your Business Resource Kit
               </CardTitle>
               <CardDescription className="text-lg">
-                Three simple steps to access your promotional toolkit
+                Complete the form below to access your promotional toolkit and winning strategies
               </CardDescription>
             </CardHeader>
             <CardContent>
-              <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-8">
+              <div style={{ minHeight: '493px' }}>
+                <iframe
+                  src="https://link.homeservicepro.io/widget/form/qEONQXnVww1AZnKlO070"
+                  style={{ width: '100%', height: '100%', border: 'none', borderRadius: '3px' }}
+                  id="inline-qEONQXnVww1AZnKlO070"
+                  data-layout="{'id':'INLINE'}"
+                  data-trigger-type="alwaysShow"
+                  data-trigger-value=""
+                  data-activation-type="alwaysActivated"
+                  data-activation-value=""
+                  data-deactivation-type="neverDeactivate"
+                  data-deactivation-value=""
+                  data-form-name="DLLA Business Resource Kit"
+                  data-height="493"
+                  data-layout-iframe-id="inline-qEONQXnVww1AZnKlO070"
+                  data-form-id="qEONQXnVww1AZnKlO070"
+                  title="DLLA Business Resource Kit"
+                />
+              </div>
+            </CardContent>
+          </Card>
+        </div>
+
+        {/* How It Works */}
+        <div className="mb-12">
+          <Card className="border-legend-blue/20 bg-gradient-to-br from-legend-blue/5 to-transparent">
+            <CardContent className="p-8">
+              <h2 className="font-serif text-2xl font-bold text-legend-blue text-center mb-8">
+                How It Works
+              </h2>
+              <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
                 <div className="text-center">
                   <div className="w-16 h-16 bg-legend-gold rounded-full flex items-center justify-center text-2xl font-bold text-legend-blue mx-auto mb-4">1</div>
                   <h3 className="font-semibold text-legend-blue mb-2">Get Nominated</h3>
@@ -192,29 +238,14 @@ export default function Kit() {
                 </div>
                 <div className="text-center">
                   <div className="w-16 h-16 bg-legend-gold rounded-full flex items-center justify-center text-2xl font-bold text-legend-blue mx-auto mb-4">2</div>
-                  <h3 className="font-semibold text-legend-blue mb-2">Claim Your Kit</h3>
-                  <p className="text-sm text-gray-600">Use your business claim code to access your personalized resource kit</p>
+                  <h3 className="font-semibold text-legend-blue mb-2">Get Your Kit</h3>
+                  <p className="text-sm text-gray-600">Fill out the form above to receive your personalized promotional materials</p>
                 </div>
                 <div className="text-center">
                   <div className="w-16 h-16 bg-legend-gold rounded-full flex items-center justify-center text-2xl font-bold text-legend-blue mx-auto mb-4">3</div>
                   <h3 className="font-semibold text-legend-blue mb-2">Start Promoting</h3>
                   <p className="text-sm text-gray-600">Download materials and implement winning strategies from past champions</p>
                 </div>
-              </div>
-
-              <div className="text-center space-y-4">
-                <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                  <Button className="bg-legend-gold text-legend-blue hover:bg-yellow-400 text-lg px-8 py-3">
-                    <Crown className="w-5 h-5 mr-2" />
-                    Claim Your Kit
-                  </Button>
-                  <Button variant="outline" className="border-legend-blue text-legend-blue hover:bg-legend-blue hover:text-white text-lg px-8 py-3">
-                    Learn More About Nominations
-                  </Button>
-                </div>
-                <p className="text-sm text-gray-600">
-                  Already have a claim code? <a href="/claim" className="text-legend-blue hover:underline">Access your kit here</a>
-                </p>
               </div>
             </CardContent>
           </Card>
