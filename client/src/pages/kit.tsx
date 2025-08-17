@@ -153,40 +153,7 @@ export default function Kit() {
           </div>
         </div>
 
-        {/* Success Stories */}
-        <div className="mb-12">
-          <Card className="bg-legend-blue text-white">
-            <CardContent className="p-8">
-              <div className="text-center mb-8">
-                <Star className="w-12 h-12 text-legend-gold mx-auto mb-4" />
-                <h2 className="font-serif text-3xl font-bold mb-4">
-                  Success Stories
-                </h2>
-                <p className="text-gray-200 max-w-2xl mx-auto">
-                  See how previous winners used their Business Resource Kit to engage customers and win their categories
-                </p>
-              </div>
 
-              <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-                <div className="bg-white/10 rounded-xl p-6 text-center">
-                  <TrendingUp className="w-8 h-8 text-legend-gold mx-auto mb-3" />
-                  <div className="text-2xl font-bold text-legend-gold mb-2">312%</div>
-                  <p className="text-sm text-gray-200">Increase in social media engagement</p>
-                </div>
-                <div className="bg-white/10 rounded-xl p-6 text-center">
-                  <Users className="w-8 h-8 text-legend-gold mx-auto mb-3" />
-                  <div className="text-2xl font-bold text-legend-gold mb-2">1,847</div>
-                  <p className="text-sm text-gray-200">New customer interactions</p>
-                </div>
-                <div className="bg-white/10 rounded-xl p-6 text-center">
-                  <Trophy className="w-8 h-8 text-legend-gold mx-auto mb-3" />
-                  <div className="text-2xl font-bold text-legend-gold mb-2">89%</div>
-                  <p className="text-sm text-gray-200">Of kit users became finalists</p>
-                </div>
-              </div>
-            </CardContent>
-          </Card>
-        </div>
 
         {/* Get Your Kit Form */}
         <div className="mb-12">
