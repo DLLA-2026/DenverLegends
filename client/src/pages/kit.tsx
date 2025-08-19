@@ -106,11 +106,11 @@ export default function Kit() {
                   </li>
                   <li className="flex items-center space-x-2">
                     <CheckCircle className="w-4 h-4 text-legend-emerald" />
-                    <span>Free GoLocalDenver.com profile ($100 value)</span>
+                    <span>Social media hashtag strategy</span>
                   </li>
                   <li className="flex items-center space-x-2">
                     <CheckCircle className="w-4 h-4 text-legend-emerald" />
-                    <span>Social media hashtag strategy</span>
+                    <span>Free GoLocalDenver.com profile ($100 value)</span>
                   </li>
                 </ul>
               </CardContent>
