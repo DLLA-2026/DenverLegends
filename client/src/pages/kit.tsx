@@ -83,7 +83,7 @@ export default function Kit() {
                   </li>
                   <li className="flex items-center space-x-2">
                     <CheckCircle className="w-4 h-4 text-legend-emerald" />
-                    <span>Window clings and print materials</span>
+                    <span>Printable "Vote For Us" poster or countertop sign</span>
                   </li>
                 </ul>
               </CardContent>
