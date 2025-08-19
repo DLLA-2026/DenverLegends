@@ -106,11 +106,7 @@ export default function Kit() {
                   </li>
                   <li className="flex items-center space-x-2">
                     <CheckCircle className="w-4 h-4 text-legend-emerald" />
-                    <span>GoLocalDenver.com profile boost</span>
-                  </li>
-                  <li className="flex items-center space-x-2">
-                    <CheckCircle className="w-4 h-4 text-legend-emerald" />
-                    <span>LEGEND100 promotional code</span>
+                    <span>Free GoLocalDenver.com profile ($100 value)</span>
                   </li>
                   <li className="flex items-center space-x-2">
                     <CheckCircle className="w-4 h-4 text-legend-emerald" />
