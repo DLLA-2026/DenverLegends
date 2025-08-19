@@ -1,8 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
   <rect width="32" height="32" rx="6" fill="#0F2654"/>
-  <path d="M8 20h16l-1-8h-2l-1 3-2-5-2 5-1-3h-2l-1 8z" fill="#F7DC6F"/>
-  <circle cx="10" cy="12" r="1.5" fill="#F7DC6F"/>
-  <circle cx="16" cy="9" r="2" fill="#F7DC6F"/>
-  <circle cx="22" cy="12" r="1.5" fill="#F7DC6F"/>
-  <rect x="8" y="20" width="16" height="2" fill="#F7DC6F"/>
+  
+  <!-- Crown base -->
+  <path d="M6 22h20v2H6v-2z" fill="#F7DC6F"/>
+  
+  <!-- Crown body -->
+  <path d="M7 18l2-6 3 4 4-8 4 8 3-4 2 6v4H7v-4z" fill="#F7DC6F"/>
+  
+  <!-- Crown jewels -->
+  <circle cx="11" cy="10" r="1.5" fill="#FFF"/>
+  <circle cx="16" cy="6" r="2" fill="#FFF"/>
+  <circle cx="21" cy="10" r="1.5" fill="#FFF"/>
 </svg>
