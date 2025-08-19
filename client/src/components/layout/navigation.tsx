@@ -2,7 +2,8 @@ import { useState } from 'react';
 import { Link, useLocation } from 'wouter';
 import { Button } from '@/components/ui/button';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
-import { Menu, Vote, Heart, Crown } from 'lucide-react';
+import { Menu, Vote, Heart } from 'lucide-react';
+import dllaLogoUrl from '@/assets/dlla-logo.png';
 
 export default function Navigation() {
   const [location] = useLocation();
@@ -27,14 +28,12 @@ export default function Navigation() {
         <div className="flex justify-between items-center h-16">
           {/* Logo */}
           <Link href="/" className="flex items-center">
-            <div className="flex-shrink-0 flex items-center">
-              <div className="w-8 h-8 bg-gradient-to-br from-yellow-400 to-yellow-500 rounded-full flex items-center justify-center mr-2 shadow-sm border border-yellow-300">
-                <Crown className="w-5 h-5 text-blue-800" />
-              </div>
-              <div>
-                <h1 className="font-script text-2xl font-bold text-legend-gold">Denver Local Legends</h1>
-                <p className="text-xs text-legend-blue font-semibold">AWARDS</p>
-              </div>
+            <div className="flex-shrink-0">
+              <img 
+                src={dllaLogoUrl} 
+                alt="Denver Local Legends Awards" 
+                className="h-12 w-auto"
+              />
             </div>
           </Link>
 
