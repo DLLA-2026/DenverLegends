@@ -32,7 +32,7 @@ export default function Navigation() {
               <img 
                 src={crownShopsLogoUrl} 
                 alt="Denver Local Legends Awards" 
-                className="h-12 w-auto"
+                className="h-25 w-auto"
               />
             </div>
           </Link>
