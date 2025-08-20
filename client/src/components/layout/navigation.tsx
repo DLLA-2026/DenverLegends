@@ -3,7 +3,7 @@ import { Link, useLocation } from 'wouter';
 import { Button } from '@/components/ui/button';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
 import { Menu, Vote, Heart } from 'lucide-react';
-import crownShopsLogoUrl from '@/assets/crown-shops-logo.png';
+import headerLogoUrl from '@/assets/header-logo.png';
 
 export default function Navigation() {
   const [location] = useLocation();
@@ -30,7 +30,7 @@ export default function Navigation() {
           <Link href="/" className="flex items-center py-1">
             <div className="flex-shrink-0">
               <img 
-                src={crownShopsLogoUrl} 
+                src={headerLogoUrl} 
                 alt="Denver Local Legends Awards" 
                 className="h-20 w-auto max-w-xs"
               />
