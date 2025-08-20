@@ -25,14 +25,14 @@ export default function Navigation() {
   return (
     <nav className="bg-white shadow-lg sticky top-0 z-50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex justify-between items-center py-2 min-h-16">
+        <div className="flex justify-between items-center py-3 min-h-24">
           {/* Logo */}
           <Link href="/" className="flex items-center py-1">
             <div className="flex-shrink-0">
               <img 
                 src={headerLogoUrl} 
                 alt="Denver Local Legends Awards" 
-                className="h-20 w-auto max-w-xs"
+                className="h-30 w-auto max-w-xs"
               />
             </div>
           </Link>
@@ -42,7 +42,7 @@ export default function Navigation() {
             <div className="ml-10 flex items-baseline space-x-4">
               {navItems.map((item) => (
                 <Link key={item.href} href={item.href}>
-                  <span className={`px-3 py-2 rounded-md text-sm font-medium transition-colors ${
+                  <span className={`px-4 py-3 rounded-md text-base font-medium transition-colors ${
                     isActive(item.href)
                       ? 'text-legend-blue bg-legend-gold/10'
                       : 'text-gray-600 hover:text-legend-gold'
@@ -57,8 +57,8 @@ export default function Navigation() {
           {/* Desktop CTA Buttons */}
           <div className="hidden md:flex items-center space-x-3">
             <Link href="/nominate">
-              <Button variant="outline" size="sm" className="border-legend-gold text-legend-blue hover:bg-legend-gold/10">
-                <Heart className="w-4 h-4 mr-2" />
+              <Button variant="outline" size="default" className="border-legend-gold text-legend-blue hover:bg-legend-gold/10">
+                <Heart className="w-5 h-5 mr-2" />
                 Nominate
               </Button>
             </Link>
