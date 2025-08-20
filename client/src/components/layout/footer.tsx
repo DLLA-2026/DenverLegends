@@ -2,7 +2,7 @@ import { Link } from 'wouter';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Facebook, Instagram, Twitter, Linkedin } from 'lucide-react';
-import footerLogoUrl from '@assets/Denver Local Legends Awards Logo (2)_1755715685995.png';
+import footerLogoUrl from '@assets/Denver Local Legends Awards Logo_1755715955908.png';
 
 export default function Footer() {
   return (
@@ -33,13 +33,11 @@ export default function Footer() {
 
           {/* Brand */}
           <div className="flex justify-center items-center">
-            <div className="bg-white rounded-lg p-6">
-              <img 
-                src={footerLogoUrl} 
-                alt="Denver Local Legends Awards" 
-                className="h-40 w-auto"
-              />
-            </div>
+            <img 
+              src={footerLogoUrl} 
+              alt="Denver Local Legends Awards" 
+              className="h-48 w-auto"
+            />
           </div>
 
           {/* Get Involved */}
