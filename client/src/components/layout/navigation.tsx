@@ -3,7 +3,7 @@ import { Link, useLocation } from 'wouter';
 import { Button } from '@/components/ui/button';
 import { Sheet, SheetContent, SheetTrigger } from '@/components/ui/sheet';
 import { Menu, Vote, Heart } from 'lucide-react';
-import headerLogoUrl from '@assets/Denver Local Legends Awards Logo (1)_1755720800958.png';
+import headerLogoUrl from '@assets/Denver Local Legends Awards Logo_1755721182761.png';
 
 export default function Navigation() {
   const [location] = useLocation();
