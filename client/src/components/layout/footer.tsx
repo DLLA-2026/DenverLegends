@@ -9,6 +9,14 @@ export default function Footer() {
     <footer className="bg-legend-blue text-white py-16">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          {/* Description */}
+          <div>
+            <p className="text-gray-300 text-lg leading-relaxed">
+              The People's Choice Awards for the Most Loved Local Businesses in the Mile High City. 
+              Celebrating Denver's independently owned gems since 2025.
+            </p>
+          </div>
+
           {/* Brand */}
           <div>
             <div className="flex items-center mb-4">
@@ -32,14 +40,6 @@ export default function Footer() {
                 <Linkedin className="h-5 w-5" />
               </Button>
             </div>
-          </div>
-
-          {/* Description */}
-          <div>
-            <p className="text-gray-300 text-lg leading-relaxed">
-              The People's Choice Awards for the Most Loved Local Businesses in the Mile High City. 
-              Celebrating Denver's independently owned gems since 2025.
-            </p>
           </div>
 
           {/* Get Involved */}
