@@ -1,7 +1,8 @@
 import { Link } from 'wouter';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
-import { Facebook, Instagram, Twitter, Linkedin, Crown } from 'lucide-react';
+import { Facebook, Instagram, Twitter, Linkedin } from 'lucide-react';
+import crownShopsLogoUrl from '@/assets/crown-shops-logo.png';
 
 export default function Footer() {
   return (
@@ -10,14 +11,12 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           {/* Brand */}
           <div className="md:col-span-2">
-            <div className="flex items-center mb-2">
-              <div className="w-10 h-10 bg-gradient-to-br from-yellow-400 to-yellow-500 rounded-full flex items-center justify-center mr-3 shadow-sm border border-yellow-300">
-                <Crown className="w-6 h-6 text-blue-800" />
-              </div>
-              <div>
-                <h3 className="font-script text-3xl font-bold text-legend-gold">Denver Local Legends</h3>
-                <p className="text-sm text-legend-gold font-semibold">AWARDS</p>
-              </div>
+            <div className="flex items-center mb-4">
+              <img 
+                src={crownShopsLogoUrl} 
+                alt="Denver Local Legends Awards" 
+                className="h-16 w-auto"
+              />
             </div>
             <p className="text-gray-300 mb-6 max-w-md">
               The People's Choice Awards for the Most Loved Local Businesses in the Mile High City. 
