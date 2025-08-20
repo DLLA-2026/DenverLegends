@@ -535,18 +535,26 @@ export default function Sponsors() {
           <h2 className="font-serif text-3xl font-bold text-legend-blue text-center mb-8">
             Available Category Sponsorships
           </h2>
+          <div className="text-center mb-8">
+            <p className="text-lg text-gray-600 max-w-3xl mx-auto">
+              Sponsor a specific business category and become the exclusive supporter of Denver's top local businesses in your chosen sector.
+            </p>
+          </div>
           <Card>
             <CardContent className="p-8">
-              <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-7 gap-4">
+              <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
                 {BUSINESS_CATEGORIES.map((category) => {
                   const Icon = category.icon;
                   return (
-                    <div key={category.id} className={`${category.color} rounded-xl p-4 text-white text-center cursor-pointer hover:transform hover:scale-105 transition-all`}>
-                      <Icon className="w-6 h-6 mx-auto mb-2" />
-                      <h4 className="font-semibold text-xs mb-1">{category.name}</h4>
-                      <p className="text-xs opacity-90">$10,000</p>
-                      <Button size="sm" variant="secondary" className="mt-2 bg-white/20 hover:bg-white/30 text-white border-0 text-xs">
-                        Claim
+                    <div key={category.id} className="bg-white border-2 border-gray-200 rounded-xl p-6 text-center hover:border-legend-gold hover:shadow-lg transition-all duration-300">
+                      <div className={`${category.color} rounded-full w-16 h-16 flex items-center justify-center mx-auto mb-4`}>
+                        <Icon className="w-8 h-8 text-white" />
+                      </div>
+                      <h4 className="font-bold text-lg text-legend-blue mb-2">{category.name}</h4>
+                      <p className="text-2xl font-bold text-legend-gold mb-4">$10,000</p>
+                      <p className="text-sm text-gray-600 mb-4">Exclusive category sponsorship with premier branding opportunities</p>
+                      <Button className="w-full bg-legend-gold hover:bg-legend-gold/90 text-legend-blue font-semibold">
+                        Claim Sponsorship
                       </Button>
                     </div>
                   );
