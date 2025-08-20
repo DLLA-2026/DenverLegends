@@ -15,7 +15,7 @@ export default function Footer() {
               <img 
                 src={crownShopsLogoTransparentGoldUrl} 
                 alt="Denver Local Legends Awards" 
-                className="h-24 w-auto opacity-90"
+                className="h-24 w-auto"
               />
             </div>
             <p className="text-gray-300 mb-6 max-w-md">
