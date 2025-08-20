@@ -1,14 +1,14 @@
-import { Crown, Heart, Rocket, HandHeart, Gem, Utensils, Beer, Coffee, Cake, ShoppingBag, Dumbbell, Sparkles, Home, PawPrint, Baby, Palette, Leaf, Sun, Briefcase } from "lucide-react";
+import { Crown, Heart, Rocket, HandHeart, Gem, Utensils, Beer, Coffee, Cake, ShoppingBag, Dumbbell, Sparkles, Home, PawPrint, Baby, Palette, Leaf, Sun, Briefcase, Users, TrendingUp, Store, Mountain } from "lucide-react";
 
 export const BUSINESS_CATEGORIES = [
-  { id: 'arts_entertainment', name: 'Arts & Entertainment', icon: Palette, color: 'bg-category-arts' },
-  { id: 'business_innovation', name: 'Business & Innovation', icon: Briefcase, color: 'bg-category-business' },
-  { id: 'family_community', name: 'Family & Community', icon: Baby, color: 'bg-category-family' },
-  { id: 'food_drink', name: 'Food & Drink', icon: Utensils, color: 'bg-category-food' },
-  { id: 'home_professional_services', name: 'Home & Professional Services', icon: Home, color: 'bg-category-home' },
-  { id: 'health_beauty', name: 'Health & Beauty', icon: Sparkles, color: 'bg-category-beauty' },
-  { id: 'local_retail_shopping', name: 'Local Retail & Shopping', icon: ShoppingBag, color: 'bg-category-retail' },
-  { id: 'outdoor_lifestyle', name: 'Outdoor & Lifestyle', icon: Sun, color: 'bg-category-outdoor' }
+  { id: 'arts_entertainment', name: 'Arts & Entertainment', icon: Palette, color: 'bg-purple-500' },
+  { id: 'business_innovation', name: 'Business & Innovation', icon: TrendingUp, color: 'bg-blue-600' },
+  { id: 'family_community', name: 'Family & Community', icon: Users, color: 'bg-green-500' },
+  { id: 'food_drink', name: 'Food & Drink', icon: Utensils, color: 'bg-orange-500' },
+  { id: 'home_professional_services', name: 'Home & Professional Services', icon: Home, color: 'bg-indigo-500' },
+  { id: 'health_beauty', name: 'Health & Beauty', icon: Sparkles, color: 'bg-pink-500' },
+  { id: 'local_retail_shopping', name: 'Local Retail & Shopping', icon: Store, color: 'bg-teal-500' },
+  { id: 'outdoor_lifestyle', name: 'Outdoor & Lifestyle', icon: Mountain, color: 'bg-emerald-600' }
 ];
 
 export const SPECIAL_AWARDS = [
