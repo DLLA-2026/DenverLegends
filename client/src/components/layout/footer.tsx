@@ -8,9 +8,9 @@ export default function Footer() {
   return (
     <footer className="bg-legend-blue text-white py-16">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
           {/* Brand */}
-          <div className="md:col-span-2">
+          <div>
             <div className="flex items-center mb-4">
               <img 
                 src={footerLogoUrl} 
@@ -18,10 +18,6 @@ export default function Footer() {
                 className="h-24 w-auto"
               />
             </div>
-            <p className="text-gray-300 mb-6 max-w-md">
-              The People's Choice Awards for the Most Loved Local Businesses in the Mile High City. 
-              Celebrating Denver's independently owned gems since 2025.
-            </p>
             <div className="flex space-x-4">
               <Button variant="ghost" size="sm" className="text-gray-300 hover:text-legend-gold p-2">
                 <Facebook className="h-5 w-5" />
@@ -38,13 +34,12 @@ export default function Footer() {
             </div>
           </div>
 
-          {/* Quick Links */}
+          {/* Description */}
           <div>
-            <h4 className="font-semibold text-lg mb-4">Quick Links</h4>
-            <ul className="space-y-2">
-              <li><Link href="/nominate" className="text-gray-300 hover:text-legend-gold transition-colors">Nominate</Link></li>
-              <li><Link href="/about" className="text-gray-300 hover:text-legend-gold transition-colors">FAQ</Link></li>
-            </ul>
+            <p className="text-gray-300 text-lg leading-relaxed">
+              The People's Choice Awards for the Most Loved Local Businesses in the Mile High City. 
+              Celebrating Denver's independently owned gems since 2025.
+            </p>
           </div>
 
           {/* Get Involved */}
