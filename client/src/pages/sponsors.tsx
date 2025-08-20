@@ -226,7 +226,7 @@ export default function Sponsors() {
                       </li>
                       <li className="flex items-center space-x-2">
                         <div className="w-2 h-2 bg-legend-gold rounded-full"></div>
-                        <span>10 VIP event tickets</span>
+                        <span>16 VIP event tickets</span>
                       </li>
                       <li className="flex items-center space-x-2">
                         <div className="w-2 h-2 bg-legend-gold rounded-full"></div>
