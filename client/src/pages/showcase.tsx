@@ -299,10 +299,6 @@ export default function Showcase() {
                 </Form>
               </DialogContent>
             </Dialog>
-            
-            <Button size="lg" variant="outline" className="border-legend-blue text-legend-blue hover:bg-legend-blue hover:text-white">
-              Download Event Details
-            </Button>
           </div>
         </div>
 
