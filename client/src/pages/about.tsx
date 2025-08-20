@@ -59,7 +59,7 @@ export default function About() {
     },
     {
       question: 'Can chain restaurants or franchises participate?',
-      answer: 'No, only independently owned businesses can participate. This includes locally-owned franchises where the franchisee owns and operates the location independently, but excludes corporate-owned chains.'
+      answer: 'Only independently owned businesses can participate. This includes locally owned franchises where the franchisee owns and operates the location independently but excludes corporate-owned chains.'
     },
     {
       question: 'Is there a cost to participate?',
