@@ -99,7 +99,7 @@ export class DatabaseStorage implements IStorage {
 
   async getBusinessByNameAndCategory(name: string, category: string): Promise<Business | undefined> {
     const [business] = await db.select().from(businesses)
-      .where(and(eq(businesses.name, name), eq(businesses.category, category)));
+      .where(and(eq(businesses.name, name), eq(businesses.category, category as any)));
     return business || undefined;
   }
 
@@ -113,7 +113,7 @@ export class DatabaseStorage implements IStorage {
 
   async getBusinessesByCategory(category: string): Promise<Business[]> {
     return await db.select().from(businesses)
-      .where(and(eq(businesses.category, category), eq(businesses.verified, true)))
+      .where(and(eq(businesses.category, category as any), eq(businesses.verified, true)))
       .orderBy(desc(businesses.createdAt));
   }
 
@@ -188,7 +188,7 @@ export class DatabaseStorage implements IStorage {
       .from(votes)
       .where(and(
         eq(votes.userId, userId),
-        eq(votes.category, category),
+        eq(votes.category, category as any),
         sql`${votes.createdAt} >= ${startOfDay}`,
         sql`${votes.createdAt} <= ${endOfDay}`
       ));
@@ -210,7 +210,7 @@ export class DatabaseStorage implements IStorage {
     })
     .from(businesses)
     .leftJoin(votes, eq(businesses.id, votes.businessId))
-    .where(and(eq(businesses.category, category), eq(businesses.verified, true)))
+    .where(and(eq(businesses.category, category as any), eq(businesses.verified, true)))
     .groupBy(businesses.id)
     .orderBy(desc(count(votes.id)));
 
@@ -240,7 +240,7 @@ export class DatabaseStorage implements IStorage {
       .from(specialVotes)
       .where(and(
         eq(specialVotes.userId, userId),
-        eq(specialVotes.awardType, awardType),
+        eq(specialVotes.awardType, awardType as any),
         sql`${specialVotes.createdAt} >= ${startOfDay}`,
         sql`${specialVotes.createdAt} <= ${endOfDay}`
       ));
@@ -257,7 +257,7 @@ export class DatabaseStorage implements IStorage {
     .leftJoin(specialVotes, eq(businesses.id, specialVotes.businessId))
     .leftJoin(specialNominations, and(
       eq(businesses.id, specialNominations.businessId),
-      eq(specialNominations.awardType, awardType),
+      eq(specialNominations.awardType, awardType as any),
       eq(specialNominations.approved, true)
     ))
     .where(eq(businesses.verified, true))
@@ -278,12 +278,12 @@ export class DatabaseStorage implements IStorage {
 
   async getSponsorsByTier(tier: string): Promise<Sponsor[]> {
     return await db.select().from(sponsors)
-      .where(and(eq(sponsors.tier, tier), eq(sponsors.active, true)));
+      .where(and(eq(sponsors.tier, tier as any), eq(sponsors.active, true)));
   }
 
   async getCategorySponsor(category: string): Promise<Sponsor | undefined> {
     const [sponsor] = await db.select().from(sponsors)
-      .where(and(eq(sponsors.categorySponsorship, category), eq(sponsors.active, true)));
+      .where(and(eq(sponsors.categorySponsorship, category as any), eq(sponsors.active, true)));
     return sponsor || undefined;
   }
 
