@@ -2,7 +2,7 @@ import { Link } from 'wouter';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Facebook, Instagram, Twitter, Linkedin } from 'lucide-react';
-import crownShopsLogoTransparentGoldUrl from '@/assets/crown-shops-logo-transparent-gold.png';
+import footerLogoUrl from '@/assets/footer-logo.png';
 
 export default function Footer() {
   return (
@@ -13,7 +13,7 @@ export default function Footer() {
           <div className="md:col-span-2">
             <div className="flex items-center mb-4">
               <img 
-                src={crownShopsLogoTransparentGoldUrl} 
+                src={footerLogoUrl} 
                 alt="Denver Local Legends Awards" 
                 className="h-24 w-auto"
               />
