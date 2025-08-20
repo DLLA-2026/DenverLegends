@@ -105,7 +105,7 @@ export default function FoundingPartner() {
               <CardContent className="p-8">
                 <div className="text-center mb-6">
                   <Star className="w-12 h-12 text-legend-blue mx-auto mb-4" />
-                  <h3 className="font-serif text-2xl font-bold text-legend-blue mb-2">16 20 VIP Gala tickets</h3>
+                  <h3 className="font-serif text-2xl font-bold text-legend-blue mb-2">Exclusive Year 1 Benefits</h3>
                   <Badge variant="outline" className="border-legend-gold text-legend-blue bg-legend-gold/10">Launch Year</Badge>
                 </div>
                 <ul className="space-y-3">
@@ -115,7 +115,7 @@ export default function FoundingPartner() {
                   </li>
                   <li className="flex items-start">
                     <CheckCircle className="w-5 h-5 text-legend-gold mt-0.5 mr-3 flex-shrink-0" />
-                    <span>Speaking opportunity at the Awards Showcase + 20 VIP Gala tickets</span>
+                    <span>Speaking opportunity at the Awards Showcase + 16 VIP Gala tickets</span>
                   </li>
                   <li className="flex items-start">
                     <CheckCircle className="w-5 h-5 text-legend-gold mt-0.5 mr-3 flex-shrink-0" />
