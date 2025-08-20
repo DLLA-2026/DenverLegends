@@ -43,7 +43,7 @@ export default function About() {
     },
     {
       question: 'How often can I vote?',
-      answer: 'You can vote once per day in each category. This means you could potentially vote in all 14 business categories plus 4 special award categories daily throughout the voting period.'
+      answer: 'You can vote once per day in each category.'
     },
     {
       question: 'What happens if I nominate a business that doesn\'t meet the eligibility criteria?',
