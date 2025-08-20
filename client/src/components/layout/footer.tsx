@@ -15,7 +15,8 @@ export default function Footer() {
               <img 
                 src={crownShopsLogoUrl} 
                 alt="Denver Local Legends Awards" 
-                className="h-16 w-auto"
+                className="h-24 w-auto opacity-80 brightness-0 invert"
+                style={{ filter: 'brightness(0) saturate(100%) invert(72%) sepia(88%) saturate(1314%) hue-rotate(4deg) brightness(96%) contrast(93%)' }}
               />
             </div>
             <p className="text-gray-300 mb-6 max-w-md">
