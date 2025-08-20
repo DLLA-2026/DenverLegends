@@ -553,7 +553,10 @@ export default function Sponsors() {
                       <h4 className="font-bold text-lg text-legend-blue mb-2">{category.name}</h4>
                       <p className="text-2xl font-bold text-legend-gold mb-4">$10,000</p>
                       <p className="text-sm text-gray-600 mb-4">Exclusive category sponsorship with premier branding opportunities</p>
-                      <Button className="w-full bg-legend-gold hover:bg-legend-gold/90 text-legend-blue font-semibold">
+                      <Button 
+                        className="w-full bg-legend-gold hover:bg-legend-gold/90 text-legend-blue font-semibold"
+                        onClick={() => window.open('https://calendly.com/toby-denverlocallegends/30min', '_blank')}
+                      >
                         Claim Sponsorship
                       </Button>
                     </div>
