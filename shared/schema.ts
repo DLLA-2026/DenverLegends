@@ -6,9 +6,8 @@ import { z } from "zod";
 
 // Enums
 export const businessCategoryEnum = pgEnum("business_category", [
-  "restaurant", "bar_brewery", "coffee_shop", "bakery", "retail", 
-  "wellness", "beauty", "home_services", "pet_services", "family",
-  "arts", "cannabis", "patio", "professional"
+  "arts_entertainment", "business_innovation", "family_community", "food_drink", 
+  "home_professional_services", "health_beauty", "local_retail_shopping", "outdoor_lifestyle"
 ]);
 
 export const specialAwardEnum = pgEnum("special_award", [

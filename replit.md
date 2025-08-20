@@ -10,6 +10,12 @@ Preferred communication style: Simple, everyday language.
 
 ## Recent Changes
 
+**January 20, 2025 - Major Category Update**:
+- Completely restructured business categories from 14 specific categories to 8 broader categories
+- Updated categories: Arts & Entertainment, Business & Innovation, Family & Community, Food & Drink, Home & Professional Services, Health & Beauty, Local Retail & Shopping, Outdoor & Lifestyle
+- Updated both database schema and UI constants to reflect new category structure
+- Simplified category system for better user experience and broader business inclusion
+
 **January 11, 2025 - Home Page Header Background Issue (UNRESOLVED)**:
 - Multiple attempts to change header background to #0F2654 failed
 - Tried: CSS variables, inline styles, !important rules, gradient removal, custom CSS classes

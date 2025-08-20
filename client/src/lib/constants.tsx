@@ -1,20 +1,14 @@
 import { Crown, Heart, Rocket, HandHeart, Gem, Utensils, Beer, Coffee, Cake, ShoppingBag, Dumbbell, Sparkles, Home, PawPrint, Baby, Palette, Leaf, Sun, Briefcase } from "lucide-react";
 
 export const BUSINESS_CATEGORIES = [
-  { id: 'restaurant', name: 'Restaurant', icon: Utensils, color: 'bg-category-restaurant' },
-  { id: 'bar_brewery', name: 'Bar/Brewery', icon: Beer, color: 'bg-category-bar' },
-  { id: 'coffee_shop', name: 'Coffee Shop', icon: Coffee, color: 'bg-category-coffee' },
-  { id: 'bakery', name: 'Bakery/Sweet Spot', icon: Cake, color: 'bg-category-bakery' },
-  { id: 'retail', name: 'Retail/Local Maker', icon: ShoppingBag, color: 'bg-category-retail' },
-  { id: 'wellness', name: 'Wellness/Fitness Studio', icon: Dumbbell, color: 'bg-category-wellness' },
-  { id: 'beauty', name: 'Beauty/Spa Experience', icon: Sparkles, color: 'bg-category-beauty' },
-  { id: 'home_services', name: 'Home Services Pro', icon: Home, color: 'bg-category-home' },
-  { id: 'pet_services', name: 'Pet Services', icon: PawPrint, color: 'bg-category-pet' },
-  { id: 'family', name: 'Family Destination', icon: Baby, color: 'bg-category-family' },
-  { id: 'arts', name: 'Arts/Entertainment Venue', icon: Palette, color: 'bg-category-arts' },
-  { id: 'cannabis', name: 'Cannabis Dispensary', icon: Leaf, color: 'bg-category-cannabis' },
-  { id: 'patio', name: 'Patio/Outdoor Experience', icon: Sun, color: 'bg-category-patio' },
-  { id: 'professional', name: 'Professional Services', icon: Briefcase, color: 'bg-category-professional' }
+  { id: 'arts_entertainment', name: 'Arts & Entertainment', icon: Palette, color: 'bg-category-arts' },
+  { id: 'business_innovation', name: 'Business & Innovation', icon: Briefcase, color: 'bg-category-business' },
+  { id: 'family_community', name: 'Family & Community', icon: Baby, color: 'bg-category-family' },
+  { id: 'food_drink', name: 'Food & Drink', icon: Utensils, color: 'bg-category-food' },
+  { id: 'home_professional_services', name: 'Home & Professional Services', icon: Home, color: 'bg-category-home' },
+  { id: 'health_beauty', name: 'Health & Beauty', icon: Sparkles, color: 'bg-category-beauty' },
+  { id: 'local_retail_shopping', name: 'Local Retail & Shopping', icon: ShoppingBag, color: 'bg-category-retail' },
+  { id: 'outdoor_lifestyle', name: 'Outdoor & Lifestyle', icon: Sun, color: 'bg-category-outdoor' }
 ];
 
 export const SPECIAL_AWARDS = [
