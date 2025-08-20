@@ -33,11 +33,13 @@ export default function Footer() {
 
           {/* Brand */}
           <div className="flex justify-center items-center">
-            <img 
-              src={footerLogoUrl} 
-              alt="Denver Local Legends Awards" 
-              className="h-48 w-auto"
-            />
+            <div className="bg-white rounded-lg p-6">
+              <img 
+                src={footerLogoUrl} 
+                alt="Denver Local Legends Awards" 
+                className="h-40 w-auto"
+              />
+            </div>
           </div>
 
           {/* Get Involved */}
