@@ -55,7 +55,7 @@ export default function About() {
     },
     {
       question: 'What do winners receive?',
-      answer: 'Winners receive recognition at the Awards Showcase event, a physical award, digital badge for marketing, features in the Local Legends Report, and ongoing promotional support through Go Local Denver and 303 Pulse networks.'
+      answer: 'Winners receive recognition at the Awards Showcase event, a physical award (for purchase), a digital badge for marketing, features in the 2025 Denver Local Legends Magazine, and ongoing promotional support through Go Local Denver and 303 Pulse networks.'
     },
     {
       question: 'Can chain restaurants or franchises participate?',
