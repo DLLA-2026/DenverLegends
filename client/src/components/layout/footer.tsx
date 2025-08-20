@@ -9,23 +9,12 @@ export default function Footer() {
     <footer className="bg-legend-blue text-white py-16">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-          {/* Description */}
+          {/* Description & Social */}
           <div>
-            <p className="text-gray-300 text-lg leading-relaxed">
+            <p className="text-gray-300 text-lg leading-relaxed mb-6">
               The People's Choice Awards for the Most Loved Local Businesses in the Mile High City. 
               Celebrating Denver's independently owned gems since 2025.
             </p>
-          </div>
-
-          {/* Brand */}
-          <div>
-            <div className="flex items-center mb-4">
-              <img 
-                src={footerLogoUrl} 
-                alt="Denver Local Legends Awards" 
-                className="h-36 w-auto"
-              />
-            </div>
             <div className="flex space-x-4">
               <Button variant="ghost" size="sm" className="text-gray-300 hover:text-legend-gold p-2">
                 <Facebook className="h-5 w-5" />
@@ -40,6 +29,15 @@ export default function Footer() {
                 <Linkedin className="h-5 w-5" />
               </Button>
             </div>
+          </div>
+
+          {/* Brand */}
+          <div className="flex justify-center items-center">
+            <img 
+              src={footerLogoUrl} 
+              alt="Denver Local Legends Awards" 
+              className="h-48 w-auto"
+            />
           </div>
 
           {/* Get Involved */}
