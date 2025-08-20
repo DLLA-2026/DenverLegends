@@ -229,14 +229,13 @@ export default function VotePage() {
             <div className="mb-12">
               <h2 className="font-serif text-2xl font-bold text-legend-blue mb-6">Business Categories</h2>
               <div className={viewMode === 'grid' 
-                ? "grid grid-cols-2 md:grid-cols-4 lg:grid-cols-7 gap-6" 
+                ? "grid grid-cols-2 md:grid-cols-4 lg:grid-cols-4 gap-6" 
                 : "space-y-4"
               }>
                 {filteredCategories.map((category) => (
                   <div key={category.id} onClick={() => setSelectedCategory(category.id)}>
                     <CategoryCard 
                       categoryId={category.id} 
-                      nomineeCount={Math.floor(Math.random() * 200) + 50}
                       onVote={() => setSelectedCategory(category.id)}
                       className="cursor-pointer"
                     />

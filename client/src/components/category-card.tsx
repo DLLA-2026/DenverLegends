@@ -29,9 +29,8 @@ export default function CategoryCard({
       <Icon className="w-8 h-8 mx-auto mb-3" />
       <h3 className="font-semibold text-sm mb-2">{category.name}</h3>
       {sponsor && (
-        <p className="text-xs opacity-80 mb-2">Presented by {sponsor}</p>
+        <p className="text-xs opacity-80 mb-3">Presented by {sponsor}</p>
       )}
-      <p className="text-xs opacity-80 mb-3">{nomineeCount} nominees</p>
       {onVote && (
         <Button 
           size="sm" 
