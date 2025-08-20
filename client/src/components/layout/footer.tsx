@@ -23,7 +23,7 @@ export default function Footer() {
               <img 
                 src={footerLogoUrl} 
                 alt="Denver Local Legends Awards" 
-                className="h-24 w-auto"
+                className="h-36 w-auto"
               />
             </div>
             <div className="flex space-x-4">
