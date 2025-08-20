@@ -2,7 +2,7 @@ import { Link } from 'wouter';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
 import { Facebook, Instagram, Twitter, Linkedin } from 'lucide-react';
-import footerLogoUrl from '@assets/Denver Local Legends Awards Logo (2)_1755720915505.png';
+import footerLogoUrl from '@assets/Denver Local Legends Awards Logo (1)_1755721266214.png';
 
 export default function Footer() {
   return (
