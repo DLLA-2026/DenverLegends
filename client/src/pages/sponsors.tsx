@@ -248,7 +248,10 @@ export default function Sponsors() {
                   </div>
                 </div>
                 <div className="mt-6 flex justify-center">
-                  <Button className="bg-legend-gold text-legend-blue hover:bg-yellow-400">
+                  <Button 
+                    className="bg-legend-gold text-legend-blue hover:bg-yellow-400"
+                    onClick={() => window.open('https://calendly.com/toby-denverlocallegends/30min', '_blank')}
+                  >
                     Become a Founding Partner
                   </Button>
                 </div>
@@ -324,7 +327,10 @@ export default function Sponsors() {
                   </div>
                 </div>
                 <div className="mt-6 flex justify-center">
-                  <Button className="bg-gray-600 text-white hover:bg-gray-700">
+                  <Button 
+                    className="bg-gray-600 text-white hover:bg-gray-700"
+                    onClick={() => window.open('https://calendly.com/toby-denverlocallegends/30min', '_blank')}
+                  >
                     Become a Platinum Partner
                   </Button>
                 </div>
@@ -382,7 +388,10 @@ export default function Sponsors() {
                   </div>
                 </div>
                 <div className="mt-6 flex justify-center">
-                  <Button className="bg-legend-gold text-white hover:bg-yellow-500">
+                  <Button 
+                    className="bg-legend-gold text-white hover:bg-yellow-500"
+                    onClick={() => window.open('https://calendly.com/toby-denverlocallegends/30min', '_blank')}
+                  >
                     Become a Business Success Partner
                   </Button>
                 </div>
@@ -436,7 +445,10 @@ export default function Sponsors() {
                   </div>
                 </div>
                 <div className="mt-6 flex justify-center">
-                  <Button className="bg-legend-emerald text-white hover:bg-green-600">
+                  <Button 
+                    className="bg-legend-emerald text-white hover:bg-green-600"
+                    onClick={() => window.open('https://calendly.com/toby-denverlocallegends/30min', '_blank')}
+                  >
                     Partner with a Category
                   </Button>
                 </div>
@@ -479,7 +491,10 @@ export default function Sponsors() {
                     </li>
                   </ul>
                   <div className="mt-4 flex justify-center">
-                    <Button className="bg-warm-coral text-white hover:bg-red-500">
+                    <Button 
+                      className="bg-warm-coral text-white hover:bg-red-500"
+                      onClick={() => window.open('https://calendly.com/toby-denverlocallegends/30min', '_blank')}
+                    >
                       Become a Neighborhood Builder
                     </Button>
                   </div>
@@ -520,7 +535,10 @@ export default function Sponsors() {
                     </li>
                   </ul>
                   <div className="mt-4 flex justify-center">
-                    <Button className="bg-gray-600 text-white hover:bg-gray-700">
+                    <Button 
+                      className="bg-gray-600 text-white hover:bg-gray-700"
+                      onClick={() => window.open('https://calendly.com/toby-denverlocallegends/30min', '_blank')}
+                    >
                       Become a Community Connector
                     </Button>
                   </div>
