@@ -11,7 +11,7 @@ export default function Navigation() {
 
   const navItems = [
     { href: '/', label: 'Home' },
-    { href: '/nominate', label: 'Nominate' },
+    { href: '/nominate', label: 'Nominate & Vote' },
     { href: '/partners', label: 'Partners' },
     { href: '/about', label: 'About' },
     { href: '/showcase', label: 'Event' }
@@ -59,7 +59,7 @@ export default function Navigation() {
             <Link href="/nominate">
               <Button variant="outline" size="default" className="border-legend-gold text-legend-blue hover:bg-legend-gold/10">
                 <Heart className="w-5 h-5 mr-2" />
-                Nominate
+                Nominate & Vote
               </Button>
             </Link>
           </div>
@@ -89,7 +89,7 @@ export default function Navigation() {
                     <Link href="/nominate" onClick={() => setIsOpen(false)}>
                       <Button variant="outline" className="w-full border-legend-gold text-legend-blue hover:bg-legend-gold/10">
                         <Heart className="w-4 h-4 mr-2" />
-                        Nominate
+                        Nominate & Vote
                       </Button>
                     </Link>
                   </div>

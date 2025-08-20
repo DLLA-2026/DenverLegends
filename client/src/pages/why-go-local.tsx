@@ -260,7 +260,7 @@ export default function WhyGoLocal() {
                 Nominate a Local Legend
               </Button>
             </Link>
-            <Link href="/vote">
+            <Link href="/nominate">
               <Button 
                 size="lg" 
                 variant="outline" 

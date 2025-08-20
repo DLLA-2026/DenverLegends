@@ -30,7 +30,7 @@ function Router() {
         <Switch>
           <Route path="/" component={Home} />
           <Route path="/nominate" component={Nominate} />
-          <Route path="/vote" component={Vote} />
+          <Route path="/vote" component={Nominate} />
           <Route path="/claim" component={Claim} />
           <Route path="/winners" component={Winners} />
           <Route path="/sponsors" component={Sponsors} />

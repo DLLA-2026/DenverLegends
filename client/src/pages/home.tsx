@@ -215,7 +215,7 @@ export default function Home() {
                 Support your favorites with daily votes in each category. Track your voting streak 
                 and earn bonus entries for prizes.
               </p>
-              <Link href="/vote">
+              <Link href="/nominate">
                 <Button className="bg-legend-emerald text-white hover:bg-green-600">
                   Vote Daily
                 </Button>
@@ -338,7 +338,7 @@ export default function Home() {
           <NominationFeed limit={5} />
 
           <div className="text-center mt-8">
-            <Link href="/vote">
+            <Link href="/nominate">
               <Button size="lg" className="bg-legend-blue text-white hover:bg-blue-800">
                 View All Nominations
               </Button>
