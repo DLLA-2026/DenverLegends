@@ -517,26 +517,6 @@ export default function Nominate() {
                 </div>
               </CardContent>
             </Card>
-
-            {/* Special Awards Info */}
-            <Card>
-              <CardHeader>
-                <CardTitle className="text-legend-blue flex items-center">
-                  <Award className="w-5 h-5 mr-2" />
-                  Special Awards
-                </CardTitle>
-              </CardHeader>
-              <CardContent>
-                <div className="space-y-3">
-                  {SPECIAL_AWARDS.map((award) => (
-                    <div key={award.id} className="text-sm">
-                      <div className="font-semibold text-legend-blue">{award.name.replace(' Award', '')}</div>
-                      <div className="text-gray-600">{award.description}</div>
-                    </div>
-                  ))}
-                </div>
-              </CardContent>
-            </Card>
           </div>
         </div>
       </div>
