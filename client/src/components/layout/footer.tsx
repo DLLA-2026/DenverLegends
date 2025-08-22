@@ -44,7 +44,7 @@ export default function Footer() {
           <div>
             <h4 className="font-semibold text-lg mb-4">Get Involved</h4>
             <ul className="space-y-2">
-              <li><Link href="/partners" className="text-gray-300 hover:text-legend-gold transition-colors">Become a Partner</Link></li>
+              <li><Link href="/founding-partner" className="text-gray-300 hover:text-legend-gold transition-colors">Become a Partner</Link></li>
               <li><Link href="/kit" className="text-gray-300 hover:text-legend-gold transition-colors">Promotional Toolkit</Link></li>
               <li><Link href="/why-go-local" className="text-gray-300 hover:text-legend-gold transition-colors">Why Go Local</Link></li>
               <li><Link href="/showcase" className="text-gray-300 hover:text-legend-gold transition-colors">Event Tickets</Link></li>
