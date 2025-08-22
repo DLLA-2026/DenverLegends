@@ -422,7 +422,7 @@ export default function Home() {
               </h2>
               <p className="text-xl text-gray-600 mb-6">
                 Join us for an elegant evening celebrating Denver's finest local businesses at 
-                the Denver Art Museum.
+                TBD.
               </p>
               
               <div className="space-y-4 mb-8">
@@ -432,7 +432,7 @@ export default function Home() {
                 </div>
                 <div className="flex items-center space-x-3">
                   <MapPin className="w-5 h-5 text-legend-gold" />
-                  <span className="text-gray-700">Denver Art Museum</span>
+                  <span className="text-gray-700">TBD</span>
                 </div>
                 <div className="flex items-center space-x-3">
                   <Users className="w-5 h-5 text-legend-gold" />

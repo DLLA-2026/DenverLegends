@@ -130,7 +130,7 @@ export default function Showcase() {
             Awards Showcase Event
           </h1>
           <p className="text-xl text-gray-600 max-w-4xl mx-auto mb-8">
-            Join us for an elegant evening celebrating Denver's finest local businesses at the Denver Art Museum
+            Join us for an elegant evening celebrating Denver's finest local businesses at TBD
           </p>
           
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
@@ -324,7 +324,7 @@ export default function Showcase() {
                 <div className="flex items-center space-x-3">
                   <MapPin className="w-5 h-5 text-legend-gold" />
                   <span className="text-gray-700">
-                    {campaignSettings?.showcaseEventVenue || 'Denver Art Museum'}
+                    {campaignSettings?.showcaseEventVenue || 'TBD'}
                   </span>
                 </div>
                 <div className="flex items-center space-x-3">
@@ -456,9 +456,9 @@ export default function Showcase() {
                 </div>
                 <h3 className="font-semibold text-legend-blue mb-2">Location</h3>
                 <p className="text-gray-700 text-sm">
-                  Denver Art Museum<br />
-                  100 W 14th Ave Pkwy<br />
-                  Denver, CO 80204
+                  TBD<br />
+                  Address TBD<br />
+                  Denver, CO
                 </p>
               </div>
               
