@@ -220,7 +220,7 @@ export default function Nominate() {
                       <h3 className="font-semibold text-blue-800 mb-2">What Qualifies As A Local Business?</h3>
                       <p className="text-sm text-blue-700">
                         <strong>INDEPENDENT:</strong> Owner has full decision-making authority, with majority of outlets in/around Denver.<br/>
-                        <strong>LOCALLY OWNED:</strong> Privately held, owners are Colorado residents, registered in Colorado with no corporate HQ outside the state.
+                        <strong>LOCALLY OWNED:</strong> Privately held, owners are Colorado residents, registered in Colorado.
                       </p>
                     </div>
                   </div>
