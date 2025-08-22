@@ -421,8 +421,7 @@ export default function Home() {
                 Awards Showcase Event
               </h2>
               <p className="text-xl text-gray-600 mb-6">
-                Join us for an elegant evening celebrating Denver's finest local businesses at 
-                TBD.
+                Join us for an elegant evening celebrating Denver's finest local businesses.
               </p>
               
               <div className="space-y-4 mb-8">

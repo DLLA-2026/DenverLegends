@@ -130,7 +130,7 @@ export default function Showcase() {
             Awards Showcase Event
           </h1>
           <p className="text-xl text-gray-600 max-w-4xl mx-auto mb-8">
-            Join us for an elegant evening celebrating Denver's finest local businesses at TBD
+            Join us for an elegant evening celebrating Denver's finest local businesses
           </p>
           
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
